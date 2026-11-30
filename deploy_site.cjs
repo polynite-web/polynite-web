@@ -5,7 +5,7 @@ const MAX_FILE=25*1024*1024,MANIFEST='deploy-manifest.json';
 const started=Date.now();
 const progress=message=>console.log('[polynite +'+((Date.now()-started)/1000).toFixed(1)+'s] '+message);
 const siteFiles=['robots.txt','sitemap.xml','sitemap-app.xml','site.webmanifest','sw.js','404.html','_redirects','favicon.ico'];
-const siteDirs=['docs','mcp','support','privacy','terms','tutorials','tutorial-view','atelier','examples','showcase'];
+const siteDirs=['docs','mcp','support','privacy','terms','tutorials','tutorial-view','atelier','examples','showcase','spinoul'];   /* spinoul: its official GIFs (spinoul/gifs/), kept at stable addresses */
 const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
 // SHARED MEDIA: tutorial videos, models and Atelier videos are identical in every tier. They
 // live once, at the public root of web/, and /dev/ and /rel/ read them there through rewrites

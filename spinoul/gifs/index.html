@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Spinoul | Official GIFs</title>
+<meta name="description" content="Official Spinoul GIFs, see-through and looping, with stable links to embed anywhere.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0e1220">
+<link rel="canonical" href="https://polynite.io/spinoul/gifs/">
+<link rel="icon" href="/favicon.ico">
+<!-- //cld OFFICIAL GIFS (on polynite.io, as the user chose; the user, 2026-11-30: "une section sur le website ou je peux recuperer tous les gifs officiels ... pour pouvoir les embed
+     ailleurs, donc un url stable"). Each GIF lives at /gifs/<spinoul>/<gesture>.gif and that address is kept: a better take replaces the file
+     under the same name, a new gesture gets a new name. The list is gifs.json (the same entries, for code); this page is drawn from it. -->
+<style>
+:root{
+  --ink:#f6f7fb; --soft:#cdd3e6; --mute:#a2abc6; --night:#0e1220; --card:#171d33; --line:#2b3354;
+  --pink:#ff8cc0; --sky:#94c8ff; --honey:#ffd36e; --on-honey:#1d1606;
+  --r:22px; --max:1160px;
+  --round: ui-rounded, "SF Pro Rounded", "Nunito", "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--night);color:var(--ink);font:16px/1.55 var(--round)}
+a{color:var(--sky)}
+header,main,footer{max-width:var(--max);margin:0 auto;padding:0 16px}
+header{display:flex;align-items:center;justify-content:space-between;padding-top:22px}
+header a.home{color:var(--ink);text-decoration:none;font-weight:800;font-size:20px}
+h1{font-size:clamp(28px,5vw,44px);margin:28px 0 6px}
+p.lead{color:var(--soft);margin:0 0 26px;max-width:60ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;margin-bottom:40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;gap:10px}
+.stage{border-radius:14px;display:flex;align-items:center;justify-content:center;min-height:260px;
+  background-color:#2a3150;background-image:linear-gradient(45deg,#232a45 25%,transparent 25%,transparent 75%,#232a45 75%),linear-gradient(45deg,#232a45 25%,transparent 25%,transparent 75%,#232a45 75%);
+  background-size:20px 20px;background-position:0 0,10px 10px}
+.stage img{max-width:100%;height:auto;image-rendering:auto}
+h2{font-size:19px;margin:0}
+.meta{color:var(--mute);font-size:14px;margin:0}
+label{color:var(--mute);font-size:13px}
+.copy{display:flex;gap:6px}
+.copy input{flex:1;min-width:0;background:var(--night);color:var(--soft);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font:13px ui-monospace,Consolas,monospace}
+.copy button{background:var(--honey);color:var(--on-honey);border:0;border-radius:10px;padding:8px 12px;font-weight:800;cursor:pointer}
+.copy button:focus-visible,.copy input:focus-visible{outline:2px solid var(--sky);outline-offset:2px}
+footer{color:var(--mute);font-size:14px;padding-bottom:40px}
+</style>
+</head>
+<body>
+<header><a class="home" href="https://spinoul.polynite.io/">Spinoul</a><a href="gifs.json">gifs.json</a></header>
+<main>
+<h1>Official GIFs</h1>
+<p class="lead">Spinoul GIFs: see-through, looping. Each link is stable, so you can embed it anywhere. When a take gets better, the file keeps the same link.</p>
+<div class="grid" id="grid">
+<article class="card">
+  <div class="stage"><img src="panther/salute.gif" width="156" height="240" alt="Coco the pink panther, up on its hind legs, waving hello with one paw"></div>
+  <h2>Coco · Salute</h2>
+  <p class="meta">Panther · loop 1.5 s · 156 × 240 · 0.6 MB</p>
+  <label>Link</label><div class="copy"><input readonly value="https://polynite.io/spinoul/gifs/panther/salute.gif"><button type="button">Copy</button></div>
+  <label>Embed</label><div class="copy"><input readonly value='&lt;img src="https://polynite.io/spinoul/gifs/panther/salute.gif" width="156" height="240" alt="Spinoul waving hello"&gt;'><button type="button">Copy</button></div>
+</article>
+<article class="card">
+  <div class="stage"><img src="panther/salute-rise.gif" width="148" height="240" alt="Coco the pink panther rises on its hind legs, waves hello twice and comes back down on all fours"></div>
+  <h2>Coco · Rise and salute</h2>
+  <p class="meta">Panther · loop 5.7 s · 148 × 240 · 1.9 MB</p>
+  <label>Link</label><div class="copy"><input readonly value="https://polynite.io/spinoul/gifs/panther/salute-rise.gif"><button type="button">Copy</button></div>
+  <label>Embed</label><div class="copy"><input readonly value='&lt;img src="https://polynite.io/spinoul/gifs/panther/salute-rise.gif" width="148" height="240" alt="Spinoul rising to wave hello"&gt;'><button type="button">Copy</button></div>
+</article>
+</div>
+</main>
+<footer>Spinoul by <a href="https://polynite.io/">Polynite</a>. You're welcome to embed these GIFs and link to them.</footer>
+<script>
+document.querySelectorAll('.copy').forEach(function(c){ var i = c.querySelector('input'), b = c.querySelector('button');
+  b.addEventListener('click', function(){ var t = i.value; function ok(){ b.textContent = 'Copied'; setTimeout(function(){ b.textContent = 'Copy'; }, 1400); }
+    try{ navigator.clipboard.writeText(t).then(ok, function(){ i.select(); document.execCommand('copy'); ok(); }); }catch(e){ i.select(); try{ document.execCommand('copy'); ok(); }catch(e2){} } }); });
+</script>
+</body>
+</html>
