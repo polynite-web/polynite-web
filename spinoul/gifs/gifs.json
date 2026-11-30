@@ -1,7 +1,7 @@
 {
   "about": "Official Spinoul GIFs: see-through, looping. Each url is stable: a better take replaces the file under the same name.",
   "gifs": [
-    { "id": "panther/salute", "spinoul": "panther", "name": "Coco", "gesture": "salute", "title": "Salute", "url": "https://polynite.io/spinoul/gifs/panther/salute.gif", "width": 156, "height": 240, "loop_s": 1.5, "transparent": true },
-    { "id": "panther/salute-rise", "spinoul": "panther", "name": "Coco", "gesture": "salute-rise", "title": "Rise and salute", "url": "https://polynite.io/spinoul/gifs/panther/salute-rise.gif", "width": 148, "height": 240, "loop_s": 5.7, "transparent": true }
+    { "id": "panther/salute", "spinoul": "panther", "name": "Coco", "gesture": "salute", "title": "Salute", "url": "https://spinoul.polynite.io/gifs/panther/salute.gif", "width": 156, "height": 240, "loop_s": 1.5, "transparent": true },
+    { "id": "panther/salute-rise", "spinoul": "panther", "name": "Coco", "gesture": "salute-rise", "title": "Rise and salute", "url": "https://spinoul.polynite.io/gifs/panther/salute-rise.gif", "width": 148, "height": 240, "loop_s": 5.7, "transparent": true }
   ]
 }
