@@ -1,0 +1,230 @@
+<style>
+/* //cld (the user, 2026-12-01: "pas tres clair pour connecter un mcp ... j'aimerais de belles petites animations ... avec la representation des fenetres de Claude"):
+   one page for connecting, an illustrated window that plays each click; every other link about connecting points here. */
+.cx-url{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:26px 0 8px;padding:16px 18px;border:1px solid #2a3a44;border-radius:12px;background:#0d1418;max-width:760px}
+.cx-url code{font-size:20px;color:var(--amber);flex:1;min-width:230px;overflow-wrap:anywhere}
+.cx-url button,.cx-tabs button,.cx-ctl button{font:inherit;cursor:pointer}
+.cx-copy{padding:9px 16px;border-radius:7px;border:1px solid var(--mint);background:var(--mint);color:var(--bg);font-weight:600;font-size:15px}
+.cx-small{font-size:14px;color:var(--muted)}
+.cx-tabs{display:flex;gap:8px;margin:40px 0 16px}
+.cx-tabs button{padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:#11141b;color:var(--muted);font-size:15px;font-weight:600}
+.cx-tabs button[aria-selected=true]{border-color:var(--mint);color:var(--ink);background:#122028}
+.cx-demo{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:26px;align-items:start}
+.cx-steps{list-style:none;padding:0;margin:0;counter-reset:s}
+.cx-steps li{counter-increment:s;position:relative;margin:0 0 10px;padding:14px 16px 14px 54px;border:1px solid var(--line);border-radius:11px;background:#10131a;cursor:pointer;transition:border-color .3s,background .3s}
+.cx-steps li::before{content:counter(s);position:absolute;left:16px;top:14px;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:14px;font-weight:700;background:#1c2230;color:var(--muted)}
+.cx-steps li b{display:block;font-size:16px}
+.cx-steps li span{display:block;font-size:14px;color:var(--muted);line-height:1.5;margin-top:3px}
+.cx-steps li.on{border-color:var(--mint);background:#11202a}
+.cx-steps li.on::before{background:var(--mint);color:var(--bg)}
+.cx-steps li.done::before{content:"✓";background:#1f3a35;color:var(--mint)}
+.cx-ctl{display:flex;gap:10px;align-items:center;margin:12px 0 0;font-size:13px;color:var(--muted)}
+.cx-ctl button{padding:6px 12px;border-radius:6px;border:1px solid var(--line);background:#11141b;color:var(--ink);font-size:13px}
+.cx-bar{flex:1;height:3px;border-radius:2px;background:#1c2230;overflow:hidden}.cx-bar i{display:block;height:100%;width:0;background:var(--mint)}
+/* the illustrated app window */
+.cx-win{position:relative;aspect-ratio:16/11;border-radius:14px;overflow:hidden;background:#262624;border:1px solid #3a3a37;box-shadow:0 30px 70px #0009,0 0 0 1px #0006;font:13px/1.4 system-ui,sans-serif;color:#e9e6df;user-select:none}
+.cx-win[data-host=gpt]{background:#212121;border-color:#383838}
+.cx-top{height:30px;display:flex;align-items:center;gap:7px;padding:0 12px;background:#1f1e1d;border-bottom:1px solid #34332f}
+.cx-win[data-host=gpt] .cx-top{background:#171717;border-color:#2f2f2f}
+.cx-top i{width:10px;height:10px;border-radius:50%;background:#4a4844}.cx-top em{font-style:normal;margin-left:10px;font-size:12px;color:#a8a49a}
+.cx-side{position:absolute;left:0;top:30px;bottom:0;width:23%;background:#1f1e1d;border-right:1px solid #34332f;padding:12px 10px}
+.cx-win[data-host=gpt] .cx-side{background:#171717;border-color:#2f2f2f}
+.cx-side p{margin:0 0 7px;height:9px;border-radius:5px;background:#3a3935;width:80%}.cx-side p:nth-child(2n){width:62%}
+.cx-me{position:absolute;left:10px;right:10px;bottom:10px;display:flex;align-items:center;gap:7px;font-size:12px;color:#cfcabe;padding:6px;border-radius:7px}
+.cx-me b{width:20px;height:20px;border-radius:50%;background:#5d7f6b;display:grid;place-items:center;font-size:10px;color:#fff}
+.cx-menu{position:absolute;left:10px;bottom:46px;width:150px;padding:6px;border-radius:9px;background:#2d2c29;border:1px solid #45433e;box-shadow:0 10px 30px #0008}
+.cx-win[data-host=gpt] .cx-menu{background:#2a2a2a;border-color:#444}
+.cx-menu div,.cx-drop div{padding:5px 8px;border-radius:6px;font-size:12px;color:#ddd8cc}
+.cx-chat{position:absolute;left:23%;right:0;top:30px;bottom:0;display:flex;flex-direction:column;justify-content:flex-end;padding:16px 7%}
+.cx-msg{align-self:flex-end;max-width:78%;padding:8px 12px;border-radius:12px;background:#3a3935;margin-bottom:10px;font-size:13px}
+.cx-win[data-host=gpt] .cx-msg{background:#303030}
+.cx-reply{max-width:92%;margin-bottom:12px;font-size:13px;color:#ddd8cc}
+.cx-tool{display:inline-flex;align-items:center;gap:6px;padding:4px 9px;border-radius:7px;border:1px solid #4a4843;font-size:11.5px;color:#bdb8ab;margin-bottom:7px}
+.cx-tool::before{content:"";width:12px;height:12px;border-radius:3px;background:linear-gradient(135deg,#4fd1e0,#3b82c4)}
+.cx-scene{height:86px;border-radius:9px;background:linear-gradient(#11202a,#0b1116);position:relative;overflow:hidden;margin-top:6px;max-width:300px}
+.cx-scene i{position:absolute;bottom:10px;width:20px;height:20px;border-radius:3px;animation:cxdrop .5s cubic-bezier(.3,1.4,.6,1) both}
+@keyframes cxdrop{from{transform:translateY(-90px);opacity:0}to{transform:none;opacity:1}}
+.cx-input{border:1px solid #4a4843;border-radius:14px;background:#30302e;padding:10px 12px 8px;min-height:62px;position:relative}
+.cx-win[data-host=gpt] .cx-input{background:#303030;border-color:#444;border-radius:22px}
+.cx-input .ph{color:#8f8b80}.cx-input .tx{color:#eee}
+.cx-input .row{display:flex;align-items:center;gap:8px;margin-top:8px}
+.cx-plus{width:22px;height:22px;border-radius:50%;border:1px solid #57554f;display:grid;place-items:center;color:#cfcabe;font-size:15px;line-height:1}
+.cx-chip{display:inline-flex;align-items:center;gap:5px;padding:2px 8px;border-radius:999px;background:#1d3238;color:#9fe6ee;font-size:11px}
+.cx-chip::before{content:"";width:9px;height:9px;border-radius:2px;background:linear-gradient(135deg,#4fd1e0,#3b82c4)}
+.cx-pop{position:absolute;left:12px;bottom:58px;width:190px;padding:7px;border-radius:10px;background:#2d2c29;border:1px solid #45433e;box-shadow:0 10px 30px #0008}
+.cx-win[data-host=gpt] .cx-pop{background:#2a2a2a;border-color:#444}
+.cx-pop div{display:flex;align-items:center;justify-content:space-between;padding:5px 7px;font-size:12px;border-radius:6px}
+.cx-sw{width:24px;height:14px;border-radius:7px;background:#55534d;position:relative;transition:background .3s}.cx-sw::after{content:"";position:absolute;left:2px;top:2px;width:10px;height:10px;border-radius:50%;background:#ddd;transition:left .3s}
+.cx-sw.on{background:#4fb3c4}.cx-sw.on::after{left:12px}
+/* settings sheet */
+.cx-sheet{position:absolute;inset:44px 5% 22px;border-radius:12px;background:#2b2a27;border:1px solid #45433e;box-shadow:0 20px 60px #000a;display:flex;overflow:hidden}
+.cx-win[data-host=gpt] .cx-sheet{background:#2a2a2a;border-color:#444}
+.cx-nav{width:30%;padding:12px 8px;border-right:1px solid #3d3b37}
+.cx-nav div{padding:5px 8px;border-radius:6px;font-size:12px;color:#c9c4b8;margin-bottom:2px}
+.cx-nav div.sel{background:#3b3a36;color:#fff;outline:1px solid #6a87a8}
+.cx-pane{flex:1;padding:14px 16px;position:relative}
+.cx-pane h4{margin:0 0 10px;font-size:14px;color:#f2efe8;display:flex;justify-content:space-between;align-items:center}
+.cx-add{font-size:11.5px;padding:3px 9px;border-radius:6px;background:#e9e6df;color:#1f1e1d;font-weight:600}
+.cx-drop{position:absolute;right:16px;top:40px;width:170px;padding:5px;border-radius:9px;background:#353430;border:1px solid #4d4b45;box-shadow:0 10px 30px #0009;z-index:2}
+.cx-win[data-host=gpt] .cx-drop{background:#333;border-color:#4a4a4a}
+.cx-lbl{font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;color:#8f8b80;margin:10px 0 5px}
+.cx-item{display:flex;align-items:center;gap:9px;padding:8px 9px;border-radius:8px;background:#33322e;margin-bottom:6px;font-size:12px}
+.cx-win[data-host=gpt] .cx-item{background:#323232}
+.cx-item .lg{width:20px;height:20px;border-radius:5px;background:linear-gradient(135deg,#4fd1e0,#3b82c4);flex:none}
+.cx-item small{display:block;color:#9a968b;font-size:10.5px}
+.cx-item .go{margin-left:auto;font-size:11px;padding:3px 10px;border-radius:6px;background:#4a4843;color:#fff}
+.cx-item .ok{margin-left:auto;font-size:10.5px;color:#8fe3c0}
+.cx-dlg{position:absolute;left:50%;top:50%;width:min(300px,76%);transform:translate(-50%,-50%);padding:14px;border-radius:12px;background:#2f2e2b;border:1px solid #4d4b45;box-shadow:0 20px 60px #000c;z-index:3}
+.cx-win[data-host=gpt] .cx-dlg{background:#2f2f2f;border-color:#4a4a4a}
+.cx-dlg h5{margin:0 0 10px;font-size:13.5px;color:#f2efe8}
+.cx-field{font-size:10.5px;color:#9a968b;margin:0 0 3px}
+.cx-box{height:26px;border:1px solid #55534d;border-radius:7px;padding:4px 8px;margin-bottom:9px;font-size:12px;color:#eee;white-space:nowrap;overflow:hidden}
+.cx-box.focus{border-color:#6aa9d8;box-shadow:0 0 0 2px #6aa9d833}
+.cx-dlg .btns{display:flex;justify-content:flex-end;gap:7px}.cx-dlg .btns span{font-size:11.5px;padding:4px 11px;border-radius:6px;background:#3d3b37}.cx-dlg .btns span.p{background:#e9e6df;color:#1f1e1d;font-weight:600}
+/* sign-in window */
+.cx-auth{position:absolute;right:6%;top:16%;width:min(250px,62%);border-radius:11px;overflow:hidden;background:#0b0d12;border:1px solid #2a3442;box-shadow:0 24px 60px #000c;z-index:4;font-size:12px;color:#e8eef7}
+.cx-auth .t{height:22px;background:#161b24;display:flex;align-items:center;padding:0 9px;font-size:10.5px;color:#9fb0c6}
+.cx-auth .b{padding:14px}.cx-auth .b strong{display:block;font-size:14px;margin-bottom:4px}.cx-auth .b strong span{color:#4fd1e0}
+.cx-auth ul{margin:8px 0 12px;padding-left:16px;color:#9fb0c6;font-size:11px}.cx-auth li{margin:3px 0}
+.cx-auth .al{display:block;text-align:center;padding:6px;border-radius:6px;background:#4fd1e0;color:#0b0d12;font-weight:700}
+/* the pointer and its click ring */
+.cx-cur{position:absolute;left:0;top:0;width:18px;height:18px;z-index:9;pointer-events:none;transition:transform .75s cubic-bezier(.45,.05,.3,1);filter:drop-shadow(0 2px 3px #000a)}
+.cx-ring{position:absolute;width:28px;height:28px;margin:-14px 0 0 -14px;border-radius:50%;border:2px solid #fff;opacity:0;z-index:8;pointer-events:none}
+.cx-ring.go{animation:cxring .45s ease-out}
+@keyframes cxring{from{opacity:.9;transform:scale(.3)}to{opacity:0;transform:scale(1.5)}}
+.cx-win [data-show]{opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+.cx-win [data-show].vis{opacity:1;visibility:visible}
+.cx-hl{outline:2px solid #6aa9d8;outline-offset:1px;background:#3b4552!important}
+.cx-caret::after{content:"";display:inline-block;width:1px;height:1em;background:#eee;margin-left:1px;vertical-align:-2px;animation:cxbl 1s steps(1) infinite}
+@keyframes cxbl{50%{opacity:0}}
+.cx-note{font-size:12.5px;color:var(--muted);margin-top:8px}
+.cx-try{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:22px 0}
+.cx-try button{font:inherit;text-align:left;cursor:pointer;padding:14px 16px;border-radius:11px;border:1px solid var(--line);background:#11141b;color:var(--ink);font-size:15px}
+.cx-try button small{display:block;color:var(--muted);font-size:12px;margin-top:6px}
+.cx-try button:hover{border-color:var(--mint)}
+@media(max-width:860px){.cx-demo{grid-template-columns:1fr}.cx-try{grid-template-columns:1fr}.cx-win{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.cx-cur{transition:none}.cx-scene i{animation:none}}
+</style>
+<p class="note" id="cx-from" hidden>You opened the Polynite server address in a browser. It is meant to be pasted into your assistant: here is how.</p>
+<script>try{if(new URLSearchParams(location.search).get('from')==='mcp')document.getElementById('cx-from').hidden=false}catch(e){}</script>
+<section class="hero compact-hero"><p class="eyebrow">AI &amp; MCP · Setup</p><h1>Connect Polynite<br>to your AI assistant.</h1><p class="lead">Add one address to Claude or ChatGPT, sign in to Polynite once, then ask for 3D scenes in plain words. About two minutes.</p>
+<div class="cx-url"><code id="cx-addr">https://mcp.polynite.io/</code><button class="cx-copy" type="button" data-copy="https://mcp.polynite.io/">Copy address</button></div>
+<p class="cx-small">This is the address you paste into your assistant. Opened in a browser tab, it only points back to this page.</p></section>
+
+<section id="steps" aria-label="Setup walkthrough">
+<div class="cx-tabs" role="tablist"><button role="tab" aria-selected="true" data-host="claude" id="tab-claude">Claude</button><button role="tab" aria-selected="false" data-host="gpt" id="tab-gpt">ChatGPT</button></div>
+<div class="cx-demo">
+<div>
+<div class="cx-win" data-host="claude" aria-hidden="true">
+ <div class="cx-top"><i></i><i></i><i></i><em data-t="app">Claude</em></div>
+ <div class="cx-side"><p></p><p></p><p></p><p></p><p></p><p></p>
+  <div class="cx-menu" data-show="menu"><div data-t="menu1">Settings</div><div>Language</div><div>Get help</div></div>
+  <div class="cx-me" data-target="me"><b>Y</b> You</div></div>
+ <div class="cx-chat">
+  <div data-show="chat">
+   <div class="cx-msg" data-show="sent">Create a colourful block tower with Polynite</div>
+   <div class="cx-reply" data-show="reply"><span class="cx-tool">polynite_create</span><br>Your tower is ready in the Polynite viewer.
+    <div class="cx-scene" id="cx-scene"></div></div>
+  </div>
+  <div class="cx-input" data-target="input"><span class="ph" data-show="ph">Reply…</span><span class="tx" id="cx-typed"></span>
+   <div class="row"><span class="cx-plus" data-target="plus">+</span><span class="cx-chip" data-show="chip">Polynite</span></div>
+   <div class="cx-pop" data-show="pop"><div><span data-t="pophead">Connectors</span></div><div data-target="toggle"><span>Polynite</span><span class="cx-sw" id="cx-sw"></span></div><div><span style="color:#8f8b80">Web search</span><span class="cx-sw on"></span></div></div>
+  </div>
+ </div>
+ <div class="cx-sheet" data-show="sheet">
+  <div class="cx-nav"><div>General</div><div>Account</div><div>Privacy</div><div data-target="navsel" id="cx-navsel" data-t="nav">Plugins</div><div>Capabilities</div></div>
+  <div class="cx-pane"><h4><span data-t="pane">Plugins</span><span class="cx-add" data-target="add" data-t="addbtn">Add ▾</span></h4>
+   <div class="cx-drop" data-show="drop"><div>Upload plugin</div><div data-target="custom" data-t="custom">Add custom connector</div><div>Browse plugins</div></div>
+   <div class="cx-lbl" data-show="listlbl" id="cx-lbl">Not active</div>
+   <div class="cx-item" data-show="item"><span class="lg"></span><span>Polynite<small>mcp.polynite.io</small></span><span class="go" data-target="connect" id="cx-go" data-t="connect">Connect</span><span class="ok" id="cx-ok" hidden>● Active</span></div>
+   <div class="cx-item" style="opacity:.55"><span class="lg" style="background:#6b6a64"></span><span>Google Drive<small>Connector</small></span></div>
+  </div>
+ </div>
+ <div class="cx-dlg" data-show="dlg"><h5 data-t="dlgtitle">Add custom connector</h5>
+  <div class="cx-field">Name</div><div class="cx-box" id="cx-name"></div>
+  <div class="cx-field" data-t="urlfield">Remote MCP server URL</div><div class="cx-box" id="cx-url"></div>
+  <div class="cx-field" data-show="oauth" data-t="authfield">Authentication</div><div class="cx-box" data-show="oauth" style="color:#bdb8ab">OAuth</div>
+  <div class="btns"><span>Cancel</span><span class="p" data-target="addok" data-t="addok">Add</span></div></div>
+ <div class="cx-auth" data-show="auth"><div class="t">🔒 mcp.polynite.io</div><div class="b"><strong><span>Polynite</span> sign-in</strong>Allow <b data-t="who">Claude</b> to use your Polynite scenes?<ul><li>Create and edit your scenes</li><li>Record and share videos</li></ul><span class="al" data-target="allow">Allow</span></div></div>
+ <svg class="cx-cur" id="cx-cur" viewBox="0 0 18 18"><path d="M2 1l13 7.5-5.6 1.4L7 16z" fill="#fff" stroke="#111" stroke-width="1.1" stroke-linejoin="round"/></svg>
+ <div class="cx-ring" id="cx-ring"></div>
+</div>
+<div class="cx-ctl"><button type="button" id="cx-play">Pause</button><button type="button" id="cx-again">Replay</button><div class="cx-bar"><i id="cx-bar"></i></div></div>
+<p class="cx-note">An illustration of the steps, not a screenshot: the assistant's own labels can change.</p>
+</div>
+<ol class="cx-steps" id="cx-steps"></ol>
+</div>
+</section>
+
+<section id="try"><h2>Then just ask.</h2><p>In a new conversation, make sure Polynite is on, then try one of these. Each follow-up keeps working on the same scene.</p>
+<div class="cx-try"><button type="button" data-copy="Create a colourful block tower with Polynite, then make it explode in slow motion.">Create a colourful block tower, then make it explode in slow motion.<small>Copy prompt</small></button><button type="button" data-copy="With Polynite, build a small Japanese garden with a bridge over a pond, then record a short orbit video.">Build a small Japanese garden, then record a short orbit video.<small>Copy prompt</small></button><button type="button" data-copy="With Polynite, add a big title saying HELLO above the scene and film it from the beginning.">Add a big HELLO title above the scene and film it.<small>Copy prompt</small></button></div>
+<p>More ideas with films and ready scenes: <a href="/learn/#examples">tutorials</a>. Every command and its limits: <a href="/docs/mcp/">the MCP reference</a>.</p></section>
+
+<section id="help"><h2>If something does not work</h2>
+<details><summary>I don't see “Add custom connector”.</summary><p>Custom connectors depend on your plan. On a Team or Enterprise workspace, an owner or administrator adds the connector once for everyone; then each member connects and signs in. Polynite is not in the assistants' public directories yet, so for now it is added by its address.</p></details>
+<details><summary>The assistant answers without using Polynite.</summary><p>Turn Polynite on for the conversation (Claude: <b>+</b> › Connectors; ChatGPT: <b>@Polynite</b> or the tools menu), or name it in your message: “with Polynite, …”.</p></details>
+<details><summary>Sign-in keeps asking again.</summary><p>Allow pop-ups for the assistant's site, finish the Polynite sign-in in the window that opens, then press Connect once more. Removing and re-adding the connector clears an old sign-in.</p></details>
+<details><summary>Where do I see my scene?</summary><p>The assistant shows the Polynite viewer in the conversation when the host supports it, and gives a link to open the same scene at <a href="https://polynite.io/">polynite.io</a> otherwise. Recorded videos appear as links you can download.</p></details>
+<details><summary>Is it local, or in the cloud?</summary><p>This address is the remote server, for assistants on the web and in their apps. The Polynite desktop app can also open a local connection while it runs; see <a href="/docs/mcp/">the MCP reference</a>.</p></details>
+</section>
+<script>
+(function(){
+/* //cld the walkthrough: each step names what is shown (data-show), where the pointer goes (data-target), what gets typed, how long it stays */
+var H={
+ claude:{app:'Claude',menu1:'Settings',nav:'Plugins',pane:'Plugins',addbtn:'Add ▾',custom:'Add custom connector',dlgtitle:'Add custom connector',urlfield:'Remote MCP server URL',authfield:'Authentication',addok:'Add',connect:'Connect',who:'Claude',pophead:'Connectors',oauth:false,
+  steps:[
+   {b:'Open Settings › Plugins',t:'Click your name at the bottom left, then Settings, and choose Plugins in the list.',show:['menu'],to:'me',then:{show:['menu'],to:'[data-t=menu1]'},after:['sheet','navsel']},
+   {b:'Add › Add custom connector',t:'On the Plugins page, open the Add menu and pick Add custom connector.',show:['sheet','drop'],to:'add',then:{to:'custom'}},
+   {b:'Name it Polynite, paste the address',t:'Name: Polynite. Server URL: https://mcp.polynite.io/ — then Add.',show:['sheet','dlg'],type:true,to:'addok'},
+   {b:'Connect and sign in',t:'Polynite appears in your list: press Connect, sign in to Polynite and allow access.',show:['sheet','listlbl','item'],to:'connect',then:{show:['sheet','listlbl','item','auth'],to:'allow'},active:true},
+   {b:'Turn it on in a chat',t:'In a new conversation, press + › Connectors and switch Polynite on. Then ask.',show:['chat','ph'],to:'plus',then:{show:['chat','ph','pop'],to:'toggle',sw:true},chat:true}
+  ]},
+ gpt:{app:'ChatGPT',menu1:'Settings',nav:'Apps & Plugins',pane:'Apps & Plugins',addbtn:'+ Add',custom:'Add custom MCP server',dlgtitle:'New MCP server',urlfield:'MCP server URL',authfield:'Authentication',addok:'Create',connect:'Install',who:'ChatGPT',pophead:'Tools',oauth:true,
+  steps:[
+   {b:'Open your plugins',t:'Open Settings and go to the plugins (apps) page. Developer mode may need to be on for custom servers.',show:['menu'],to:'me',then:{show:['menu'],to:'[data-t=menu1]'},after:['sheet','navsel']},
+   {b:'+ › Add custom MCP server',t:'Choose the plus button, then Add custom MCP server.',show:['sheet','drop'],to:'add',then:{to:'custom'}},
+   {b:'Name it Polynite, paste the address',t:'Name: Polynite. URL: https://mcp.polynite.io/. Authentication: OAuth. Review the warning, then Create.',show:['sheet','dlg','oauth'],type:true,to:'addok'},
+   {b:'Install and sign in',t:'Install the plugin, sign in to Polynite and allow access.',show:['sheet','listlbl','item'],to:'connect',then:{show:['sheet','listlbl','item','auth'],to:'allow'},active:true},
+   {b:'Pick it with @',t:'In a new conversation, type @ and choose Polynite (or turn it on in the tools menu). Then ask.',show:['chat','ph'],to:'plus',then:{show:['chat','ph','pop'],to:'toggle',sw:true},chat:true}
+  ]}
+};
+var W=document.querySelector('.cx-win'),cur=document.getElementById('cx-cur'),ring=document.getElementById('cx-ring'),list=document.getElementById('cx-steps'),bar=document.getElementById('cx-bar'),playB=document.getElementById('cx-play');
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,host='claude',step=0,timers=[],playing=!reduce,t0=0,dur=1;
+function $(s){return W.querySelector(s)}
+function T(f,ms){timers.push(setTimeout(f,reduce?0:ms))}
+function clear(){timers.forEach(clearTimeout);timers=[]}
+function show(keys){W.querySelectorAll('[data-show]').forEach(function(e){e.classList.toggle('vis',keys.indexOf(e.dataset.show)>=0)})}
+function el(k){return k.charAt(0)==='['?$(k):$('[data-target="'+k+'"]')}
+function point(k,click){var e=el(k);if(!e)return;var r=e.getBoundingClientRect(),w=W.getBoundingClientRect(),x=r.left-w.left+Math.min(r.width*.5,40),y=r.top-w.top+r.height*.6;cur.style.transform='translate('+x+'px,'+y+'px)';
+ if(click)T(function(){ring.style.left=x+'px';ring.style.top=y+'px';ring.classList.remove('go');void ring.offsetWidth;ring.classList.add('go');e.classList.add('cx-hl');T(function(){e.classList.remove('cx-hl')},380)},800)}
+function typeIn(id,text,start,each){var e=document.getElementById(id);e.textContent='';e.classList.add('focus','cx-caret');for(var i=1;i<=text.length;i++)(function(n){T(function(){e.textContent=text.slice(0,n)},start+n*each)})(i);T(function(){e.classList.remove('focus','cx-caret')},start+text.length*each+150);return start+text.length*each}
+function tower(){var s=document.getElementById('cx-scene');s.innerHTML='';var C=['#ff6b8b','#ffcf5a','#4fd1e0','#8b7bff','#6ee39a','#ff9a4f'];for(var i=0;i<6;i++){var b=document.createElement('i');b.style.left=(130+(i%2)*6)+'px';b.style.bottom=(10+i*20)+'px';b.style.background=C[i];b.style.animationDelay=(i*.18)+'s';s.appendChild(b)}}
+function labels(){var h=H[host];W.dataset.host=host;W.querySelectorAll('[data-t]').forEach(function(e){if(h[e.dataset.t]!==undefined)e.textContent=h[e.dataset.t]})}
+function renderList(){list.innerHTML='';H[host].steps.forEach(function(s,i){var li=document.createElement('li');li.innerHTML='<b></b><span></span>';li.querySelector('b').textContent=s.b;li.querySelector('span').textContent=s.t;li.onclick=function(){go(i,true)};list.appendChild(li)})}
+function mark(){[].forEach.call(list.children,function(li,i){li.classList.toggle('on',i===step);li.classList.toggle('done',i<step)})}
+function go(i,user){clear();step=i;mark();var s=H[host].steps[i],ms=0;
+ document.getElementById('cx-sw').classList.remove('on');document.getElementById('cx-typed').textContent='';document.getElementById('cx-go').hidden=false;document.getElementById('cx-ok').hidden=true;document.getElementById('cx-lbl').textContent='Not active';
+ ['cx-name','cx-url'].forEach(function(id){var e=document.getElementById(id);e.textContent=s.type?'':(i>2?e.textContent:'')});
+ var nav=document.getElementById('cx-navsel');nav.classList.toggle('sel',i>0);
+ show(s.show);point(s.to,!s.type);ms=1300;
+ if(s.type){ms=typeIn('cx-name','Polynite',500,90);ms=typeIn('cx-url','https://mcp.polynite.io/',ms+250,55)+300;T(function(){point(s.to,true)},ms);ms+=1300}
+ if(s.then){T(function(){if(s.then.show)show(s.then.show);point(s.then.to,true);if(s.then.sw)T(function(){document.getElementById('cx-sw').classList.add('on')},850)},ms);ms+=1500}
+ if(s.after)T(function(){show(s.after);nav.classList.add('sel')},ms),ms+=1100;
+ if(s.active)T(function(){show(['sheet','listlbl','item']);document.getElementById('cx-go').hidden=true;document.getElementById('cx-ok').hidden=false;document.getElementById('cx-lbl').textContent='Active'},ms),ms+=1500;
+ if(s.chat){T(function(){show(['chat','chip']);var t='Create a colourful block tower with Polynite',e=document.getElementById('cx-typed');for(var k=1;k<=t.length;k++)(function(n){T(function(){e.textContent=t.slice(0,n)},n*35)})(k)},ms);ms+=1900;
+  T(function(){document.getElementById('cx-typed').textContent='';show(['chat','chip','sent','ph'])},ms);ms+=900;T(function(){show(['chat','chip','sent','reply','ph']);tower()},ms);ms+=3200}
+ ms+=700;t0=performance.now();dur=ms;
+ if(playing&&!user||playing&&user)T(function(){go((step+1)%H[host].steps.length)},ms)}
+function tick(){bar.style.width=playing?Math.min(100,(performance.now()-t0)/dur*100)+'%':bar.style.width;requestAnimationFrame(tick)}
+function setHost(h){host=h;document.querySelectorAll('.cx-tabs button').forEach(function(b){b.setAttribute('aria-selected',b.dataset.host===h)});labels();renderList();go(0,true)}
+document.querySelectorAll('.cx-tabs button').forEach(function(b){b.onclick=function(){setHost(b.dataset.host)}});
+playB.onclick=function(){playing=!playing;playB.textContent=playing?'Pause':'Play';if(playing)go(step,true);else clear()};
+document.getElementById('cx-again').onclick=function(){playing=true;playB.textContent='Pause';go(0,true)};
+document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){var v=b.dataset.copy,s=b.querySelector('small')||b,o=s.textContent;(navigator.clipboard?navigator.clipboard.writeText(v):Promise.reject()).then(function(){s.textContent='Copied ✓';setTimeout(function(){s.textContent=o},1600)},function(){})})});
+if(reduce)playB.textContent='Play';
+var start=function(){labels();renderList();go(0,true)};
+if('IntersectionObserver' in window&&!reduce){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){io.disconnect();start()}});io.observe(W);labels();renderList();mark()}else start();
+requestAnimationFrame(tick);
+})();
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What address do I use to connect Polynite to Claude or ChatGPT?","acceptedAnswer":{"@type":"Answer","text":"Add a custom connector (Claude) or a custom MCP server (ChatGPT) named Polynite with the address https://mcp.polynite.io/, then sign in to Polynite and allow access."}},{"@type":"Question","name":"I don't see Add custom connector.","acceptedAnswer":{"@type":"Answer","text":"Custom connectors depend on your plan. On a Team or Enterprise workspace an owner or administrator adds the connector once; then each member connects and signs in."}},{"@type":"Question","name":"The assistant answers without using Polynite.","acceptedAnswer":{"@type":"Answer","text":"Turn Polynite on for the conversation (Claude: + then Connectors; ChatGPT: @Polynite or the tools menu), or name it in your message."}}]}</script>

@@ -67,6 +67,10 @@
     "docs/sharing": {
       "description": "Learn to mint an interactive Polynite link, check sharing options and access, and choose between an explorable scene and a recorded MP4.",
       "title": "Mint Link Guide — Share Interactive 3D Scenes | Polynite"
+    },
+    "connect": {
+      "title": "Connect Polynite to Claude or ChatGPT — MCP Setup | Polynite",
+      "description": "Add Polynite to Claude or ChatGPT in two minutes: one MCP server address, a sign-in, then ask for 3D scenes, physics and videos in plain words. Animated walkthrough."
     }
   }
 }
