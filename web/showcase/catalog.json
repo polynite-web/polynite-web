@@ -62,6 +62,36 @@
       "scene": "https://polynite.io/showcase/data/floating-islands-v1.scene"
     },
     {
+      "id": "floating-island",
+      "atelier": "floating-island-20261201",
+      "title": "A Floating Island: the simplest place to start",
+      "category": "Landscapes that adapt",
+      "environment": "Sky",
+      "summary": "One island hanging in a clear sky: a grass plateau, a second level set on top of it, the stairs that form between the two and a pair of trees at the summit. Three MCP calls, and a good first scene to open and change.",
+      "prompt": "Build one floating island in Polynite through MCP. Start with scene.controls {command:'terrace_style', base:'floating', cliff:'boulders', trees:'facets'} so the ground hangs in the sky on boulder cliffs. Add the island with terrace_add {x:0, z:0, w:14, d:10, level:4, edge:'cliff'}, then put a higher level on top of it with terrace_add {x:-2, z:1, w:6, d:5, level:7, edge:'cliff'}: the stairs between the two levels form by themselves. Call terrace_grow {over:3} so grass and trees grow. Keep a clear blue sky and a low sun, and frame the island from slightly above, about 24 m away. To go further, add a second island elsewhere with another terrace_add and join them with build.bridge {id, points, style:'rope'}.",
+      "tags": [
+        "Floating islands",
+        "Procedural",
+        "MCP",
+        "Starter",
+        "Editable"
+      ],
+      "version": 1,
+      "kind": "showcase",
+      "capabilities": [],
+      "compatibility": {
+        "browser": "not_verified"
+      },
+      "scene_sha256": "da522108d7e52e5aff7ca17ca39caa868d29de9a5144b3f102837a7a591c7f8d",
+      "media": {
+        "video": "https://polynite.io/atelier/media/floating-island-20261201.mp4",
+        "poster": "https://polynite.io/atelier/media/floating-island-20261201.jpg"
+      },
+      "url": "https://explore.polynite.io/showcase/#floating-island",
+      "open": "https://polynite.io/showcase/view?id=floating-island",
+      "scene": "https://polynite.io/showcase/data/floating-island-v1.scene"
+    },
+    {
       "category": "Buildings that connect",
       "level": "Advanced",
       "capabilities": [

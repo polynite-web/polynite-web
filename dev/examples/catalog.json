@@ -3265,6 +3265,36 @@
       "scene": "https://polynite.io/showcase/data/floating-islands-v1.scene"
     },
     {
+      "id": "floating-island",
+      "atelier": "floating-island-20261201",
+      "title": "A Floating Island: the simplest place to start",
+      "category": "Living landscapes",
+      "environment": "Sky",
+      "summary": "One island hanging in a clear sky: a grass plateau, a second level set on top of it, the stairs that form between the two and a pair of trees at the summit. Three MCP calls, and a good first scene to open and change.",
+      "prompt": "Build one floating island in Polynite through MCP. Start with scene.controls {command:'terrace_style', base:'floating', cliff:'boulders', trees:'facets'} so the ground hangs in the sky on boulder cliffs. Add the island with terrace_add {x:0, z:0, w:14, d:10, level:4, edge:'cliff'}, then put a higher level on top of it with terrace_add {x:-2, z:1, w:6, d:5, level:7, edge:'cliff'}: the stairs between the two levels form by themselves. Call terrace_grow {over:3} so grass and trees grow. Keep a clear blue sky and a low sun, and frame the island from slightly above, about 24 m away. To go further, add a second island elsewhere with another terrace_add and join them with build.bridge {id, points, style:'rope'}.\n\nReference: https://explore.polynite.io/showcase/#floating-island",
+      "tags": [
+        "Floating islands",
+        "Procedural",
+        "MCP",
+        "Starter",
+        "Editable"
+      ],
+      "version": 1,
+      "kind": "showcase",
+      "capabilities": [],
+      "compatibility": {
+        "browser": "not_verified"
+      },
+      "scene_sha256": "da522108d7e52e5aff7ca17ca39caa868d29de9a5144b3f102837a7a591c7f8d",
+      "media": {
+        "video": "https://polynite.io/atelier/media/floating-island-20261201.mp4",
+        "poster": "https://polynite.io/atelier/media/floating-island-20261201.jpg"
+      },
+      "url": "https://explore.polynite.io/showcase/#floating-island",
+      "open": "https://polynite.io/showcase/view?id=floating-island",
+      "scene": "https://polynite.io/showcase/data/floating-island-v1.scene"
+    },
+    {
       "id": "infinite-flight",
       "atelier": "infinite-flight-20261017-075557-portrait",
       "title": "An Endless Flight",
@@ -3445,11 +3475,11 @@
     },
     {
       "id": "d11-long-battle",
-      "atelier": "d11-long-battle-20261119b",
+      "atelier": "d11-long-battle-20261124a",
       "title": "D11: the two-minute battle",
       "category": "Games with a mind",
       "environment": "Neon arena",
-      "summary": "Two minutes, 16:9. Caught in a trap, it fights back: a selfie under fire, a Nova blast spun out of its glowing belt, its one real crash and its mind's reboot, then a frenzied comeback and its song. Played by the game's own rules.",
+      "summary": "Two minutes, 16:9. Caught in a trap, it fights back: a selfie under fire, its one real crash and its mind's reboot, a frenzied comeback that downs the whole ring, a dance or two, then it charges everything it has into a Nova blast - and sings. Played by the game's own rules.",
       "prompt": "Make a small game in Polynite through MCP whose rules film themselves. Lay out an arena with scene.apply (objects, lights, emitters), then give it a mind: scene.apply {op:'nod', graphs:[{id:'guard', states:['up','down'], vars:{life:10}, rules:[{id:'hit', on:'every:0.1', when:'life < 3', do:[{op:'voice.say', voice:'drone_voice', say:'Shields low!'}, {op:'camera.move', at:'drone', zoom:0.6, time:2}]}]}]}. Each rule is an event, a condition and actions (voice.say, voice.sing, camera.move, emitter.fire, vfx.set, film.end). Then play a film of it with scene.cinematic {command:'film_play', name:'Long Battle (2 min)'} and record it with scene.cinematic {command:'record', format:'landscape'}. Use the linked scene as a starting point.\n\nReference: https://explore.polynite.io/showcase/#d11-long-battle",
       "tags": [
         "Game",
@@ -3459,20 +3489,148 @@
         "MCP",
         "Editable"
       ],
-      "version": 6,
+      "version": 7,
       "kind": "showcase",
       "capabilities": [],
       "compatibility": {
         "browser": "not_verified"
       },
-      "scene_sha256": "9995bab837cbbc9539649aee899fa41a06f8ffabdfa5bea80f80644f49497ac9",
+      "scene_sha256": "95458de34a2032efbc65bc92a0257febd66f1e78ee0f07f638f2501b2e452d40",
       "media": {
-        "video": "https://polynite.io/atelier/media/d11-long-battle-20261119b.mp4",
-        "poster": "https://polynite.io/atelier/media/d11-long-battle-20261119b.jpg"
+        "video": "https://polynite.io/atelier/media/d11-long-battle-20261124a.mp4",
+        "poster": "https://polynite.io/atelier/media/d11-long-battle-20261124a.jpg"
       },
       "url": "https://explore.polynite.io/showcase/#d11-long-battle",
       "open": "https://polynite.io/showcase/view?id=d11-long-battle",
-      "scene": "https://polynite.io/showcase/data/d11-long-battle-v6.scene"
+      "scene": "https://polynite.io/showcase/data/d11-long-battle-v7.scene"
+    },
+    {
+      "id": "wolf-full-moon",
+      "atelier": "wolf-full-moon-20261123b-portrait",
+      "title": "Under the Full Moon",
+      "category": "The Pack",
+      "environment": "Glade under the full moon",
+      "summary": "One take, 9:16. The pack climbs the hill at night; the grass bends under every paw and keeps a faint trail of glowing pollen. The she-wolf turns to you and speaks, then the whole pack sings to the full moon. Her words are yours to change in the Wolf world plugin.",
+      "prompt": "Make a wolf pack sing in Polynite through MCP. Open the linked scene: its creatures are living bodies the engine walks and gallops itself, and the grass bends under their paws and keeps a faint glowing trail (scene.interaction {command:'set', grass_trail:0.45, grass_glow:0.3}). Add the Wolf world plugin: scene.controls {command:'plugin_add', plugin:'wolf_world'}; its Words tab changes what the she-wolf says, or scene.ui {command:'click', target:'plugin_command', id:'wolf_world', name:'phrase', value:'Your own words!'}. Then scene.cinematic {command:'record', format:'portrait'} records the film.\n\nReference: https://explore.polynite.io/showcase/#wolf-full-moon",
+      "tags": [
+        "Creatures",
+        "Wolves",
+        "Voice",
+        "Grass",
+        "One take",
+        "MCP",
+        "Editable"
+      ],
+      "version": 2,
+      "layout": "portrait",
+      "kind": "showcase",
+      "capabilities": [],
+      "compatibility": {
+        "browser": "not_verified"
+      },
+      "scene_sha256": "f9ff01346bd8df9f60fcf2c68240eeed9c7d95517d31241d15a5b7700cfb6adc",
+      "media": {
+        "video": "https://polynite.io/atelier/media/wolf-full-moon-20261123b-portrait.mp4",
+        "poster": "https://polynite.io/atelier/media/wolf-full-moon-20261123b-portrait.jpg"
+      },
+      "url": "https://explore.polynite.io/showcase/#wolf-full-moon",
+      "open": "https://polynite.io/showcase/view?id=wolf-full-moon",
+      "scene": "https://polynite.io/showcase/data/wolf-full-moon-v2.scene"
+    },
+    {
+      "id": "wolf-full-moon-wide",
+      "atelier": "wolf-full-moon-20261123b-landscape",
+      "title": "Under the Full Moon (16:9)",
+      "category": "The Pack",
+      "environment": "Glade under the full moon",
+      "summary": "The same one take in 16:9: the climb through the glowing grass, the she-wolf's words and the pack's song to the full moon, with more of the night glade around them.",
+      "prompt": "Make a wolf pack sing in Polynite through MCP. Open the linked scene: its creatures are living bodies the engine walks and gallops itself, and the grass bends under their paws and keeps a faint glowing trail (scene.interaction {command:'set', grass_trail:0.45, grass_glow:0.3}). Add the Wolf world plugin: scene.controls {command:'plugin_add', plugin:'wolf_world'}; its Words tab changes what the she-wolf says, or scene.ui {command:'click', target:'plugin_command', id:'wolf_world', name:'phrase', value:'Your own words!'}. Then scene.cinematic {command:'record', format:'landscape'} records the film.\n\nReference: https://explore.polynite.io/showcase/#wolf-full-moon-wide",
+      "tags": [
+        "Creatures",
+        "Wolves",
+        "Voice",
+        "Grass",
+        "One take",
+        "MCP",
+        "Editable"
+      ],
+      "version": 2,
+      "kind": "showcase",
+      "capabilities": [],
+      "compatibility": {
+        "browser": "not_verified"
+      },
+      "scene_sha256": "f9ff01346bd8df9f60fcf2c68240eeed9c7d95517d31241d15a5b7700cfb6adc",
+      "media": {
+        "video": "https://polynite.io/atelier/media/wolf-full-moon-20261123b-landscape.mp4",
+        "poster": "https://polynite.io/atelier/media/wolf-full-moon-20261123b-landscape.jpg"
+      },
+      "url": "https://explore.polynite.io/showcase/#wolf-full-moon-wide",
+      "open": "https://polynite.io/showcase/view?id=wolf-full-moon-wide",
+      "scene": "https://polynite.io/showcase/data/wolf-full-moon-wide-v2.scene"
+    },
+    {
+      "id": "wolf-pack-glade",
+      "atelier": "wolf-pack-glade-20261122-portrait",
+      "title": "The Pack: the pups' surprise",
+      "category": "The Pack",
+      "environment": "Glade at moonrise",
+      "summary": "One take, 9:16. Five wolves race through a sunlit glade; one clears the fallen log, and at the top of the hill the two pups, late as always, tumble in behind them. Then the pack howls at the moon. Every paw is the engine's own gait, not an animation.",
+      "prompt": "Make a wolf pack run in Polynite through MCP. Open the linked scene: its creatures are living bodies the engine walks, gallops and leaps itself. Restyle their forest with the Wolf world plugin: scene.controls {command:'plugin_add', plugin:'wolf_world'}, then {command:'plugin_set', path:'wolf.style', value:1} for the glade (0 the night forest, 2 low-poly leaves). Each camera is one of the scene's films: scene.cinematic {command:'films'} lists them, {command:'film_play', name:\"Adults, the pups' surprise\"} plays this one, and {command:'record', format:'portrait'} records it.\n\nReference: https://explore.polynite.io/showcase/#wolf-pack-glade",
+      "tags": [
+        "Creatures",
+        "Wolves",
+        "Gallop",
+        "One take",
+        "MCP",
+        "Editable"
+      ],
+      "version": 1,
+      "layout": "portrait",
+      "kind": "showcase",
+      "capabilities": [],
+      "compatibility": {
+        "browser": "not_verified"
+      },
+      "scene_sha256": "d070d9c20e2917ffb02294dfa3391ab18236309062e189cb5fb7df37a4f44a73",
+      "media": {
+        "video": "https://polynite.io/atelier/media/wolf-pack-glade-20261122-portrait.mp4",
+        "poster": "https://polynite.io/atelier/media/wolf-pack-glade-20261122-portrait.jpg"
+      },
+      "url": "https://explore.polynite.io/showcase/#wolf-pack-glade",
+      "open": "https://polynite.io/showcase/view?id=wolf-pack-glade",
+      "scene": "https://polynite.io/showcase/data/wolf-pack-glade-v1.scene"
+    },
+    {
+      "id": "wolf-pack-glade-wide",
+      "atelier": "wolf-pack-glade-20261122-landscape",
+      "title": "The Pack: the pups' surprise (16:9)",
+      "category": "The Pack",
+      "environment": "Glade at moonrise",
+      "summary": "The same one take in 16:9: the adults' run, the leap over the log, the pups' late arrival on the hill and the howl at the moon, with more of the glade around them.",
+      "prompt": "Make a wolf pack run in Polynite through MCP. Open the linked scene: its creatures are living bodies the engine walks, gallops and leaps itself. Restyle their forest with the Wolf world plugin: scene.controls {command:'plugin_add', plugin:'wolf_world'}, then {command:'plugin_set', path:'wolf.style', value:1} for the glade (0 the night forest, 2 low-poly leaves). Each camera is one of the scene's films: scene.cinematic {command:'films'} lists them, {command:'film_play', name:\"Adults, the pups' surprise\"} plays this one, and {command:'record', format:'landscape'} records it.\n\nReference: https://explore.polynite.io/showcase/#wolf-pack-glade-wide",
+      "tags": [
+        "Creatures",
+        "Wolves",
+        "Gallop",
+        "One take",
+        "MCP",
+        "Editable"
+      ],
+      "version": 1,
+      "kind": "showcase",
+      "capabilities": [],
+      "compatibility": {
+        "browser": "not_verified"
+      },
+      "scene_sha256": "d070d9c20e2917ffb02294dfa3391ab18236309062e189cb5fb7df37a4f44a73",
+      "media": {
+        "video": "https://polynite.io/atelier/media/wolf-pack-glade-20261122-landscape.mp4",
+        "poster": "https://polynite.io/atelier/media/wolf-pack-glade-20261122-landscape.jpg"
+      },
+      "url": "https://explore.polynite.io/showcase/#wolf-pack-glade-wide",
+      "open": "https://polynite.io/showcase/view?id=wolf-pack-glade-wide",
+      "scene": "https://polynite.io/showcase/data/wolf-pack-glade-wide-v1.scene"
     }
   ]
 }

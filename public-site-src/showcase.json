@@ -37,6 +37,23 @@
       "version": 1
     },
     {
+      "id": "floating-island",
+      "atelier": "floating-island-20261201",
+      "title": "A Floating Island: the simplest place to start",
+      "category": "Living landscapes",
+      "environment": "Sky",
+      "summary": "One island hanging in a clear sky: a grass plateau, a second level set on top of it, the stairs that form between the two and a pair of trees at the summit. Three MCP calls, and a good first scene to open and change.",
+      "prompt": "Build one floating island in Polynite through MCP. Start with scene.controls {command:'terrace_style', base:'floating', cliff:'boulders', trees:'facets'} so the ground hangs in the sky on boulder cliffs. Add the island with terrace_add {x:0, z:0, w:14, d:10, level:4, edge:'cliff'}, then put a higher level on top of it with terrace_add {x:-2, z:1, w:6, d:5, level:7, edge:'cliff'}: the stairs between the two levels form by themselves. Call terrace_grow {over:3} so grass and trees grow. Keep a clear blue sky and a low sun, and frame the island from slightly above, about 24 m away. To go further, add a second island elsewhere with another terrace_add and join them with build.bridge {id, points, style:'rope'}.",
+      "tags": [
+        "Floating islands",
+        "Procedural",
+        "MCP",
+        "Starter",
+        "Editable"
+      ],
+      "version": 1
+    },
+    {
       "recipe": "handle-temple-garden",
       "category": "Interactive architecture",
       "environment": "Studio",
@@ -576,6 +593,7 @@
       "pitch": "Islands, bridges, paths and gardens that read the ground under them. Change the land or a landing and the connections adapt.",
       "primary": [
         "floating-islands",
+        "floating-island",
         "terrain-linked-bridge",
         "terrain-linked-garden",
         "terrain-linked-path",
