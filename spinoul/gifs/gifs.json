@@ -26,6 +26,30 @@
       "transparent": true
     },
     {
+      "id": "panther/sit-salute",
+      "spinoul": "panther",
+      "name": "Coco",
+      "gesture": "sit-salute",
+      "title": "Seated salute",
+      "url": "https://spinoul.polynite.io/gifs/panther/sit-salute.gif",
+      "width": 184,
+      "height": 240,
+      "loop_s": 1.5,
+      "transparent": true
+    },
+    {
+      "id": "panther/sit-salute-raise",
+      "spinoul": "panther",
+      "name": "Coco",
+      "gesture": "sit-salute-raise",
+      "title": "Seated, paw up to wave",
+      "url": "https://spinoul.polynite.io/gifs/panther/sit-salute-raise.gif",
+      "width": 172,
+      "height": 240,
+      "loop_s": 5.29,
+      "transparent": true
+    },
+    {
       "id": "tiger/salute",
       "spinoul": "tiger",
       "name": "Tiger",
@@ -47,6 +71,30 @@
       "width": 154,
       "height": 240,
       "loop_s": 5.67,
+      "transparent": true
+    },
+    {
+      "id": "tiger/sit-salute",
+      "spinoul": "tiger",
+      "name": "Tiger",
+      "gesture": "sit-salute",
+      "title": "Seated salute",
+      "url": "https://spinoul.polynite.io/gifs/tiger/sit-salute.gif",
+      "width": 178,
+      "height": 240,
+      "loop_s": 1.5,
+      "transparent": true
+    },
+    {
+      "id": "tiger/sit-salute-raise",
+      "spinoul": "tiger",
+      "name": "Tiger",
+      "gesture": "sit-salute-raise",
+      "title": "Seated, paw up to wave",
+      "url": "https://spinoul.polynite.io/gifs/tiger/sit-salute-raise.gif",
+      "width": 174,
+      "height": 240,
+      "loop_s": 5.62,
       "transparent": true
     },
     {
@@ -74,6 +122,30 @@
       "transparent": true
     },
     {
+      "id": "wolf/sit-salute",
+      "spinoul": "wolf",
+      "name": "Wolf",
+      "gesture": "sit-salute",
+      "title": "Seated salute",
+      "url": "https://spinoul.polynite.io/gifs/wolf/sit-salute.gif",
+      "width": 150,
+      "height": 240,
+      "loop_s": 1.5,
+      "transparent": true
+    },
+    {
+      "id": "wolf/sit-salute-raise",
+      "spinoul": "wolf",
+      "name": "Wolf",
+      "gesture": "sit-salute-raise",
+      "title": "Seated, paw up to wave",
+      "url": "https://spinoul.polynite.io/gifs/wolf/sit-salute-raise.gif",
+      "width": 146,
+      "height": 240,
+      "loop_s": 5.46,
+      "transparent": true
+    },
+    {
       "id": "rat/salute",
       "spinoul": "rat",
       "name": "Rat",
@@ -95,6 +167,30 @@
       "width": 146,
       "height": 240,
       "loop_s": 5.67,
+      "transparent": true
+    },
+    {
+      "id": "rat/sit-salute",
+      "spinoul": "rat",
+      "name": "Rat",
+      "gesture": "sit-salute",
+      "title": "Seated salute",
+      "url": "https://spinoul.polynite.io/gifs/rat/sit-salute.gif",
+      "width": 200,
+      "height": 240,
+      "loop_s": 1.5,
+      "transparent": true
+    },
+    {
+      "id": "rat/sit-salute-raise",
+      "spinoul": "rat",
+      "name": "Rat",
+      "gesture": "sit-salute-raise",
+      "title": "Seated, paw up to wave",
+      "url": "https://spinoul.polynite.io/gifs/rat/sit-salute-raise.gif",
+      "width": 202,
+      "height": 240,
+      "loop_s": 6.54,
       "transparent": true
     }
   ]
