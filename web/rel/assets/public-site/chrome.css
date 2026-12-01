@@ -2,13 +2,3 @@
 
 /* Neutral links; only the current section receives a persistent marker. */
 .primary-nav a[aria-current=page]{box-shadow:inset 0 -2px currentColor;font-weight:650}.primary-nav a:hover{text-decoration:underline;text-underline-offset:6px}
-
-/* Spinoul in the navigation: two little paw prints step out beside it on hover (spinoul.polynite.io's own paw, pink) */
-.primary-nav a.nav-spinoul{position:relative}
-.primary-nav a.nav-spinoul::before,.primary-nav a.nav-spinoul::after{content:"";position:absolute;width:15px;height:15px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23ff8cc0'%3E%3Cellipse cx='12' cy='16.5' rx='5.2' ry='4.4'/%3E%3Ccircle cx='5.6' cy='10.2' r='2.3'/%3E%3Ccircle cx='9.6' cy='6.4' r='2.3'/%3E%3Ccircle cx='14.4' cy='6.4' r='2.3'/%3E%3Ccircle cx='18.4' cy='10.2' r='2.3'/%3E%3C/svg%3E") center/contain no-repeat;opacity:0;pointer-events:none;transform:scale(.3) rotate(-25deg);transition:opacity .18s ease,transform .3s cubic-bezier(.2,1.6,.4,1)}
-.primary-nav a.nav-spinoul::before{right:-19px;top:-1px}
-.primary-nav a.nav-spinoul::after{right:-33px;top:-13px;transition-delay:.12s}
-.primary-nav a.nav-spinoul:hover::before,.primary-nav a.nav-spinoul:focus-visible::before{opacity:1;transform:scale(1) rotate(18deg)}
-.primary-nav a.nav-spinoul:hover::after,.primary-nav a.nav-spinoul:focus-visible::after{opacity:.75;transform:scale(.85) rotate(30deg)}
-.primary-nav a.nav-spinoul:hover{color:#ffc3df}
-@media (prefers-reduced-motion:reduce){.primary-nav a.nav-spinoul::before,.primary-nav a.nav-spinoul::after{transition:none}}
