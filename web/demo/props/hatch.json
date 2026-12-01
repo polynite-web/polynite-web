@@ -1,0 +1,214 @@
+{
+ "op": "create",
+ "id": "hatch",
+ "t": "form",
+ "recipe": "hatch",
+ "res": 0.01,
+ "materials": {
+  "stone": {
+   "color": [
+    0.5,
+    0.48,
+    0.45
+   ],
+   "ao": 1,
+   "edge": 0.5,
+   "edge_color": [
+    0.72,
+    0.7,
+    0.66
+   ]
+  },
+  "void": {
+   "color": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "ao": 0
+  },
+  "oak": {
+   "m": "wood",
+   "color": [
+    0.42,
+    0.26,
+    0.14
+   ],
+   "ao": 1,
+   "edge": 0.35
+  },
+  "iron": {
+   "m": "metal",
+   "color": [
+    0.19,
+    0.19,
+    0.2
+   ],
+   "metal": 0.85,
+   "rough": 0.5,
+   "ao": 1,
+   "edge": 0.6,
+   "edge_color": [
+    0.52,
+    0.52,
+    0.55
+   ]
+  }
+ },
+ "forms": [
+  {
+   "id": "curb",
+   "material": "stone",
+   "shape": [
+    "sub",
+    {
+     "kind": "box",
+     "at": [
+      0,
+      0.08,
+      0
+     ],
+     "size": [
+      0.86,
+      0.08,
+      0.86
+     ],
+     "round": 0.015,
+     "disp": {
+      "amp": 0.004,
+      "freq": 9
+     }
+    },
+    {
+     "kind": "box",
+     "at": [
+      0,
+      0.08,
+      0
+     ],
+     "size": [
+      0.7,
+      0.2,
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "capstones",
+   "material": "stone",
+   "shape": {
+    "kind": "box",
+    "at": [
+     0.78,
+     0.165,
+     0
+    ],
+    "size": [
+     0.0768,
+     0.012,
+     0.22
+    ],
+    "round": 0.01,
+    "polar": {
+     "n": 4
+    }
+   }
+  },
+  {
+   "id": "void",
+   "material": "void",
+   "shape": {
+    "kind": "box",
+    "at": [
+     0,
+     0.012,
+     0
+    ],
+    "size": [
+     0.7,
+     0.01,
+     0.7
+    ]
+   }
+  },
+  {
+   "id": "lid",
+   "material": "oak",
+   "shape": {
+    "kind": "box",
+    "at": [
+     0,
+     0.78,
+     -0.91
+    ],
+    "size": [
+     0.7,
+     0.7,
+     0.04
+    ],
+    "round": 0.008,
+    "disp": {
+     "amp": 0.002,
+     "freq": 25
+    }
+   }
+  },
+  {
+   "id": "lid_bands",
+   "material": "iron",
+   "shape": [
+    "add",
+    {
+     "kind": "box",
+     "at": [
+      0,
+      0.38,
+      -0.91
+     ],
+     "size": [
+      0.71,
+      0.04,
+      0.05
+     ],
+     "round": 0.004
+    },
+    {
+     "kind": "box",
+     "at": [
+      0,
+      1.18,
+      -0.91
+     ],
+     "size": [
+      0.71,
+      0.04,
+      0.05
+     ],
+     "round": 0.004
+    }
+   ]
+  },
+  {
+   "id": "lid_ring",
+   "material": "iron",
+   "shape": {
+    "kind": "torus",
+    "at": [
+     0,
+     0.78,
+     -0.85
+    ],
+    "r": [
+     0.06,
+     0.01
+    ],
+    "rot": [
+     0,
+     90,
+     0
+    ]
+   }
+  }
+ ]
+}

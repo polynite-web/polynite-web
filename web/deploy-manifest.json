@@ -1,26 +1,26 @@
 {
   "format": 1,
   "tier": "release",
-  "version": "v0606",
-  "sourceVersion": "v0600",
-  "engineBase": "engine/d161193e92f06a125f4df4ae8013c65e3e6b4c31b962f28eff833c4b74f35a95/",
+  "version": "v0608",
+  "sourceVersion": "v0604",
+  "engineBase": "engine/eb106b2be2cdfb222b41358b0ccee09d827c5a5ecac515181b02f222e726e4b4/",
   "engineHistory": [
+    "engine/eb106b2be2cdfb222b41358b0ccee09d827c5a5ecac515181b02f222e726e4b4/",
     "engine/d161193e92f06a125f4df4ae8013c65e3e6b4c31b962f28eff833c4b74f35a95/",
-    "engine/ae0382a9b608a6195427ee93fd48c529ed2bb68c86261799f1d9aeeef4973907/",
-    "engine/3eeff9f84aa36057bed13a5df03b1bb3cc08378b6d25edd2c755b39f4770904d/"
+    "engine/ae0382a9b608a6195427ee93fd48c529ed2bb68c86261799f1d9aeeef4973907/"
   ],
   "files": {
     "404.html": {
-      "bytes": 5831,
-      "sha256": "6b40eb505f9169c8cc46dd93ec44f63b588c81b31729b6bf8bc6a90aac580f17"
+      "bytes": 5947,
+      "sha256": "c1443374bda48b541498275dc81f4541076d36e7531ded167d1f89d185e03c9b"
     },
     "404.html.br": {
-      "bytes": 1466,
-      "sha256": "52d0792f9978901f1a4b92f3f5c9622ff8460e655484e96f2320fa3e8cdd5ec5"
+      "bytes": 1499,
+      "sha256": "9058605682410bec9582bee182ebcd58d88afaca7d3e6ac3f2efab45910934d9"
     },
     "404.html.gz": {
-      "bytes": 1677,
-      "sha256": "361523c67543e628e70ab00b3156a75c5a483d643815175a62a7fe0a08e1b0ee"
+      "bytes": 1721,
+      "sha256": "3b3f05e7d1fd1a694b4f78b76572ce1b9993091a9bc993016b63c1b6bc475787"
     },
     "Rc/defaults/app.json": {
       "bytes": 515,
@@ -80,39 +80,39 @@
     },
     "app.html": {
       "bytes": 83849,
-      "sha256": "064a096a2c6ca1d47ba78a268ffa3d7bb2656e897a373656a42cd4c177bb1848"
+      "sha256": "3d98adf48eb15028490c13b9d71cb62048bf554b3bbcd6a38fec77716d813054"
     },
     "app.html.br": {
-      "bytes": 25255,
-      "sha256": "fc5d8744523371e260a2baf6b6aa5366aa2ece0a4d70eed32d2c92d908b05c43"
+      "bytes": 25252,
+      "sha256": "2ee825426f445276d528ffdcc6685813f3dc3a9db6ead3f372226407baf32d3d"
     },
     "app.html.gz": {
-      "bytes": 26565,
-      "sha256": "a033976c38b873bfbe8b6e45856661d929fc49d904972f0e1b6189ef6b0bf3eb"
+      "bytes": 26563,
+      "sha256": "752b53eb563874f94085d8a780f4fde627608717bf060344b869fe4c5e6371eb"
     },
     "app.js": {
       "bytes": 364027,
-      "sha256": "8c559724ce0d6562bdb3da4b59c449f08971f830ab6635a849f182733a2ff2b5"
+      "sha256": "c6dda0b510ed86d6d1b87b56a4f19fdc9fc3aae4a446a22ed13a065b241326e3"
     },
     "app.js.br": {
-      "bytes": 85312,
-      "sha256": "335da2b56419f96324647ea5dac979018f2ec9813d9b51fbf25fdfa6e29e4cc3"
+      "bytes": 85310,
+      "sha256": "78e1f46d0ac55517522767a3257e9634d14677c64d6e81104731670010cdec61"
     },
     "app.js.gz": {
-      "bytes": 91494,
-      "sha256": "4194ac1eb388c8baf337c7764ade7b2754842c31e7538c0757a6a93d3cffc070"
+      "bytes": 91492,
+      "sha256": "f27055d705d7e31e7e2ec54101566c67ab95ecddb0ca8ea2e68a9ea80991837e"
     },
     "app.wasm": {
-      "bytes": 10308352,
-      "sha256": "7c195a6191579c97636a90e8229391faf562c800d511e3a0420bd5b2389687f9"
+      "bytes": 11036378,
+      "sha256": "00c3ad23db4a5e335747a4748927544c1856837696e9628b735a75806fb26651"
     },
     "app.wasm.br": {
-      "bytes": 3440287,
-      "sha256": "f543b089b2de7f3eeccbcb08234846d65c9d91f4f5b53575859da5d378dcd0b7"
+      "bytes": 3581545,
+      "sha256": "871dab9c99606835d35d301a378aa9a1cf0b2ae43567929ffe11babfe9118d49"
     },
     "app.wasm.gz": {
-      "bytes": 4012393,
-      "sha256": "84f3574593a0b6274e6a388c5729e273decce041506fbb39ac4b055696db60c7"
+      "bytes": 4243881,
+      "sha256": "d6b4082332d813cc5640484342d2a47e0b9c63805ccc95d60149cfac953354e7"
     },
     "apps/dice.app.json": {
       "bytes": 1547,
@@ -382,6 +382,10 @@
       "bytes": 1746940,
       "sha256": "5ff0b06278f64fca921f38c44bad609c6835332df72243559ce4518f7d0efb22"
     },
+    "assets/banner/61dbd7dc-abb1-4e67-835a-c672e1030eeass.jpg": {
+      "bytes": 2310058,
+      "sha256": "0aaaf4c2d5bfd36a9adceb5091295e4febf8ef6489e939da61e0ea847257a10d"
+    },
     "assets/banner/8b171b9e-a919-4f51-be1b-3125c50ff3a7.png": {
       "bytes": 2320097,
       "sha256": "8a5622c8c79d6019be969b63a31de9ff1c0ab95317e69a5ec4fa08dc803ec2f9"
@@ -574,17 +578,29 @@
       "bytes": 1146,
       "sha256": "538225450d57d8029c4794db900e26deead3ac81adca0c2db1a4aef91a35f93a"
     },
+    "assets/public-site/chrome-c44c47efe443.css": {
+      "bytes": 4737,
+      "sha256": "7a3e605dbacd93eb8c16dd63081763de05435361d490599a48d1c59e20b6cbe7"
+    },
+    "assets/public-site/chrome-c44c47efe443.css.br": {
+      "bytes": 1449,
+      "sha256": "2bfd240b7eb454c1e63bd0888df2d1fba7dc65facaf5fee79e9d37223a774458"
+    },
+    "assets/public-site/chrome-c44c47efe443.css.gz": {
+      "bytes": 1577,
+      "sha256": "6e912feb8230c6f2bde4f06dd1e147a3427235e9b413eeef015396d6f4ef53be"
+    },
     "assets/public-site/chrome.css": {
-      "bytes": 3369,
-      "sha256": "02b93c33f4deeb7f4451c23e8c6798150c38707f64107cb1ea5db3a79776cc4c"
+      "bytes": 4737,
+      "sha256": "7a3e605dbacd93eb8c16dd63081763de05435361d490599a48d1c59e20b6cbe7"
     },
     "assets/public-site/chrome.css.br": {
-      "bytes": 973,
-      "sha256": "95cedb57ee3fb6c4ed193aff4bcd7a4a3624c69e1782ddd15f1b08016ad93f77"
+      "bytes": 1449,
+      "sha256": "2bfd240b7eb454c1e63bd0888df2d1fba7dc65facaf5fee79e9d37223a774458"
     },
     "assets/public-site/chrome.css.gz": {
-      "bytes": 1087,
-      "sha256": "558a4c67c80a7f25c473a8ab859b74c3621080c4bc9fe10bf8c0ecd841728eda"
+      "bytes": 1577,
+      "sha256": "6e912feb8230c6f2bde4f06dd1e147a3427235e9b413eeef015396d6f4ef53be"
     },
     "assets/public-site/recipes-96d4c1182c64.js": {
       "bytes": 1620,
@@ -799,16 +815,16 @@
       "sha256": "89e6be489e42bbf9183f4a4da3b74351936e3616c1c50ca334ff17da5d4ac925"
     },
     "atelier/manifest.json": {
-      "bytes": 35652,
-      "sha256": "8307def19b19d808bea25b72e5651b4727580bdabcc21e5034721ad59ab3ace0"
+      "bytes": 36734,
+      "sha256": "f8aef90ed55f88d3ea7a99ea0abfbde62a03dcbd2e7f55188ab7ea485a64f566"
     },
     "atelier/manifest.json.br": {
-      "bytes": 7779,
-      "sha256": "394e173787b7893d35cc7085a39c254418f66a500e8df8911c5fe2aa021229c0"
+      "bytes": 8005,
+      "sha256": "770fd3a8964253ca1f9e6f294e0ca64ce62bec1306e9fc96c2be4449478aac1e"
     },
     "atelier/manifest.json.gz": {
-      "bytes": 8078,
-      "sha256": "a5d6b9c514dc116b4eb5e55e25926e75e114a65e61d731f79a52367a91fd0f66"
+      "bytes": 8303,
+      "sha256": "50962456782e3c412b48cce8547cfabbd5382cc10b073732c55e72786124b13e"
     },
     "atelier/view.html": {
       "bytes": 1532,
@@ -1042,29 +1058,441 @@
       "bytes": 254208,
       "sha256": "e11c8d44219e8977a9bbbf0cd146295edcd2aabcfbbb17a0ebc6c32e0403b057"
     },
+    "demo/props/altar.json": {
+      "bytes": 5367,
+      "sha256": "3bb298bb5760184a11d255d8673979dfe8cea032ef120e11c7e0e667ecf3c4c2"
+    },
+    "demo/props/altar.json.br": {
+      "bytes": 888,
+      "sha256": "32f7dba9dd5197d11957d7ad8837598c99d024e7f9173e1f1d68e5d6d1f2409d"
+    },
+    "demo/props/altar.json.gz": {
+      "bytes": 912,
+      "sha256": "0beba9b571e72dcb3c3ed5299d7afb0f723a66120530f97fa125beacd2f06d21"
+    },
+    "demo/props/amulet.json": {
+      "bytes": 3941,
+      "sha256": "30afde89f7b7d644e009ac5a3f01f426ba50a2396c24b9781e67fa4f72b6de56"
+    },
+    "demo/props/amulet.json.br": {
+      "bytes": 697,
+      "sha256": "cb47ea559b11c79efb9d5f1a95d8c549db4a624088cc9a2ead02cb120884500a"
+    },
+    "demo/props/amulet.json.gz": {
+      "bytes": 725,
+      "sha256": "6e171196456e382cc40660daae22cef0855780212755d7bb04966bbd9d9c1277"
+    },
+    "demo/props/barrel.json": {
+      "bytes": 4045,
+      "sha256": "3c52d35d22e2a31d1aed31e4073ecdb0c268fb7b9f016e22538b11824a5af955"
+    },
+    "demo/props/barrel.json.br": {
+      "bytes": 579,
+      "sha256": "70f7ded16687a20eca3470ba73332d6ff956768af57da15f96e4cc028d60ad4b"
+    },
+    "demo/props/barrel.json.gz": {
+      "bytes": 606,
+      "sha256": "1f1062542fed36a501ff4f3fe75229bd9e208e0fededca95d49c2810612d03e2"
+    },
+    "demo/props/bones.json": {
+      "bytes": 2210,
+      "sha256": "13d0808443a949ded9f632fc4b14ea08d33f5dbd7f8b3437f0008a8983df37e1"
+    },
+    "demo/props/bones.json.br": {
+      "bytes": 326,
+      "sha256": "200931ffa9dda1e606136b2804855b1e968dfc6a1375b90668f51ac762fc3766"
+    },
+    "demo/props/bones.json.gz": {
+      "bytes": 357,
+      "sha256": "2ea39bc7e61dc17d9407f540a4a2086f08b0c0e4ce968d5461db037d542174ef"
+    },
+    "demo/props/candles.json": {
+      "bytes": 4838,
+      "sha256": "a5e8dfe351b4c1439a79ca5c5a206912f35ecc0507a8b43cd0f21504aeb98760"
+    },
+    "demo/props/candles.json.br": {
+      "bytes": 633,
+      "sha256": "4cfe56a274b971a2afd19ee578560980a17f6ff04fa3d504308306ee2a055ee2"
+    },
+    "demo/props/candles.json.gz": {
+      "bytes": 648,
+      "sha256": "dd1422da545a6f52a0c01b522174ac8ed7c1a35afdcafc34aac8ec9fb7a27e5c"
+    },
+    "demo/props/cauldron.json": {
+      "bytes": 2989,
+      "sha256": "8ad9db49dc6d044cff0f1297a56650c342df98fd3d47e7e09846d03df3d0badc"
+    },
+    "demo/props/cauldron.json.br": {
+      "bytes": 625,
+      "sha256": "13de25aa4a9ff2782b6f9cb789def5f41d0d97a42ec3ca314907518c8d67de9d"
+    },
+    "demo/props/cauldron.json.gz": {
+      "bytes": 633,
+      "sha256": "8b1bb597e7ebe68f68689ed5a1ec3f248e8ffa30fa8a4f9c0697f517dbd3e220"
+    },
+    "demo/props/chest.json": {
+      "bytes": 3606,
+      "sha256": "2c6007f83fefcee8f48770d26d73c4cc3f71b95e70d54668712172d2327c07bd"
+    },
+    "demo/props/chest.json.br": {
+      "bytes": 726,
+      "sha256": "e16b2457014fb9083dd60a0d6bc3b3da00afbed6fb63aff5adfd69476be6ded0"
+    },
+    "demo/props/chest.json.gz": {
+      "bytes": 744,
+      "sha256": "02c3c40574ebad88b1080e5b68e8b43ee1bd4a27f6bb464cb52c9d40d7a1122a"
+    },
+    "demo/props/coin.json": {
+      "bytes": 1384,
+      "sha256": "e2ede95d847d215edc269d462d54665b1fb4e5a17087285c8519ff86f7205ef7"
+    },
+    "demo/props/coin.json.br": {
+      "bytes": 354,
+      "sha256": "639a0a826812f04be080bacb8ded1b2d6c5c6ce5c4b61f52b43f5342607df03b"
+    },
+    "demo/props/coin.json.gz": {
+      "bytes": 367,
+      "sha256": "01d7e84ddf7bd1fde0129b56c303455b4a041a3544c6773ad79c020faab1188a"
+    },
+    "demo/props/coins.json": {
+      "bytes": 9750,
+      "sha256": "73d2b7c4bf9f671e7240ed463d54bc3124d02551183e8224bcda85550584812c"
+    },
+    "demo/props/coins.json.br": {
+      "bytes": 892,
+      "sha256": "11c5dd1672d909f3093e89ff03a7396c9a3f6d1678c7c1ac5c6a39a27724a6b9"
+    },
+    "demo/props/coins.json.gz": {
+      "bytes": 936,
+      "sha256": "759f52d7efe28287d19b1389bfb1ebf70e7db99c44be0b5d4c14fef016a296d3"
+    },
+    "demo/props/cork.json": {
+      "bytes": 708,
+      "sha256": "06b51f6477101dfe8b94afab7b7d169960e57c433351ccbabb5f38c1a7e5985f"
+    },
+    "demo/props/cork.json.br": {
+      "bytes": 262,
+      "sha256": "38de780bd31de667aef2ca7d05cd6e58c4181d72d76d832767794e94fbc2542a"
+    },
+    "demo/props/cork.json.gz": {
+      "bytes": 278,
+      "sha256": "80657d6b0250461588c3d9e7fbb211534c5c8a567aac6b0d640ac67b7ee64b6d"
+    },
+    "demo/props/crate.json": {
+      "bytes": 3047,
+      "sha256": "d6a6d153ccdaa9cd3a09a28eb77d15aec8c63408e5f117d3aa3687b236b1fac9"
+    },
+    "demo/props/crate.json.br": {
+      "bytes": 482,
+      "sha256": "c94d8e30e33df1559684a1125276a17b18bfea281865a4223636f3e28585a263"
+    },
+    "demo/props/crate.json.gz": {
+      "bytes": 511,
+      "sha256": "c6449343677e3924d31ab14265de36216ad638da6571a2831651af35ed0c4c78"
+    },
+    "demo/props/crown.json": {
+      "bytes": 9541,
+      "sha256": "e9a0b154bd6ed54d2e1c6502946c27380d828ec39c4e32e4d6cb35c7c997a983"
+    },
+    "demo/props/crown.json.br": {
+      "bytes": 911,
+      "sha256": "4bf8c2ed9a2e5c9937d370cf0cb420c43d47720ab0a861ddc839efe3fea06522"
+    },
+    "demo/props/crown.json.gz": {
+      "bytes": 976,
+      "sha256": "609a74238d52fcb750b8cb823fefd13c388ac7aaba34b761ee7ff556c4b86a48"
+    },
+    "demo/props/door.json": {
+      "bytes": 3252,
+      "sha256": "0309448b5e8d445663019e6ab3876d3d0aeb684b49e644fe05a0a79ccc4baa98"
+    },
+    "demo/props/door.json.br": {
+      "bytes": 511,
+      "sha256": "75e2065386a65599a28283e7322005f707691a039ef71c02afed7c3a194d2ffa"
+    },
+    "demo/props/door.json.gz": {
+      "bytes": 538,
+      "sha256": "3867a5a8efb12ae3f21420e3ff3c1ac0bebacfef6e3143ff792753ae0153b415"
+    },
+    "demo/props/door_low.json": {
+      "bytes": 1966,
+      "sha256": "02328b3f5ecd0a37e0ca349f22712b0f778975a13cee66d1651ca8cab2a87017"
+    },
+    "demo/props/door_low.json.br": {
+      "bytes": 478,
+      "sha256": "8e73194704efb986a2b40a006ff9185cafe9a53cc07176dcef39147c69bd8f55"
+    },
+    "demo/props/door_low.json.gz": {
+      "bytes": 503,
+      "sha256": "8496ffbff44109882ae80c9a25ccc6e727f4eeef10934f16cac927025a73f9b5"
+    },
+    "demo/props/drop.json": {
+      "bytes": 417,
+      "sha256": "bb1d7ae62000f13bad153a7254fab5d15025d8ffdbd89c72c2cab2a52e34cc8f"
+    },
+    "demo/props/gems.json": {
+      "bytes": 14459,
+      "sha256": "d7717620d6789255594295983be4e5f8389fcc9fdc33ffa20dde3665f9c0fb48"
+    },
+    "demo/props/gems.json.br": {
+      "bytes": 765,
+      "sha256": "b6417fe2e62d7999106ddfa964c13b4f91375ab731a58bd398d4513cfee54bc4"
+    },
+    "demo/props/gems.json.gz": {
+      "bytes": 884,
+      "sha256": "b5951495c984cc61eb68e438fae590a85ea930bf474bac854a07e54b48d2e1ce"
+    },
+    "demo/props/hatch.json": {
+      "bytes": 2410,
+      "sha256": "d7b3e40bb2ae1f569d5f19eb38b54c11f2876dc940a7e507ea87c4465813403e"
+    },
+    "demo/props/hatch.json.br": {
+      "bytes": 561,
+      "sha256": "dc98ae9168a44d1dcd7162ad50e99559ac9623a71181dc57c7c1edd60389d4ac"
+    },
+    "demo/props/hatch.json.gz": {
+      "bytes": 580,
+      "sha256": "17846670da7bad94e36e5ba1b5ef7228c330ef52ac614c2f0a5b1b9ed54c2bb9"
+    },
+    "demo/props/heart.json": {
+      "bytes": 973,
+      "sha256": "c78ebb552371a44182e59243455a14182644c8a0c3487c6f2d116c959d21f851"
+    },
+    "demo/props/heart.json.br": {
+      "bytes": 301,
+      "sha256": "01c042833cf22fd23f22a126846ae3fb04f6adc99cee979309e3a9b7250d3c68"
+    },
+    "demo/props/heart.json.gz": {
+      "bytes": 325,
+      "sha256": "4580ab83665db57c304aae5bdcf3a4578fea2baab5f992b36e2f5b7a59d03b8f"
+    },
+    "demo/props/helmet.json": {
+      "bytes": 2987,
+      "sha256": "8b37b0d92884cbfc5b53fe1d18042441fe5ef6edfa17582a6b35acb1902a70a4"
+    },
+    "demo/props/helmet.json.br": {
+      "bytes": 517,
+      "sha256": "3bade53f34bcf55352a262793bd161fcc242cc49be1067cf544d79bc8ddb4a1d"
+    },
+    "demo/props/helmet.json.gz": {
+      "bytes": 527,
+      "sha256": "d9582035da310a8b260269a8381fae4c986851f81506e323617418e6f7b71627"
+    },
+    "demo/props/key.json": {
+      "bytes": 4622,
+      "sha256": "9acda87698a176c9659db1b1fc2a05ad4c0ec48721ff68bbfda92b351aa5ce0a"
+    },
+    "demo/props/key.json.br": {
+      "bytes": 744,
+      "sha256": "940a4ec9c75b091d7d64f8d296a41e04442fde41e199e15e9bfd444336f80243"
+    },
+    "demo/props/key.json.gz": {
+      "bytes": 776,
+      "sha256": "c339f788c3f5b17a804caeab0c1ce3c80b91493e4107b6ed884d0ce05b955cc0"
+    },
+    "demo/props/pillar.json": {
+      "bytes": 2028,
+      "sha256": "bd52f51807594251cdf66faaf634b2a093fd2091ae301989fe675fb04580bdec"
+    },
+    "demo/props/pillar.json.br": {
+      "bytes": 445,
+      "sha256": "7c7625931d63e3ff4ff0bed77f0f7bf8428d55034da1f93654e201ef1dfd78ef"
+    },
+    "demo/props/pillar.json.gz": {
+      "bytes": 471,
+      "sha256": "ec2510e29fa19f1d8f2a358a9d6587d51053b9803d441db65ae4bc2520f177ac"
+    },
+    "demo/props/potion.json": {
+      "bytes": 1811,
+      "sha256": "f945b7f8cc57e8d9071925f4dc88122cbcea1797a16ede68d50676d5776c3281"
+    },
+    "demo/props/potion.json.br": {
+      "bytes": 430,
+      "sha256": "c109342f7428c85487f566bf9d5396ef12eba93c99497ece84d8a09bfce9218d"
+    },
+    "demo/props/potion.json.gz": {
+      "bytes": 463,
+      "sha256": "04a79ab68428ed51925935c2bb9e962d23a84df0d889ea343d07f1cc13d41b82"
+    },
+    "demo/props/puddle.json": {
+      "bytes": 4523,
+      "sha256": "63abd5aead6c8bf124759d56161b56f828e66951d3ab85f79f740094644e2877"
+    },
+    "demo/props/puddle.json.br": {
+      "bytes": 658,
+      "sha256": "a2af95d7de1725c6a20eb6024d2b98fbe3c1c07eb6dd5ae9765479a133be2bce"
+    },
+    "demo/props/puddle.json.gz": {
+      "bytes": 721,
+      "sha256": "d0f11ce0b1eff0948a6292a2174cab6e8b569fd0f1cbfce6c5ec0fc0368e96aa"
+    },
+    "demo/props/ring.json": {
+      "bytes": 3477,
+      "sha256": "60f22170f5f680b0dbb6390d41eb954cdcc18ff88542e558cd75c4c27ce6bc4d"
+    },
+    "demo/props/ring.json.br": {
+      "bytes": 655,
+      "sha256": "5f446bda23a869f2e8dfac7496befb16d7812babeaa1ad03e1ad41c1f06f8d7f"
+    },
+    "demo/props/ring.json.gz": {
+      "bytes": 691,
+      "sha256": "71414c443c7b9d400a7a2df4e742e95fbde905bba20ff7d0de02a7893ea43efd"
+    },
+    "demo/props/ring_x6.json": {
+      "bytes": 3491,
+      "sha256": "92915a426701b8ffa7f1ac66f0984925c44a093d0cf0d8be07a410f26f33f071"
+    },
+    "demo/props/ring_x6.json.br": {
+      "bytes": 663,
+      "sha256": "4f5494f2381cb57c43abbd62affaca908d96ce9b1c67cc63666167e7647a0678"
+    },
+    "demo/props/ring_x6.json.gz": {
+      "bytes": 700,
+      "sha256": "eb5a3baddf2e95af5a968b9bcf5d68709a2bb9a4dbf0b53fae5617a585ce2e27"
+    },
+    "demo/props/scroll.json": {
+      "bytes": 3018,
+      "sha256": "2c4e7621f9b20f8d3fa9a2b496ba428da4a01bf0feb84d1d9cbdd94a2ba660b7"
+    },
+    "demo/props/scroll.json.br": {
+      "bytes": 590,
+      "sha256": "af6cadf4bebba7b03a965b6c567769cad419b84abd60b8fe07eb1c109d990c72"
+    },
+    "demo/props/scroll.json.gz": {
+      "bytes": 611,
+      "sha256": "a77efe85e83b5b5c4303b7d602dd78ad50af3bf82ee6415d9407bb5c45ebe0b3"
+    },
+    "demo/props/shard.json": {
+      "bytes": 2561,
+      "sha256": "aa988fc574077c6e400855670fd065bfe3b38dd9b1fff903983ca99a2f41a297"
+    },
+    "demo/props/shard.json.br": {
+      "bytes": 465,
+      "sha256": "abce9e9d2bced3c991e240aab569d46e9f4d31107bf930ce43162be9e93d2cd3"
+    },
+    "demo/props/shard.json.gz": {
+      "bytes": 495,
+      "sha256": "92538bb0fd633201db04d07c3acf4ad68f618682ab586ce6e0e787c9d6fe0c2b"
+    },
+    "demo/props/shard2.json": {
+      "bytes": 2565,
+      "sha256": "13ed6d469cd35e70f2eac0bb3637960afce1852c0a847f9dcf20bf27b7419b3c"
+    },
+    "demo/props/shard2.json.br": {
+      "bytes": 471,
+      "sha256": "f65940f5161c884dedd3aa5bde562ceae12d32c0e139324a59e669184685e027"
+    },
+    "demo/props/shard2.json.gz": {
+      "bytes": 500,
+      "sha256": "218621c8938c7a6407512d22ca78070aacd2fb6e662e5272ea69fb9ad5e05ac0"
+    },
+    "demo/props/shard3.json": {
+      "bytes": 2555,
+      "sha256": "94a10de1ff06aeb53d1d17357477f167b12db436bb7b2a64f2e1943e6e13a9de"
+    },
+    "demo/props/shard3.json.br": {
+      "bytes": 463,
+      "sha256": "4e9af397f6c510f5919d1fd02dfbe428f65c680f97f4f364a0724f72b51cbeef"
+    },
+    "demo/props/shard3.json.gz": {
+      "bytes": 495,
+      "sha256": "f5a0ec6239f47b91eb8b076fb4987087dc96da561e7ca138c796ac0b1b569200"
+    },
+    "demo/props/shield.json": {
+      "bytes": 2060,
+      "sha256": "7475f6016b37bbdd5209c7cf7d3febd277de28fb8fac259286c9ea23582a7549"
+    },
+    "demo/props/shield.json.br": {
+      "bytes": 539,
+      "sha256": "6a70cebca0e404d258c04b1687e39ee6f81b5fc0414496cac7ac0b7953463cb7"
+    },
+    "demo/props/shield.json.gz": {
+      "bytes": 556,
+      "sha256": "21cc508de2c2d6fff9e44ff75252fe133a4d4e3393656b0c3f97da9b811f5907"
+    },
+    "demo/props/shop.json": {
+      "bytes": 6589,
+      "sha256": "862a7bdfddab01236aca170491f478b03bdfeaa849e6fb31516da943cc5efb94"
+    },
+    "demo/props/shop.json.br": {
+      "bytes": 1007,
+      "sha256": "ddb6490212455455dd3539dbfcf836e2b0f0e717b63200f150aabd0adb1bff1a"
+    },
+    "demo/props/shop.json.gz": {
+      "bytes": 1076,
+      "sha256": "f43ded5abc6b0db2fc48bdc6a3cb3ba5da55828e101e64c17a091f179ebe54f1"
+    },
+    "demo/props/skull.json": {
+      "bytes": 1954,
+      "sha256": "c2ce3720375b84aef6cedb21fac0c4ee4498a72d1b0227862f1b5c07e5c5be5d"
+    },
+    "demo/props/skull.json.br": {
+      "bytes": 462,
+      "sha256": "8c8fc029afb9877b99b61e361be41ecb5d32ff0e832e391ed5f1098cf5d50422"
+    },
+    "demo/props/skull.json.gz": {
+      "bytes": 480,
+      "sha256": "d63aef3637f532c5511bb62f31bb89ba339aafcecce0de4fe0652eb69c0ed50c"
+    },
+    "demo/props/spellbook.json": {
+      "bytes": 5453,
+      "sha256": "45e3c7d7aeedaf6cdcdbac7aa1f0354f1f9165e5aacf8e010d14eaac33bf5327"
+    },
+    "demo/props/spellbook.json.br": {
+      "bytes": 928,
+      "sha256": "1b1ffc167eb35f60888493a9851d760625ea347dd594ff57d5c48e84d5f86974"
+    },
+    "demo/props/spellbook.json.gz": {
+      "bytes": 953,
+      "sha256": "26cdeaf09451fa865e41ad2dc0304a843d7b1ba6084bc35d34b67c9b18662866"
+    },
+    "demo/props/spikes.json": {
+      "bytes": 3647,
+      "sha256": "73fb8d9f148576011468abd170b6a121d0925436479b6d73088d8b82c534c130"
+    },
+    "demo/props/spikes.json.br": {
+      "bytes": 540,
+      "sha256": "d6d313b84705f039c8f38d8336202f6796f5df5d106b6702015cc8a1e45d3f6d"
+    },
+    "demo/props/spikes.json.gz": {
+      "bytes": 560,
+      "sha256": "d5cf85c912a44e599c208bc13bd35e191089ed3153e05dd2c93cbfecc5b135a9"
+    },
+    "demo/props/torch.json": {
+      "bytes": 2730,
+      "sha256": "cfb785fda58deb87bdec899ee00d71988680a328e5d14686842b673274ab7651"
+    },
+    "demo/props/torch.json.br": {
+      "bytes": 626,
+      "sha256": "9510869b693c4fcd88dce2bcd240c1aed3e08220bd8857fd1c4c9fb992ca334a"
+    },
+    "demo/props/torch.json.gz": {
+      "bytes": 657,
+      "sha256": "680958555d217c85a5138f62463a450289ffaa0b88a891bb73e3cdbd10ba4566"
+    },
     "docs/index.html": {
-      "bytes": 90581,
-      "sha256": "0e52517a24da0759b40f43702a4706bf66874ce3a728be9132abb93b7246b4b5"
+      "bytes": 90697,
+      "sha256": "cde1cae91e3ea962a6a9ca2dc6fca076b8b3e043874a1b56e109113a1eff2251"
     },
     "docs/index.html.br": {
-      "bytes": 19050,
-      "sha256": "1f9ae51c14c4134a2b425fd5d07bb75e13eb447d6842b70038b185b9b21ffffe"
+      "bytes": 19090,
+      "sha256": "8bed933589488289b5707ffa9f8274f76f8bdf1e71155e4a64ef341005acc8fd"
     },
     "docs/index.html.gz": {
-      "bytes": 20235,
-      "sha256": "82ab02b9ee19ba1f2d91d46abe0a0cd997dfbb42faa8dca07d2a97030e14e5cb"
+      "bytes": 20274,
+      "sha256": "7d4f07835833058591e390614c5b356ecd706fa2e16e19416fecb3733d46ff7d"
     },
     "docs/mcp/index.html": {
-      "bytes": 23952,
-      "sha256": "e1b2a349845c5ea73cfaefa709bdeb8e839d670ec77053f515fdb66f5e158ad2"
+      "bytes": 24068,
+      "sha256": "094d882363802b956e355d35d9eea781a907f7cab144cc21e05a93038bd14e10"
     },
     "docs/mcp/index.html.br": {
-      "bytes": 7780,
-      "sha256": "03733c49077fc7b6897d8df922f1fa3a9eabd79652cbc6e9a059e67292ee2062"
+      "bytes": 7817,
+      "sha256": "74339b99106296184971619f7064f2e276c49a41207fc9244f55659e4df527be"
     },
     "docs/mcp/index.html.gz": {
-      "bytes": 8300,
-      "sha256": "d9639e78b092981b280af017a622ab25b58996e4df38b8aa5dff4c1f9182c7c6"
+      "bytes": 8339,
+      "sha256": "241677adc924ac063ab1a768208404b1eb158de16bcbc45dba7a971b4ee5b872"
     },
     "docs/recipes/catalog.json": {
       "bytes": 29999,
@@ -1079,16 +1507,16 @@
       "sha256": "622c6667afdb9ea6883abd5bc0d58b605af41bac7a1c0c3f4d38a7e6ca8300ed"
     },
     "docs/recipes/clearance-japanese-garden/index.html": {
-      "bytes": 13323,
-      "sha256": "f02756d1de231a83d628c5cb67e66e690659ed7bb036313d0c388910cfbc0c15"
+      "bytes": 13439,
+      "sha256": "aaa2f3baa700fc24ee113c20abb2a17e360afc6a35815bf857611d6e87c9f55a"
     },
     "docs/recipes/clearance-japanese-garden/index.html.br": {
-      "bytes": 3948,
-      "sha256": "467d0ed78e5edcc2e27ee87a919126123e3f5ef080cc288b2249585640fc8f1c"
+      "bytes": 3978,
+      "sha256": "4c20ab226d1ca34ea4656e47e2abc8981fad9f13b76039cf90e6821c0669e048"
     },
     "docs/recipes/clearance-japanese-garden/index.html.gz": {
-      "bytes": 4234,
-      "sha256": "55e4e5be24b2dab024513ba51434b3dfe7cc64644d717e9baa305deef6c78283"
+      "bytes": 4272,
+      "sha256": "58c6b324d5291f0057e149a37d1f32f7413bb3844a1f36310098e7926aa73832"
     },
     "docs/recipes/collections/architecture-handles/v1/courtyard.json": {
       "bytes": 1320,
@@ -3099,220 +3527,220 @@
       "sha256": "f0b768288e21a3918d0b9255db523a79c616382a80f29ed9128b14fcf21752f5"
     },
     "docs/recipes/entry-roof-workshop/index.html": {
-      "bytes": 13965,
-      "sha256": "4753c7d34e0bfa237f52ae9aad1db570c82c9c6c1df18398e111413c193b1615"
+      "bytes": 14081,
+      "sha256": "d7f517ebb51f157c55b932fa79622115e416cd92350e0f9efdc055780294518f"
     },
     "docs/recipes/entry-roof-workshop/index.html.br": {
-      "bytes": 4007,
-      "sha256": "73e6a202550c30f7d8ef3f52af8d3eb44590e238acb1bfbae37f8b7e2f21efd7"
+      "bytes": 4040,
+      "sha256": "ff244ea5d6c44f164a111fcb3882b402476cd3ce1acc2883f2194a6a19f667a5"
     },
     "docs/recipes/entry-roof-workshop/index.html.gz": {
-      "bytes": 4296,
-      "sha256": "cfada81a0705a08dca719a6f4af42ae3efabfe3cfffe8ebc33115813c600e683"
+      "bytes": 4333,
+      "sha256": "e63d9f9d2ea4b75805cb2aaab787bc282b2c1b6d8e50f7226f0a3e75c8fb3fcc"
     },
     "docs/recipes/entry-temple-gallery/index.html": {
-      "bytes": 14127,
-      "sha256": "e1986ea32d4caf66709d33d8a706dba5f30c7e4b0361e126f2f3938b81a8a204"
+      "bytes": 14243,
+      "sha256": "da57b212375788a8429aaffada4f838b1b8f9e8d672f81a2f8138cf13ff00fe7"
     },
     "docs/recipes/entry-temple-gallery/index.html.br": {
-      "bytes": 4029,
-      "sha256": "29792fe0a10fbea6b46d5e10ff2d73cf12149f0a1a3882aacf7ec9fd1e9ff29e"
+      "bytes": 4063,
+      "sha256": "6338b09f5f442486c088629db873990ec209949e46f73f40211c49aeaa19089a"
     },
     "docs/recipes/entry-temple-gallery/index.html.gz": {
-      "bytes": 4313,
-      "sha256": "66e66541ec8112c127da9f49a06b4acdb3c10846dfd455c518906ce73caa84c9"
+      "bytes": 4350,
+      "sha256": "544b9d14af9ebe33dacdd0709dfc21e9b53009e02e10c9cde824d9594ff8fe04"
     },
     "docs/recipes/entry-temple-garden/index.html": {
-      "bytes": 14366,
-      "sha256": "7f7103b3281c490af94f786a07b076580780ed23214f2019891fb998f8a64d6d"
+      "bytes": 14482,
+      "sha256": "d33abbfbf3c3b7b532d7e208246cc2c0c6196f3e66599f4265439c56c79ca61c"
     },
     "docs/recipes/entry-temple-garden/index.html.br": {
-      "bytes": 4058,
-      "sha256": "45b5a9a7a7ff54870ca5b3b10469b0cd2845dd857bb0a2443ea701b2884dc93b"
+      "bytes": 4088,
+      "sha256": "97131ed6624c33ba1c0d78f5c3544266d1c5ce6c235661e0858c873b95f06d4e"
     },
     "docs/recipes/entry-temple-garden/index.html.gz": {
-      "bytes": 4349,
-      "sha256": "b9577d0b285ba9756ca87121ab76d527f64feecee7b07371f6a78a7411b1b0db"
+      "bytes": 4386,
+      "sha256": "c4f767cefdb47ffebe9c5b9da23b080b64a6e831caf07cab9fad31735541506b"
     },
     "docs/recipes/flowers-in-motion/index.html": {
-      "bytes": 11230,
-      "sha256": "ed338331142dd64f313cbf0ef78a7202bbb871faccd1d9d89356fd6bec9ec064"
+      "bytes": 11346,
+      "sha256": "0d5c9f788c18725ef59cc5861c9782dc9d62543aef9d2907127de66c24035fd7"
     },
     "docs/recipes/flowers-in-motion/index.html.br": {
-      "bytes": 3332,
-      "sha256": "f73348efa3ac2236dfe4dfe7233da7c51f77dd12e4e17a2100654eee43630a6e"
+      "bytes": 3367,
+      "sha256": "0c48c9cdfb088b6d61904771fbe79b9b7d665d72a30e973bbbb9c4d15627be8b"
     },
     "docs/recipes/flowers-in-motion/index.html.gz": {
-      "bytes": 3623,
-      "sha256": "57fd13606913b89d64738327402c337abb16710bcb64c7ce231e1c152deed2e6"
+      "bytes": 3661,
+      "sha256": "b2f6cfadd107cc1fe87e60445cebe149e9ee148fb167f5c036bee9906d382e8d"
     },
     "docs/recipes/footprint-placement/index.html": {
-      "bytes": 13028,
-      "sha256": "8e47a20e673dfd85cd5fa1442a00e725fce649a3429a1de78addbb3f828c97ed"
+      "bytes": 13144,
+      "sha256": "d004de9314694d8a263e3a3745a2722fed5126ae9fdc4da2836bad1edb3e3a0a"
     },
     "docs/recipes/footprint-placement/index.html.br": {
-      "bytes": 3866,
-      "sha256": "7b3d42e38badfdf91a611e3bbc7b22d021ab8bc766ba894d7a5e283c7f0de9c2"
+      "bytes": 3900,
+      "sha256": "b9e058d7581aa07c4dc02a0fff589c07ed3f6c236c136b133a84dbbb3c65fbfb"
     },
     "docs/recipes/footprint-placement/index.html.gz": {
-      "bytes": 4180,
-      "sha256": "cc29a86fa7082920b22f0e9120a36d8d505fc184667efbc4ebd1273e0717cd42"
+      "bytes": 4217,
+      "sha256": "3f7c97a3e2ca03012c4520d590702e2a1fd83f398687460c5992e6de9ee5c5f7"
     },
     "docs/recipes/handle-temple-garden/index.html": {
-      "bytes": 14837,
-      "sha256": "e00a35e02cbeabe3a1e063972adcb9d57e81d22bd681b0c0c12005094b699261"
+      "bytes": 14953,
+      "sha256": "edd6958223fc0b7634dbba09e22adc42e5cc3e6c31cb11dac2260ed8abcab516"
     },
     "docs/recipes/handle-temple-garden/index.html.br": {
-      "bytes": 4272,
-      "sha256": "ff4fd4f873c92248fcfe6557bbd6498e9e90e4e74c1326ac4947afd34fda27a7"
+      "bytes": 4311,
+      "sha256": "c91dec0f48e25d2cb998f5b3c73e4d0d0f7438a7cd2e9d178e70d2867c1eae02"
     },
     "docs/recipes/handle-temple-garden/index.html.gz": {
-      "bytes": 4586,
-      "sha256": "d24ad646ca5d0a02e46cd0cb556df9e70c44a409912f548020e9bf7096c7e023"
+      "bytes": 4624,
+      "sha256": "15ed7f31d14720cfaa6637f1a389b6befb5af2e21d42041cc0120b8b2dae2c68"
     },
     "docs/recipes/index.html": {
-      "bytes": 90638,
-      "sha256": "3e26c6dab7e608596a902c462660ecb96f6b6bd270b4fa0c4f11da7567067f09"
+      "bytes": 90754,
+      "sha256": "1f50d4134b74c47e81745464ea56ab769f38b11fe8d62cc4dec5170236769112"
     },
     "docs/recipes/index.html.br": {
-      "bytes": 10359,
-      "sha256": "7c39f845d4726c814f1284b3631909065caa8bbacb49b4eb877b5de9fe474df4"
+      "bytes": 10392,
+      "sha256": "0b6b2b8fa1ac28ff9761b2f1d638ea8e1746af4c905d9609d37adb74deae6ce7"
     },
     "docs/recipes/index.html.gz": {
-      "bytes": 11324,
-      "sha256": "195f2ecc08c721653dcf755b3a15d47ba73a62609affca98dcdb596141ab03d7"
+      "bytes": 11358,
+      "sha256": "8770af32426b37a9e93d26330db4f1ec79abe4987f57ed84c2fc120079330ade"
     },
     "docs/recipes/japanese-bridge/index.html": {
-      "bytes": 11738,
-      "sha256": "a4dc7ab232959ac05f692733b5e7746486529ed84e477609ee7bb812c0899719"
+      "bytes": 11854,
+      "sha256": "e2ec3912c27ba32be95c812cdaf521eb369c0afaf558ba7dfe24b925807f6c7d"
     },
     "docs/recipes/japanese-bridge/index.html.br": {
-      "bytes": 3449,
-      "sha256": "086254b7007bcb19730ffaf8069d3a1c7c474e42b08ff277a6f609c40174d8c0"
+      "bytes": 3483,
+      "sha256": "b1cdf255bc72b09bb4b53afc9766d191c21cd3d23a0ed77b8b0b23eca3ae655f"
     },
     "docs/recipes/japanese-bridge/index.html.gz": {
-      "bytes": 3745,
-      "sha256": "03427f857544e98ba01ef831e586263bdeeb9d1770ac9919bb474456bae6e16c"
+      "bytes": 3781,
+      "sha256": "ca48314444dc55f5944e5559632d91f53a3f6902c053a7af2cc4a8aa8430cc4e"
     },
     "docs/recipes/japanese-garden/index.html": {
-      "bytes": 12531,
-      "sha256": "93003db6b3edaef33a51e07a3c7bf97a276bf8fbd62de8ba2e3ee5687306c154"
+      "bytes": 12647,
+      "sha256": "51c96e6433119dca78346462ac0ae15ef3be6d8416794df9e417231fc15c61cb"
     },
     "docs/recipes/japanese-garden/index.html.br": {
-      "bytes": 3586,
-      "sha256": "d209a395b3c0e93d5690b23d6139156000f24581125b3518d19e58fe3e0d0f7a"
+      "bytes": 3621,
+      "sha256": "d73c48b77ce7edb38b05a7715479866926a405fe661f67dbb6ee372cfc3ba833"
     },
     "docs/recipes/japanese-garden/index.html.gz": {
-      "bytes": 3910,
-      "sha256": "6c13a5a3392d7307c37c35a54b6540947d844a7dda82e24e5c387add649d592e"
+      "bytes": 3948,
+      "sha256": "0ae2fec472bd6771d7a8b617bc734a761f2669249ac88019e622e3b8f2e6ab36"
     },
     "docs/recipes/japanese-lotus/index.html": {
-      "bytes": 11627,
-      "sha256": "0918bc6850d9be74eb660a0c5ce80dd90d8d2f22662c3f4b133cf763799d26b8"
+      "bytes": 11743,
+      "sha256": "bd1e0d4cc7f381be3fb595500a10748e67ce6a7252ee2dbd49f3d982e22ea6a7"
     },
     "docs/recipes/japanese-lotus/index.html.br": {
-      "bytes": 3437,
-      "sha256": "893c600543e84ddd474f6b9f09cdcdd0849a3e53b8a42b540f56083b76ceb96b"
+      "bytes": 3473,
+      "sha256": "4b08a6616b61dee0ddb02ac084a0e9c0a98d2eea31fad398979ff81321540dcb"
     },
     "docs/recipes/japanese-lotus/index.html.gz": {
-      "bytes": 3736,
-      "sha256": "c7d3a13dcb193bad7654fedd42f56067be6625ef23cd7c4eb0c50fa3f79bb1e0"
+      "bytes": 3771,
+      "sha256": "1fac820d2643bdd7f560eccfe4094b96e7b6bc32711cff67ef17dc2d055a64b2"
     },
     "docs/recipes/japanese-passage/index.html": {
-      "bytes": 11624,
-      "sha256": "2313f6d7b2d43ca2964057afd55c45030f1cb58c2c886ae8253cd39f4dec3637"
+      "bytes": 11740,
+      "sha256": "321ecb6798f56c0bf0eff09e649a1daf6caaf283d0ad45116cc2f0fd12a7c471"
     },
     "docs/recipes/japanese-passage/index.html.br": {
-      "bytes": 3426,
-      "sha256": "86114f71fb5569a9ea91f1458cb204590bb8a95c8929914c3da45274457d638a"
+      "bytes": 3460,
+      "sha256": "8246cdbcddc46ae589a33118fe322411b0860b1fcd6c0c9a7d400e8286d47f33"
     },
     "docs/recipes/japanese-passage/index.html.gz": {
-      "bytes": 3717,
-      "sha256": "0073cb4a6bafaecbf93ca336b295dbe0d18ffd7b69ab14f5db13799355692627"
+      "bytes": 3753,
+      "sha256": "fcb5a58bf98b374360ca24596e417e2c3f7d1db0cd34f8c0b5fbe1b1af244ccc"
     },
     "docs/recipes/japanese-pavilion/index.html": {
-      "bytes": 11866,
-      "sha256": "3495bd49cce5e72d704f6c0330cd1a6c4603f4be27e575c7adf0f673dbbfc2c3"
+      "bytes": 11982,
+      "sha256": "c7b87d15a874bfe8b2e5c96c6d9cdb5d7165e32e187956b7142d6cf7af39ba5a"
     },
     "docs/recipes/japanese-pavilion/index.html.br": {
-      "bytes": 3462,
-      "sha256": "97670bfe74f44cc25dd2ace9305669d6821828be2a56d65fc6fcd6e2e26dadfa"
+      "bytes": 3497,
+      "sha256": "d4e2489d374f24530eff67c77edf4b226d4bb6d0db0d09da6f797adcd44898c0"
     },
     "docs/recipes/japanese-pavilion/index.html.gz": {
-      "bytes": 3752,
-      "sha256": "a573dc450da81245925bd515eb61113ae78405ead62f953074ff51c25c481ce6"
+      "bytes": 3788,
+      "sha256": "90f8b5b2f25507607e308ef17af2e5730fea0cb9d806a12d4cc2caa03f1d37da"
     },
     "docs/recipes/joined-roof-workshop/index.html": {
-      "bytes": 12387,
-      "sha256": "e9319f26329fe81dbcbfbe8ef59f3986d8b31d5f681c7fa83ea899d58935da2a"
+      "bytes": 12503,
+      "sha256": "a7c581c53365c26d3fd3cc5e9f3b48fa7011059c72898fc123aef72e1b23d894"
     },
     "docs/recipes/joined-roof-workshop/index.html.br": {
-      "bytes": 3650,
-      "sha256": "c1348a78e39a33dab7a5d1968054fa2760fc9722362fe0efa3128ae360cf101b"
+      "bytes": 3685,
+      "sha256": "dd59fce5ec9cb7edaf03213feafdd3a5e165f0eb923d48553574844e43dc2ecf"
     },
     "docs/recipes/joined-roof-workshop/index.html.gz": {
-      "bytes": 3961,
-      "sha256": "cee98ff7bf1944e377c21ecfb853ebadac715d351f455ff4a52e58eaeb0fa588"
+      "bytes": 4000,
+      "sha256": "265b7d62713a449afc890d9c667d0b71684425278a8c8cc00afdc7c1bf6a7443"
     },
     "docs/recipes/joined-temple-garden/index.html": {
-      "bytes": 13578,
-      "sha256": "6b0bf41b68ef28ae82a15180fe167e23ffb88261d130f6671d12081c9ed465c9"
+      "bytes": 13694,
+      "sha256": "c3a664f255e49cca585af74a2faaa0caf8d3cd8c4cdf2914ddc9e536ecba453c"
     },
     "docs/recipes/joined-temple-garden/index.html.br": {
-      "bytes": 3806,
-      "sha256": "d891dfa008d43e0cf1e6e45f1ae7634aa1f5c3c7b89f70a8e3eb883b1635641c"
+      "bytes": 3844,
+      "sha256": "e9f71a4a308a1988b545e5f78a89ddba6097ee28962871d277e03f969091963f"
     },
     "docs/recipes/joined-temple-garden/index.html.gz": {
-      "bytes": 4105,
-      "sha256": "bec680c3c1adde320dec3cae8507acbb6fb4c286ce3cdb70bd907f216c9b019c"
+      "bytes": 4141,
+      "sha256": "46646ac07ddb3ad9010b16882cf9bacd645952155fff3ccab886f73c7a1f6d00"
     },
     "docs/recipes/joined-temple-hall/index.html": {
-      "bytes": 13124,
-      "sha256": "956869e045fd2006022e7cb92596d46f2fa5236ff6cb215f94379164d926ccd3"
+      "bytes": 13240,
+      "sha256": "eb50c0c6641d76a9ba6b7c93931067ad2edcf10211ab5f01fb860db81e6fa87b"
     },
     "docs/recipes/joined-temple-hall/index.html.br": {
-      "bytes": 3753,
-      "sha256": "a10de4c06c3d5aab0832fa487cb572fe3362c7065af98c726ae84d89467cf290"
+      "bytes": 3785,
+      "sha256": "07e8d223a764f68ac3844d32786242fda89a7b5bdcb33a7234d94c0f56836bef"
     },
     "docs/recipes/joined-temple-hall/index.html.gz": {
-      "bytes": 4043,
-      "sha256": "4c27c1d0ccbb402ade712e4d87fc11895c3d73ea2d081201b0a4ddb3e40b5a21"
+      "bytes": 4079,
+      "sha256": "1240fbded1bdf1b85a6e39a32ac0100dd27bca0f304c321de395e989eb065cd6"
     },
     "docs/recipes/linked-roof-workshop/index.html": {
-      "bytes": 13295,
-      "sha256": "c447dabc9245dd1ea969883c6beeb398d2093ad617272b83b6e65b96a77ec006"
+      "bytes": 13411,
+      "sha256": "1f5c6cd82041577b073236f5103024160ad8114d3be6bb030c73f144172de8ef"
     },
     "docs/recipes/linked-roof-workshop/index.html.br": {
-      "bytes": 3792,
-      "sha256": "fa229c833c3cc91649d24aa62eecb42e0fc69bbf12fca8263f3ac235e977408a"
+      "bytes": 3831,
+      "sha256": "c2b750d2757df3ab0083cff8fde3ad77bd61d1379bde437dbef6b2581bcf5be1"
     },
     "docs/recipes/linked-roof-workshop/index.html.gz": {
-      "bytes": 4088,
-      "sha256": "6503bcdc2305dac3663e80bb18085a5e2b1a01c1c66ea0a0fcbe22baf323ccaf"
+      "bytes": 4122,
+      "sha256": "2f57f1cbf9f1362f173281e473215e3d2fc3890fa87d283da22d9ff981e4cf71"
     },
     "docs/recipes/linked-temple-gallery/index.html": {
-      "bytes": 13485,
-      "sha256": "7a64e73b55d8b7c2d1a2d8071560b2bedd6184b647ee0862e2c60c3002267ff7"
+      "bytes": 13601,
+      "sha256": "63368f8a920452114a656ec91a0dd65ce902943673639b634bc48efff95528cf"
     },
     "docs/recipes/linked-temple-gallery/index.html.br": {
-      "bytes": 3836,
-      "sha256": "ec30abacddde6155b2901d00157f41c395ce6a495c7cd6a24096498f0685fe46"
+      "bytes": 3868,
+      "sha256": "c68cbe6e5c56214198d955d0a6ac7c76ee1c5aa10df3660d4ea60c917ab249ec"
     },
     "docs/recipes/linked-temple-gallery/index.html.gz": {
-      "bytes": 4110,
-      "sha256": "2f5759be66274fb3dbc17163492cf775165ed53c396b92a3bfdefe9dd2ca26af"
+      "bytes": 4147,
+      "sha256": "881ba1a6e06c6c9e050f36f166e8e9bd55284538e7a825f039e997fdc65487b9"
     },
     "docs/recipes/linked-temple-garden/index.html": {
-      "bytes": 13727,
-      "sha256": "1651aa7bed94dfc17d712b451eeb66669c2b797bb81e638a2c0adb70422f7d26"
+      "bytes": 13843,
+      "sha256": "7cf37e761adbb5d6e2217113e08e18ebf5488104347694f5b3bc372563f4b85e"
     },
     "docs/recipes/linked-temple-garden/index.html.br": {
-      "bytes": 3854,
-      "sha256": "768543d8b4e8dcbb83a610e966ae5a82f3e2b1e6f601a7d39e3cc5cb66c54883"
+      "bytes": 3890,
+      "sha256": "fb8c7a17a722026a2dc7c024724003f4055639b141f31022aae8e318235368c2"
     },
     "docs/recipes/linked-temple-garden/index.html.gz": {
-      "bytes": 4142,
-      "sha256": "91b94407b85905c26f05b003a33a3c196f892ed2db861c9c9910333ac2cb3551"
+      "bytes": 4179,
+      "sha256": "61304704da0ddc61dcfb1c950807538bae5170b188915aacd78fcd269372dfcf"
     },
     "docs/recipes/llms.txt": {
       "bytes": 7832,
@@ -3743,28 +4171,28 @@
       "sha256": "945ed3d427e66ffc08c6af4298247700ccd66fb4bc7c0bb9c0ba66693a5a8651"
     },
     "docs/recipes/modular-facade/index.html": {
-      "bytes": 12024,
-      "sha256": "a1d18813feaf3fff59b7e263e3d737d7af39255ce777094bc7e21b29fecf7a3b"
+      "bytes": 12140,
+      "sha256": "c7d18d93a347740d896a6c8083f6a8b8f9272988cae3b8cd60a135ff679dd33f"
     },
     "docs/recipes/modular-facade/index.html.br": {
-      "bytes": 3545,
-      "sha256": "bcc62fd5b7eb588522029251ae400dec2b55db026fa6c7f90dec2a04983d366f"
+      "bytes": 3577,
+      "sha256": "bf7d9acae2c1076f39191b8bd7ce113597487ec06a53d71804d44736a8734e14"
     },
     "docs/recipes/modular-facade/index.html.gz": {
-      "bytes": 3847,
-      "sha256": "14fd27e09ff6f5d5bca3824821930d0ef2dc7ccc0b75f4e446c6fc174d8351b7"
+      "bytes": 3884,
+      "sha256": "0bf8f106d53e1df9b72c194cefceca5e21547e1ad42de5ca844d8192e44f118a"
     },
     "docs/recipes/nested-temple/index.html": {
-      "bytes": 13188,
-      "sha256": "e116448fbea3b685143c2046f6a8d9a88499712aca35e57c7d2f3d3ca20e0bc9"
+      "bytes": 13304,
+      "sha256": "c9b474e164dd7b703e48ca349950d13d462333456e217ccf67c5198238254bc1"
     },
     "docs/recipes/nested-temple/index.html.br": {
-      "bytes": 3752,
-      "sha256": "0a4f40b4497d9bca2b8ace81175b0500131664bfa6915a4eae810c5a894d1037"
+      "bytes": 3789,
+      "sha256": "3e84c538b72e4407c54939b34b2c758938d1c0b3c86635f8906eda48889d2691"
     },
     "docs/recipes/nested-temple/index.html.gz": {
-      "bytes": 4071,
-      "sha256": "4498eae05c593873e805ab850f81d6913eb30f8d498f576c07265f1d5c43e7a0"
+      "bytes": 4107,
+      "sha256": "f5212b62cec4d5d344b57aacb2261c5c43cb960ec69d0c3ad2913cc3ae5c7350"
     },
     "docs/recipes/operators.json": {
       "bytes": 13259,
@@ -3779,136 +4207,112 @@
       "sha256": "85503eb0ef5981c5d5befb0b4175ce2ded9c21d25dc613a9893e92ad9f087153"
     },
     "docs/recipes/path-clearance/index.html": {
-      "bytes": 11473,
-      "sha256": "aa49a7a0fc9ee58ab7a83a52a04a6096981019e023387b824e0c4632457d7d7a"
+      "bytes": 11589,
+      "sha256": "3791c64258337b26cee173dc40d72db73de00aa42c20c69ecdd08c2586ab4c0c"
     },
     "docs/recipes/path-clearance/index.html.br": {
-      "bytes": 3457,
-      "sha256": "804203bcfbe2e4a4d2bdc1f823ecb56959b7de9a1f9341780f2ab9d66ffbecdc"
+      "bytes": 3489,
+      "sha256": "0942104e5a8400c2cb7a458656570ceb62372abdee572b7ac234daafbf0fda00"
     },
     "docs/recipes/path-clearance/index.html.gz": {
-      "bytes": 3741,
-      "sha256": "41e7994b039482a9a050d949aa62abc72efb6c2041b54dc2ffa93bbb82a72bec"
+      "bytes": 3777,
+      "sha256": "8514687323e1c7a52f21f3eb48cc9af1b3943b41a9e589dee05b492444d56e5d"
     },
     "docs/recipes/profile-studio/index.html": {
-      "bytes": 11935,
-      "sha256": "408da4c8786e42f8762f4e53db6a17c885b1138e9f80b48744940d00f636ceaa"
+      "bytes": 12051,
+      "sha256": "e47413b70d7ba5399a976f47e8d705b7b93c22104676f82c4f671068487c1cd2"
     },
     "docs/recipes/profile-studio/index.html.br": {
-      "bytes": 3529,
-      "sha256": "a81b2447bee56b272e394affa522276183985d17e58f4e211f4475df1655f201"
+      "bytes": 3564,
+      "sha256": "0e72fa6bc5a7ec9ef9cf927dcdf9f787e8ff78a6c0c54dc3bc7927f676341a3f"
     },
     "docs/recipes/profile-studio/index.html.gz": {
-      "bytes": 3844,
-      "sha256": "64376e9f9e02e19ba8e43701d02dd5aba26e1b97e3ecbce6db72d0709307400e"
+      "bytes": 3880,
+      "sha256": "d1684af0988093c0ddb9a5377cb02a87d99067d6e1bcba56176512d58fa5d77f"
     },
     "docs/recipes/swept-arcade/index.html": {
-      "bytes": 12115,
-      "sha256": "ff00ac6a1d171d6c0bc8af2ecb7e9fed9e5e82749023042838b8065f83677b74"
+      "bytes": 12231,
+      "sha256": "6aa6cc46f9cc82f5381bdc1ebea7da0c775e9c7fa4c11e89d0fd5d2ad8df5a93"
     },
     "docs/recipes/swept-arcade/index.html.br": {
-      "bytes": 3566,
-      "sha256": "c3b609fc8b18421ea98181c049d688f3972d5694d214ade3fccf19f2c7fc306f"
+      "bytes": 3600,
+      "sha256": "c76d2e6d9158f06516be0e0af26fb59789771d3ef11301a95b9b955edec6f293"
     },
     "docs/recipes/swept-arcade/index.html.gz": {
-      "bytes": 3872,
-      "sha256": "32a5b587febc69edcd565f0553c0c52dfeb882fb1e013767b7023349f6e4df22"
+      "bytes": 3908,
+      "sha256": "01d0b74edcef930c4e6cebdc5a245249e9f5458cf9a0ff36d1507841c53a8991"
     },
     "docs/recipes/terrain-aware-pavilion/index.html": {
-      "bytes": 12477,
-      "sha256": "69d78ab468e2304de88743521822422ad18d77d21c8b6ef226b530e53adffa8a"
+      "bytes": 12593,
+      "sha256": "ade0b18fb4989f96e310d1b8c8539ffc564a2687b00f627018c3dac228907b67"
     },
     "docs/recipes/terrain-aware-pavilion/index.html.br": {
-      "bytes": 3635,
-      "sha256": "9c7d393d10704da7a4d6ecb6321697b4d7db84f5ebc00ce2a42973d77b91f6aa"
+      "bytes": 3673,
+      "sha256": "8baf10464b733c7e718183e59a1b54d50fdc398c23ace8d76880bd3a742d033b"
     },
     "docs/recipes/terrain-aware-pavilion/index.html.gz": {
-      "bytes": 3945,
-      "sha256": "c118e2c980121e43258a6d9eca5bce601269acb25177835ea2461f40bdf50b1a"
+      "bytes": 3980,
+      "sha256": "d6420aeea60e99e81e7fc27a60913ed4cbb711c4ab2b54db559ab59c6462b6bc"
     },
     "docs/recipes/terrain-linked-bridge/index.html": {
-      "bytes": 12993,
-      "sha256": "7417ee025bbf14374e0a99c227acfeb219661c2ca2c41294d1d8dc568ddbb4c7"
+      "bytes": 13109,
+      "sha256": "d12a1abba4019525c13f592bc32fd7f0870ecc3811d81af15558036ccda12ef0"
     },
     "docs/recipes/terrain-linked-bridge/index.html.br": {
-      "bytes": 3823,
-      "sha256": "0d01d1857706e53fe7823a5f19a184aee2903573a42063272f3117c6753f670c"
+      "bytes": 3861,
+      "sha256": "24e5acd50ee97176aa4bcf47ad160cc6612468f4684b02e5aeeffc1a11c747d6"
     },
     "docs/recipes/terrain-linked-bridge/index.html.gz": {
-      "bytes": 4120,
-      "sha256": "beda379208cb8d92266410104e9925412d8f058e1abc745dd9013d471ad75a20"
+      "bytes": 4155,
+      "sha256": "1a8b49d233bd4f0ff9572ad871d54ce12a6b34413df36b07d690a8d26794f1e2"
     },
     "docs/recipes/terrain-linked-garden/index.html": {
-      "bytes": 13243,
-      "sha256": "d74ed06d6aa6306a012212bc7bc1bcad4ec5ea33ea85c66dfb53876a32206ee7"
+      "bytes": 13359,
+      "sha256": "8015d457352d2c39ea3a575f121e8b20602f71189203294ac7888985b0fb1bbb"
     },
     "docs/recipes/terrain-linked-garden/index.html.br": {
-      "bytes": 3855,
-      "sha256": "e16ee7bfc191ae9c0af5491aabeab1cf335f09979c18995314d8d9554419dd27"
+      "bytes": 3891,
+      "sha256": "a38e5526875fded5f5f995fe33e432b8ccbfff051d7e8795f5a94e665726f7e1"
     },
     "docs/recipes/terrain-linked-garden/index.html.gz": {
-      "bytes": 4144,
-      "sha256": "77e97415e079f3e15b9771588cc2ec687f6a5a71fd6c68695d2b1ad1f9a74ddc"
+      "bytes": 4181,
+      "sha256": "6cc71c216ad790085f71d17565c860a02b1416cf12d6f516ee18e9c43c0da5b0"
     },
     "docs/recipes/terrain-linked-path/index.html": {
-      "bytes": 12873,
-      "sha256": "64a063de1969294b78f456415916b7d064e013d4f68573ddf6e792cab5cfaf5d"
+      "bytes": 12989,
+      "sha256": "34e4caacfa0a98fa37f924bf2b70b948b567301df0cc929cc114652cb4a8b165"
     },
     "docs/recipes/terrain-linked-path/index.html.br": {
-      "bytes": 3813,
-      "sha256": "c43c1370da125d705c52f1dc0d5e536237907f6e2cf9540b3b3a07642eae9304"
+      "bytes": 3847,
+      "sha256": "2457603cd1ab59f7667b856661709fbfe4fe8fe1b81dab3dfd1d39083e680353"
     },
     "docs/recipes/terrain-linked-path/index.html.gz": {
-      "bytes": 4116,
-      "sha256": "79e307b2d6ddcfe19613cd0630cc2bdcc516b3e7f1de1675f8b1be66d6107b34"
+      "bytes": 4151,
+      "sha256": "fd1e1f98215ef52a18ab16cce033901402f52e1c056b575a3c6373a4c51dc118"
     },
     "docs/recipes/terrain-pavilion/index.html": {
-      "bytes": 11560,
-      "sha256": "6d9305cdc788680ff447496a4003ce21dff59843d2da6c206669cee3f5125991"
+      "bytes": 11676,
+      "sha256": "ed6d18b02fc30d519e2b0117d7ac32f939e7cad8eeec4377431012877147a307"
     },
     "docs/recipes/terrain-pavilion/index.html.br": {
-      "bytes": 3417,
-      "sha256": "f59a69000b16cfc64cb14b4c2cdcdda7e097d6d6e627c02aa0a1e1302b6bbc08"
+      "bytes": 3441,
+      "sha256": "b83d9b5434e451195fd28bd962e9bb305f59cf1ea90c21f2277b74ea0571f787"
     },
     "docs/recipes/terrain-pavilion/index.html.gz": {
-      "bytes": 3724,
-      "sha256": "013f5db4f1b628a917c92578aa2741fd5a79e70e0b8590d69198388c7ce6321d"
+      "bytes": 3759,
+      "sha256": "1b21f846b58643e2f356c509c433f712ebe9f029dd21330c10c05fefd61addbd"
     },
     "docs/sharing/index.html": {
-      "bytes": 8782,
-      "sha256": "e31726ba4aa91036ad6f00582752c0b950ed7a851c53cd85c635999871281ddc"
+      "bytes": 8898,
+      "sha256": "8d1c2102f266cfa0ede49b8564b7fa68b8715ec6c452e62c422ec082e31463f2"
     },
     "docs/sharing/index.html.br": {
-      "bytes": 2476,
-      "sha256": "f599edea07cf8d09c75820b4f93f2e7bfc2873b07d8a613d694c6495a3b766f2"
+      "bytes": 2512,
+      "sha256": "17d6ae5754b635df3d41dd3a73bf6ea558961d56a2d878df7051405d3a4f751f"
     },
     "docs/sharing/index.html.gz": {
-      "bytes": 2734,
-      "sha256": "7a121cbb6c25c691c25888723f217285b64c4841eecbc27ee254881dc42ee70d"
-    },
-    "engine/3eeff9f84aa36057bed13a5df03b1bb3cc08378b6d25edd2c755b39f4770904d/app.js": {
-      "bytes": 364027,
-      "sha256": "6d8235ceb8460b963d5b205618e7f0e987179ce6884c958f5b9f1d8012c22810"
-    },
-    "engine/3eeff9f84aa36057bed13a5df03b1bb3cc08378b6d25edd2c755b39f4770904d/app.js.br": {
-      "bytes": 85310,
-      "sha256": "adb06b882dc175aa8d64c77abd797460c3399f6fba28fb048cbd520345a7a723"
-    },
-    "engine/3eeff9f84aa36057bed13a5df03b1bb3cc08378b6d25edd2c755b39f4770904d/app.js.gz": {
-      "bytes": 91495,
-      "sha256": "dc430ee2e11ff9caac6dfafa831319e07fa2866f204e92b7f63757b28c057ce4"
-    },
-    "engine/3eeff9f84aa36057bed13a5df03b1bb3cc08378b6d25edd2c755b39f4770904d/app.wasm": {
-      "bytes": 10222774,
-      "sha256": "2671b6220036e96fbf8411f61445640ad37f87b2f99b346eab80275101d3c9c5"
-    },
-    "engine/3eeff9f84aa36057bed13a5df03b1bb3cc08378b6d25edd2c755b39f4770904d/app.wasm.br": {
-      "bytes": 3407686,
-      "sha256": "f05d3e6d1b50eb1af18a39940b5416bc95da2aa5bd5a48b6829efa22ee072ca3"
-    },
-    "engine/3eeff9f84aa36057bed13a5df03b1bb3cc08378b6d25edd2c755b39f4770904d/app.wasm.gz": {
-      "bytes": 3976473,
-      "sha256": "20f8a3ae17d40b795f5abe9f660d36c1af81e29ddad10fb0a409e8f700132e16"
+      "bytes": 2775,
+      "sha256": "252665b50d02b8e7f1e3492f532431148fdef2fe886dd5aac2ff486867ef9bd1"
     },
     "engine/ae0382a9b608a6195427ee93fd48c529ed2bb68c86261799f1d9aeeef4973907/app.js": {
       "bytes": 364027,
@@ -3958,6 +4362,30 @@
       "bytes": 4012393,
       "sha256": "84f3574593a0b6274e6a388c5729e273decce041506fbb39ac4b055696db60c7"
     },
+    "engine/eb106b2be2cdfb222b41358b0ccee09d827c5a5ecac515181b02f222e726e4b4/app.js": {
+      "bytes": 364027,
+      "sha256": "c6dda0b510ed86d6d1b87b56a4f19fdc9fc3aae4a446a22ed13a065b241326e3"
+    },
+    "engine/eb106b2be2cdfb222b41358b0ccee09d827c5a5ecac515181b02f222e726e4b4/app.js.br": {
+      "bytes": 85310,
+      "sha256": "78e1f46d0ac55517522767a3257e9634d14677c64d6e81104731670010cdec61"
+    },
+    "engine/eb106b2be2cdfb222b41358b0ccee09d827c5a5ecac515181b02f222e726e4b4/app.js.gz": {
+      "bytes": 91492,
+      "sha256": "f27055d705d7e31e7e2ec54101566c67ab95ecddb0ca8ea2e68a9ea80991837e"
+    },
+    "engine/eb106b2be2cdfb222b41358b0ccee09d827c5a5ecac515181b02f222e726e4b4/app.wasm": {
+      "bytes": 11036378,
+      "sha256": "00c3ad23db4a5e335747a4748927544c1856837696e9628b735a75806fb26651"
+    },
+    "engine/eb106b2be2cdfb222b41358b0ccee09d827c5a5ecac515181b02f222e726e4b4/app.wasm.br": {
+      "bytes": 3581545,
+      "sha256": "871dab9c99606835d35d301a378aa9a1cf0b2ae43567929ffe11babfe9118d49"
+    },
+    "engine/eb106b2be2cdfb222b41358b0ccee09d827c5a5ecac515181b02f222e726e4b4/app.wasm.gz": {
+      "bytes": 4243881,
+      "sha256": "d6b4082332d813cc5640484342d2a47e0b9c63805ccc95d60149cfac953354e7"
+    },
     "engine_cache.js": {
       "bytes": 2779,
       "sha256": "9d3b8593c82450e8ca64fcb100fd6d2dfbab9c6c528cfde0e2188cf467723f70"
@@ -3983,16 +4411,16 @@
       "sha256": "fb7ee81ce32b447880884904fc5166ca03cd7109d6dc030ce05f6a44828069b8"
     },
     "examples/catalog.json": {
-      "bytes": 173707,
-      "sha256": "65b5ad680bfa3160038f4bed37df42a358796792dc95a7931042655f34402d55"
+      "bytes": 175733,
+      "sha256": "0bc8946bbe61ec4b90650740c2c2089f735b291626fcaa702fa66e102ac3ddf9"
     },
     "examples/catalog.json.br": {
-      "bytes": 24575,
-      "sha256": "414ae32fd98f60b90bfe538405d069c0c856db00c8289f1aaa83ff1c0359fb28"
+      "bytes": 24966,
+      "sha256": "d43c7ed8ab8f835dbe4d1ec3d783268173798a103ab30eb382549bfa2e6500f4"
     },
     "examples/catalog.json.gz": {
-      "bytes": 26668,
-      "sha256": "684be90e54bb6237619f410decf43b67448cacc7b7652040ffe1e81d1d6ae822"
+      "bytes": 27078,
+      "sha256": "b983e44029d05fb816b287f79148e70643257fa20fb5b029305be49acbddc42f"
     },
     "examples/checks.js": {
       "bytes": 15656,
@@ -4109,6 +4537,10 @@
     "examples/data/entry-temple-garden-v1.scene": {
       "bytes": 313156,
       "sha256": "2be04f3821b60ec824d074952ada3eef0075f636ba27fe2bd5316a83e5c2d96c"
+    },
+    "examples/data/floating-island-v1.scene": {
+      "bytes": 92475,
+      "sha256": "da522108d7e52e5aff7ca17ca39caa868d29de9a5144b3f102837a7a591c7f8d"
     },
     "examples/data/floating-islands-v1.scene": {
       "bytes": 142446,
@@ -4436,15 +4868,15 @@
     },
     "examples/runtime/index.html": {
       "bytes": 84015,
-      "sha256": "fbd9082e31a704a2e7608e2f6231e5d7ba56f68de14de73526b5ab09fc8b18bb"
+      "sha256": "6ff2c2f1a5c44118f0771dd94c23abe5dcdd26bc98406102d8ff6f46463a2f7a"
     },
     "examples/runtime/index.html.br": {
-      "bytes": 25331,
-      "sha256": "db34fe7a4b06dffcc25a440dc66e4c818a11f9c30dbb1c10858a644967666d34"
+      "bytes": 25329,
+      "sha256": "71973d3d8f18018cf6fcdecf775fbcb62f39283f26ac6c1de5ab24dc08b83463"
     },
     "examples/runtime/index.html.gz": {
-      "bytes": 26633,
-      "sha256": "09690e6e3f8b7fd833aa205e9a024e34822882185931a48b52e81d33618d483a"
+      "bytes": 26631,
+      "sha256": "38f6990d8f081de97700f8e86455c9a148dfa10afbeae62678fe9b8b84618e66"
     },
     "examples/view.css": {
       "bytes": 2690,
@@ -4624,15 +5056,15 @@
     },
     "index.html": {
       "bytes": 83849,
-      "sha256": "064a096a2c6ca1d47ba78a268ffa3d7bb2656e897a373656a42cd4c177bb1848"
+      "sha256": "3d98adf48eb15028490c13b9d71cb62048bf554b3bbcd6a38fec77716d813054"
     },
     "index.html.br": {
-      "bytes": 25255,
-      "sha256": "fc5d8744523371e260a2baf6b6aa5366aa2ece0a4d70eed32d2c92d908b05c43"
+      "bytes": 25252,
+      "sha256": "2ee825426f445276d528ffdcc6685813f3dc3a9db6ead3f372226407baf32d3d"
     },
     "index.html.gz": {
-      "bytes": 26565,
-      "sha256": "a033976c38b873bfbe8b6e45856661d929fc49d904972f0e1b6189ef6b0bf3eb"
+      "bytes": 26563,
+      "sha256": "752b53eb563874f94085d8a780f4fde627608717bf060344b869fe4c5e6371eb"
     },
     "layout/current layout.layout": {
       "bytes": 0,
@@ -4679,16 +5111,16 @@
       "sha256": "6b5f11ef9ed860007595f5a77df7c049677c78c5f652f1b912b928eadce8983d"
     },
     "mcp/index.html": {
-      "bytes": 8752,
-      "sha256": "8fadc86056b128aacfb5272c34f2a41307d454a9de48334cd0e2a49be1c61e60"
+      "bytes": 8868,
+      "sha256": "af76beac11343cfb834580954e074573e6f0d2cc0207c5262e79cc2b9654cbce"
     },
     "mcp/index.html.br": {
-      "bytes": 2444,
-      "sha256": "a97a45b0a06b6fa0cc7cc85187fc3970b585fcdb89886bfefb9df29b5b2fb67f"
+      "bytes": 2477,
+      "sha256": "9ec5ea10b2f58ae4a5f6fabd8dbcf85be3237f52b3f9fb02e88635f27abe2eae"
     },
     "mcp/index.html.gz": {
-      "bytes": 2689,
-      "sha256": "e1c9a517de8cd06fb38ebbdcf7586a9d1299b5c9cfda16d42b21ff47d64128f7"
+      "bytes": 2726,
+      "sha256": "18d560193e6d0ddee9ea2cd85f23a5cc93e10baba0839ecd871083a02a21b9e8"
     },
     "models/index.txt": {
       "bytes": 3834,
@@ -4839,16 +5271,16 @@
       "sha256": "683eb434c6aced4e896e405ec0dddde29577bac39b48a7a44c06c54efcaac8a9"
     },
     "privacy/index.html": {
-      "bytes": 8846,
-      "sha256": "689ca7ec17d20e153847f188f5a972bf57e925540f1e45c3da4fa00055a7deae"
+      "bytes": 8962,
+      "sha256": "8e66d71c1a0abf380505db79d514877e9599e8bb024970fffc051b1e90e68891"
     },
     "privacy/index.html.br": {
-      "bytes": 2658,
-      "sha256": "cb88e5fc3c358591e1f0332af46e404bcc8827daa0a2f281e32604ae7126f067"
+      "bytes": 2692,
+      "sha256": "3e207c1caba9b5a2dc073152942bfdb94f799f2353c0c55bb113925195c3ebb0"
     },
     "privacy/index.html.gz": {
-      "bytes": 2942,
-      "sha256": "c8518262537c9b0c6ad70f461cf3c0c4ac35ebd2b77992aacb070b54f6b62304"
+      "bytes": 2985,
+      "sha256": "5e9f13532e311341cd8284c7ef0ca245c3ed9f5a0976a9b1622a811344224962"
     },
     "remote_panel.js": {
       "bytes": 8384,
@@ -4891,136 +5323,136 @@
       "sha256": "6e6d3f2be0846a7714978117bd0690f72db42fdfed276c1e0dbf5e1fb508325d"
     },
     "showcase/all/index.html": {
-      "bytes": 99031,
-      "sha256": "a63fec0642cde4f451ca29ad9f9bd9a57d9739b253d9ff152747b87bcafbf590"
+      "bytes": 101431,
+      "sha256": "1b34d5641ed9f565bec00dc7f2a9ac054d4f7d9b1e8f55f75e56cea425984de0"
     },
     "showcase/all/index.html.br": {
-      "bytes": 13032,
-      "sha256": "343cbacb9160c5c3d983d1b846bd464dae4ea8e8454b253db58e21c489abedd1"
+      "bytes": 13424,
+      "sha256": "5e3becc65db94a6a13b14ebde087a473da04359fd02893d7c36d889bad0ae09e"
     },
     "showcase/all/index.html.gz": {
-      "bytes": 14106,
-      "sha256": "3ae00f1f39ae503f41cec0fc6605a370781112a3e2b83c58cc1849ff5066438d"
+      "bytes": 14630,
+      "sha256": "68893338284e6a6b3c4637cea3850516b64ffa5ffc4f9fab39863d4ff10abeb5"
     },
     "showcase/catalog.json": {
-      "bytes": 169823,
-      "sha256": "8531974ee754f8d35011c39940aad7c669b50dec22ed6e49d932039cbb28caef"
+      "bytes": 171785,
+      "sha256": "e25d666265737f330e0ac0778c6d1fc47df4c3dfc64806e56f6c2ad4f923f6be"
     },
     "showcase/catalog.json.br": {
-      "bytes": 23859,
-      "sha256": "ba7accfebbbd4b4640f0780caab3fbe3e267120b2f0a8d4e63b440c480dc61b6"
+      "bytes": 24201,
+      "sha256": "610481649f5d56d94ea611bcd3b12291b15707768f02964c7b959bdbd0ff33fc"
     },
     "showcase/catalog.json.gz": {
-      "bytes": 25903,
-      "sha256": "03787b82076b3775c178932661c5ac788796995f780d1e5f2d0a6a27f1837497"
+      "bytes": 26322,
+      "sha256": "5c52da0eaf64d20b8eeef6096a3d837be8a070969902292691e5ee81b4c01db5"
     },
     "showcase/connected-buildings/index.html": {
-      "bytes": 20179,
-      "sha256": "86757097afc25e8fdbdfda647922a28858eeba2dfb462b607afc7756cc1d965d"
+      "bytes": 20295,
+      "sha256": "0a80a2b33a751c5db047f6b3aa687fce82a61967667aab249d0b523d9c83b0ef"
     },
     "showcase/connected-buildings/index.html.br": {
-      "bytes": 4246,
-      "sha256": "e7ef14d5194ff5f1c1700028ace6292c605b4f3683c6b53719bb1990e6630690"
+      "bytes": 4286,
+      "sha256": "f7b8d04847ccea645505b50fe3e7f984f5612466df412887a6ae18546be8008d"
     },
     "showcase/connected-buildings/index.html.gz": {
-      "bytes": 4592,
-      "sha256": "fcb671e35e53cc0eeb9f0a08741ca9964bf7b8c3b7f5946b62175ee261361e79"
+      "bytes": 4632,
+      "sha256": "7206151eaf68fc31f84ea3de91c65636a37598221b6635746299548a9babd72d"
     },
     "showcase/cozy-houses/index.html": {
-      "bytes": 13932,
-      "sha256": "cae7be1714f46fc979f7a95d110e76eb4b2cb2f64328e3f479b5f45da0ffb406"
+      "bytes": 14048,
+      "sha256": "141ee527d8dbc265aef9b737f1edc868dfdf3c79f8033b73e01d146f26b90a8e"
     },
     "showcase/cozy-houses/index.html.br": {
-      "bytes": 3402,
-      "sha256": "09c47670ef919e5863c513d54b0b31284e1b880b91d47ff38ff8b0f51822a139"
+      "bytes": 3435,
+      "sha256": "7cbf7a9a9b440aa880c98e6483656be7912751c56848f9637b823ee3177ee945"
     },
     "showcase/cozy-houses/index.html.gz": {
-      "bytes": 3707,
-      "sha256": "bea885f9af0cb049d0e7d8126da8cb3699ce37ecf9678c301a6d8427d996ab6e"
+      "bytes": 3743,
+      "sha256": "d59aa0dae61e456305e0d0bc09c15adaf3c1ffcdd80f26019cad7b1fadfd8b5d"
     },
     "showcase/game-films/index.html": {
-      "bytes": 12810,
-      "sha256": "053504165dc4dfaf92705b8dee3ccdaefa27a8a2d50fe112751224d63c3f287a"
+      "bytes": 12926,
+      "sha256": "ed7bbbdf545b537ea77f239f9c3bbbacbffee53c0b414178aea5529f5329f45c"
     },
     "showcase/game-films/index.html.br": {
-      "bytes": 3229,
-      "sha256": "530c3c09de95e2d0b2c8fc529abac42b8a9115d1c92531c33a8165fa9bd0bc6e"
+      "bytes": 3263,
+      "sha256": "362dbc90dc4bd7a79986474790da50775109dd42c8d3afe71ce515c18423c177"
     },
     "showcase/game-films/index.html.gz": {
-      "bytes": 3514,
-      "sha256": "367d8c2d53bb07e7e35467c457ade30ce4ca740b9a99445afa6f8a8176d70d78"
+      "bytes": 3554,
+      "sha256": "0a13363d883e7c21b1cf1b6615eb33964912f213da0697830c23d33defb42fa6"
     },
     "showcase/index.html": {
-      "bytes": 16234,
-      "sha256": "fb6071857b44566b2465dfda098165d1e45363f05b8a54b25f483e5c53485e01"
+      "bytes": 16397,
+      "sha256": "244a8841e947f8c3bbb120d8b23264e72c3f023327fa7754d2a3b4fe091fab7b"
     },
     "showcase/index.html.br": {
-      "bytes": 3754,
-      "sha256": "9ebe9628a2e782006c371f3d98297a67af5005287efef507af7cd3cd2dad0147"
+      "bytes": 3794,
+      "sha256": "db3b9a20c68c04f0598fe820cff1ee5dc87f54fbd04ab3c23351559ee9a1c6c9"
     },
     "showcase/index.html.gz": {
-      "bytes": 4065,
-      "sha256": "8cd49f528a50688a34fbeae2e62de4cf2b31639af01c850532e08dffabf20a24"
+      "bytes": 4107,
+      "sha256": "3a8ad53fcecfdff26f3c0f7e8f2fce8169ceda7733790888f92392a6560d5b36"
     },
     "showcase/infinite-worlds/index.html": {
-      "bytes": 11547,
-      "sha256": "4afca34ec7006a94e3031562d8d8e10f6feb86e9b4404012d3ab983729ecb9a3"
+      "bytes": 11663,
+      "sha256": "33becca7ad2c4b0f015f727a8fc3576fa2e55cc5cb882680a047b0b1a95d95b5"
     },
     "showcase/infinite-worlds/index.html.br": {
-      "bytes": 3033,
-      "sha256": "20ed5c74ff79b7cd464fc2cae6592df6d9d729e57a4200d0a8c90039f5b7aafe"
+      "bytes": 3069,
+      "sha256": "8ea54631f7a26d077a18cbd7a3cb6e2f71393b9eebf1cfa05ddae10bd5349afc"
     },
     "showcase/infinite-worlds/index.html.gz": {
-      "bytes": 3290,
-      "sha256": "85995ac46d356b6c6fec3f03e4ad549ff398a55cc5c0fc7a9545f22276e8c6a9"
+      "bytes": 3332,
+      "sha256": "2ab731a409374600ce7c7eecec4a30228575ea50efa2adfa46f4ad0fb62f7c7b"
     },
     "showcase/japanese-gardens/index.html": {
-      "bytes": 16737,
-      "sha256": "41908007200774e82ef8d171be198a7308e69b098e127a31679017aba5d647ca"
+      "bytes": 16853,
+      "sha256": "9b92f70700fa9adbe427b6d9525f1495e9a1e29dff27bec91420ac635064df40"
     },
     "showcase/japanese-gardens/index.html.br": {
-      "bytes": 3420,
-      "sha256": "983dc1bdfc14419702cd07c9a1663ed8f3d5f804ecdd7c5d0efc4a65e5ae10ec"
+      "bytes": 3462,
+      "sha256": "628d2e63a434a8633ef86de3c657e56cdc0a6fae0101f0cf7e1af7474887add3"
     },
     "showcase/japanese-gardens/index.html.gz": {
-      "bytes": 3725,
-      "sha256": "e95c09a4f346e6ba2b57120e4eb9605780acfcef05b98b36d0f5ed4538db7056"
+      "bytes": 3764,
+      "sha256": "60324d50bece318b099fd4e5eaa941a0c5a89a0e36373d9a089923eb2cc9aede"
     },
     "showcase/procedural-workshop/index.html": {
-      "bytes": 17065,
-      "sha256": "155ee44e73d2f192f05f9f539b78f89e98e838e5c12d961a91b3e7cf7fd53dd8"
+      "bytes": 17181,
+      "sha256": "02aa8a0566bd5571450085dc516192c971e4ec36dd2588b21875599b04dbfeeb"
     },
     "showcase/procedural-workshop/index.html.br": {
-      "bytes": 3716,
-      "sha256": "80170d039a832da84ecbe40dacc6a30e3038107480ef76ba31ac0ec9c75f976b"
+      "bytes": 3754,
+      "sha256": "30dae51f14f88bfa2954b8ba50f3c5cab0dca67d9caf859f7cab16040b32e5ab"
     },
     "showcase/procedural-workshop/index.html.gz": {
-      "bytes": 4029,
-      "sha256": "d7ca126541ce29a02e55b40f0193a2bbde238c34cfc9060511a5b79220245137"
+      "bytes": 4067,
+      "sha256": "ffcf1901c07d33f08fe7cc58b0c1791fcc908bf824bcaf5493f53c9bdceb02d5"
     },
     "showcase/smart-landscapes/index.html": {
-      "bytes": 21782,
-      "sha256": "8d6d14d4f5da707fb3b3d6d3a8d1a998b288452f38be2fa5fe8dc469719ee936"
+      "bytes": 24178,
+      "sha256": "f39edfefb745e9ee60afbea42107ffa71af6cdf9a14b5a5b4e5d1de3d82711c0"
     },
     "showcase/smart-landscapes/index.html.br": {
-      "bytes": 4333,
-      "sha256": "4190e40898f223682184e103f4df728b1d0f11795c67248663b8b418ba472a77"
+      "bytes": 4735,
+      "sha256": "b62265d928ef0397dc4e35e78677f6534cc7d9838d24b9b0f5167db08429aa51"
     },
     "showcase/smart-landscapes/index.html.gz": {
-      "bytes": 4681,
-      "sha256": "defac8255a3386377b226d7e8808f5e869485ff893015509aac1e7e1097ea42e"
+      "bytes": 5109,
+      "sha256": "cb2f2a271f3a1125507988e4759b250eb7990cd2442e1c5c97443bfa2ab5b217"
     },
     "showcase/the-pack/index.html": {
-      "bytes": 17114,
-      "sha256": "309539d0a9e320d5ee0708a581de2eb308246350eb0f68f07fb0e99e805650bb"
+      "bytes": 17230,
+      "sha256": "dea249a7d757569260591aa75a8898096c8229ac3b467106b769cdf6ba03d5ab"
     },
     "showcase/the-pack/index.html.br": {
-      "bytes": 3517,
-      "sha256": "a2a284210474dd9cc9ae393e430e3b350299713051dbb0a971ba3dff9d20101e"
+      "bytes": 3552,
+      "sha256": "25b62780110edffd7ff1e29d2e316f91e4d365c679a7a409bab9dfcb032e8dd9"
     },
     "showcase/the-pack/index.html.gz": {
-      "bytes": 3808,
-      "sha256": "c118408df4f32599fe675632ac8de0b4786c4e2f043903f6dbdedd74ab6e1234"
+      "bytes": 3849,
+      "sha256": "a74abef751050cddcfde83251312213ec0ad06ab4dd5910abcb7f7eefc837409"
     },
     "showcase/view.html": {
       "bytes": 1950,
@@ -5066,6 +5498,94 @@
       "bytes": 60158,
       "sha256": "cf1433a7eac780ae5a86c6ee83888a4f1714f9f73fa6a05e2c472fc527453313"
     },
+    "spinoul/gifs/gifs.json": {
+      "bytes": 5223,
+      "sha256": "519a14cdd2b2a7102272d2a9ceed768a9156ef41bbad59eb44136118beba0167"
+    },
+    "spinoul/gifs/gifs.json.br": {
+      "bytes": 588,
+      "sha256": "807a4c2226c22cac23819fc66ba526e062d2999c5541e7cae448f2b1b4d0a5b1"
+    },
+    "spinoul/gifs/gifs.json.gz": {
+      "bytes": 625,
+      "sha256": "514082b3bf07a17e7a0703048b4ea10060ffd4c07e48c6f71c55777cb282f1c5"
+    },
+    "spinoul/gifs/index.html": {
+      "bytes": 15734,
+      "sha256": "8e5a8a8651a9ab624b97e0fd34b60dcb2faa9d8fdd2eb43b4340506a5fcca2ea"
+    },
+    "spinoul/gifs/index.html.br": {
+      "bytes": 2686,
+      "sha256": "05f0f3dfd3481940923fa72a186573b41c2808adb803ec878a57766b80a571ec"
+    },
+    "spinoul/gifs/index.html.gz": {
+      "bytes": 2999,
+      "sha256": "ae938b8cfc6aea50e428388709a852377697446b8de27792c2edd4f9e17f9367"
+    },
+    "spinoul/gifs/panther/salute-rise.gif": {
+      "bytes": 1886706,
+      "sha256": "79858b2a016fd8435a676ee8208842bb148dc611105e5e4f53a2dfd460de4595"
+    },
+    "spinoul/gifs/panther/salute.gif": {
+      "bytes": 615546,
+      "sha256": "667b49ac2c9b5776355a0391ceb8c99a87e30c3a4a2df898462befd82e8c44e8"
+    },
+    "spinoul/gifs/panther/sit-salute-raise.gif": {
+      "bytes": 2234313,
+      "sha256": "fad413b13c125b92fb1b79cd79694c7963d1deddaf7fa0fc73a33d60003f84a5"
+    },
+    "spinoul/gifs/panther/sit-salute.gif": {
+      "bytes": 725271,
+      "sha256": "aa3f7152f177831c05cf11d2d29151d5c6e51b55784a572f03f93c05e1ff28b9"
+    },
+    "spinoul/gifs/rat/salute-rise.gif": {
+      "bytes": 1972186,
+      "sha256": "7768cd33b5b2b8a2677dc957283da8c26f0d21289ebbda9f2c3a6d557ab5ce67"
+    },
+    "spinoul/gifs/rat/salute.gif": {
+      "bytes": 666639,
+      "sha256": "b13828c590b25306e7804ca3db65c2e605d68a6f81bc907bc7d222b891b7deb5"
+    },
+    "spinoul/gifs/rat/sit-salute-raise.gif": {
+      "bytes": 3473272,
+      "sha256": "157b631446d6279e804be16c07c7eddc076d4adf65a30ce1161ad7ef9c83f429"
+    },
+    "spinoul/gifs/rat/sit-salute.gif": {
+      "bytes": 903873,
+      "sha256": "ecb667c83376a06eb45ea4c357057ccf55247ba89880080ad2c07aab9f06f719"
+    },
+    "spinoul/gifs/tiger/salute-rise.gif": {
+      "bytes": 2060236,
+      "sha256": "7c1006f719e291df57c7a42db6cf0f0f40aab048ed28896b863ab7c002631875"
+    },
+    "spinoul/gifs/tiger/salute.gif": {
+      "bytes": 649828,
+      "sha256": "7b5ab2cec51bb0d2fc187e8bc8f3fc8309e148b6109bf405a446de1bf4b3fa39"
+    },
+    "spinoul/gifs/tiger/sit-salute-raise.gif": {
+      "bytes": 2642893,
+      "sha256": "d8405a8de3517e2c782ee48710846f1d357327c069830fb697459bb23fd087b1"
+    },
+    "spinoul/gifs/tiger/sit-salute.gif": {
+      "bytes": 744632,
+      "sha256": "94143a6cfd6dc75db4a9cf69c1191d19fd0b1f0e98cc908a9d39bb493c575a1c"
+    },
+    "spinoul/gifs/wolf/salute-rise.gif": {
+      "bytes": 1617880,
+      "sha256": "8500b55a31b98edbab39bd9cbb98ce88fecd9ef2d76dcb94684f365bdfa25cdf"
+    },
+    "spinoul/gifs/wolf/salute.gif": {
+      "bytes": 539789,
+      "sha256": "72e5a955f6b5f808ee6178e16e8f7372c857bc4bbf9e2efd440313ee46fae698"
+    },
+    "spinoul/gifs/wolf/sit-salute-raise.gif": {
+      "bytes": 1709851,
+      "sha256": "a7a34d45709e2a4a7b2a0596e5a24119c931256d7999a33498b702c53d0d604b"
+    },
+    "spinoul/gifs/wolf/sit-salute.gif": {
+      "bytes": 521716,
+      "sha256": "1ce4fe80339b9ba2bcec9852205acce6659589c48c7b9f2b9f6e945363c94df8"
+    },
     "startup_profile.js": {
       "bytes": 7133,
       "sha256": "4d45693dc0fe4b045a2d243eed2be49c86d1d4ecc62cb0506524379149145580"
@@ -5079,16 +5599,16 @@
       "sha256": "f5e34054efa2f0d3d879f6a9286f49bbb75bb268ebf3bd35d46c4261d2dffc37"
     },
     "support/index.html": {
-      "bytes": 7571,
-      "sha256": "b63c9bc98287c1bd6e83eafbe92c1855b366dba45775e7ab631cd6e9e19c4a4c"
+      "bytes": 7687,
+      "sha256": "a8f07ef65ffb9facd2ea55fc34afd244f94e246e32adb10c2f9fc37fbb01a02c"
     },
     "support/index.html.br": {
-      "bytes": 2154,
-      "sha256": "0934826bd15ea8aba3e549d5ead54ef9d613ae5ebfa7c7c4d5dbfd6e2df1dd22"
+      "bytes": 2191,
+      "sha256": "ddb42ddeccc3d22832be4b6336e688580c1953dedda6b0bd3980cfcd35e11113"
     },
     "support/index.html.gz": {
-      "bytes": 2411,
-      "sha256": "79db32b7fe8893e26825d74b0d6491c93c3fb5ca5663fc6379d960c307315a29"
+      "bytes": 2451,
+      "sha256": "800bcceb55dd9893fd64ed53fb13674df8fdafeaf31a393f8553b6e2ea878ba4"
     },
     "sw.js": {
       "bytes": 1458,
@@ -5207,16 +5727,16 @@
       "sha256": "3f40f54149e50b05e8ca9c5dfb14193a85d056e6884ea364334cefd55ef5ca3a"
     },
     "terms/index.html": {
-      "bytes": 8401,
-      "sha256": "6f98395cb1a4bef3e3b1f39686057e5001117f89d40a09da8e13355943a81bc6"
+      "bytes": 8517,
+      "sha256": "91ffb707deb7d9e659c26601a088c94f562900555f22e3b7d29768c5cd4296cb"
     },
     "terms/index.html.br": {
-      "bytes": 2468,
-      "sha256": "074427afecb11e00f52cd42779d237833018805103b5355a1e2cb442cd87d6f9"
+      "bytes": 2505,
+      "sha256": "5411b883692ad018feda9437ba8bcfa43b47a2c4e810d90209a1a250fe37d0f7"
     },
     "terms/index.html.gz": {
-      "bytes": 2750,
-      "sha256": "4d74041f4371dfd26a67111cf7e78afab3b287148d139bc98bc4b39d5708dec6"
+      "bytes": 2789,
+      "sha256": "e1a6c17fbb0b14cc599162f18be5bcf4cd99d870e80bcc17718ac0b0c4978236"
     },
     "tier.txt": {
       "bytes": 8,
@@ -5224,15 +5744,15 @@
     },
     "tutorial-view/index.html": {
       "bytes": 84015,
-      "sha256": "fbd9082e31a704a2e7608e2f6231e5d7ba56f68de14de73526b5ab09fc8b18bb"
+      "sha256": "6ff2c2f1a5c44118f0771dd94c23abe5dcdd26bc98406102d8ff6f46463a2f7a"
     },
     "tutorial-view/index.html.br": {
-      "bytes": 25331,
-      "sha256": "db34fe7a4b06dffcc25a440dc66e4c818a11f9c30dbb1c10858a644967666d34"
+      "bytes": 25329,
+      "sha256": "71973d3d8f18018cf6fcdecf775fbcb62f39283f26ac6c1de5ab24dc08b83463"
     },
     "tutorial-view/index.html.gz": {
-      "bytes": 26633,
-      "sha256": "09690e6e3f8b7fd833aa205e9a024e34822882185931a48b52e81d33618d483a"
+      "bytes": 26631,
+      "sha256": "38f6990d8f081de97700f8e86455c9a148dfa10afbeae62678fe9b8b84618e66"
     },
     "tutorials/autumn-lantern-cottage/index.html": {
       "bytes": 21582,
@@ -5548,7 +6068,7 @@
     },
     "version.txt": {
       "bytes": 6,
-      "sha256": "cc4aa12702f38cacaf12e9c340b1302a67e71b4779e32cc21dd8c86305a80858"
+      "sha256": "9abf3b2c42f2a2435123cb640672685828cd3234f968b72a01e0393cbd2b081b"
     },
     "webgpu_bindgroup_guard.js": {
       "bytes": 1576,
@@ -5587,5 +6107,12 @@
       "sha256": "dbdae1ff3b0f8a6a1df9f4fc6c60aacf774bdc48111a87caf82ca64e75e09b11"
     }
   },
-  "removedFiles": []
+  "removedFiles": [
+    "engine/3eeff9f84aa36057bed13a5df03b1bb3cc08378b6d25edd2c755b39f4770904d/app.js",
+    "engine/3eeff9f84aa36057bed13a5df03b1bb3cc08378b6d25edd2c755b39f4770904d/app.js.br",
+    "engine/3eeff9f84aa36057bed13a5df03b1bb3cc08378b6d25edd2c755b39f4770904d/app.js.gz",
+    "engine/3eeff9f84aa36057bed13a5df03b1bb3cc08378b6d25edd2c755b39f4770904d/app.wasm",
+    "engine/3eeff9f84aa36057bed13a5df03b1bb3cc08378b6d25edd2c755b39f4770904d/app.wasm.br",
+    "engine/3eeff9f84aa36057bed13a5df03b1bb3cc08378b6d25edd2c755b39f4770904d/app.wasm.gz"
+  ]
 }

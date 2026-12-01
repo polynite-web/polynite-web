@@ -613,6 +613,31 @@
       "scene": "media/floating-islands-20261106.scene"
     },
     {
+      "id": "floating-island-20261201",
+      "title": "Floating Island : une île, deux niveaux, un escalier",
+      "summary": [
+        "Une seule île suspendue : un plateau d'herbe, un second niveau posé dessus, l'escalier qui se forme entre les deux et deux arbres au sommet.",
+        "Film de 15 s, un tour lent autour de l'île. La scène vient d'un lien de partage et tient en trois appels MCP."
+      ],
+      "note": "Affiche extraite du film à 9 s.",
+      "collection": "cottage",
+      "captured_at": "2026-12-01T08:42:30-05:00",
+      "published_at": "",
+      "revision": "moteur 5c99d16ef",
+      "reference": false,
+      "framing": "native",
+      "scene_name": "floating-island",
+      "format": "landscape",
+      "width": 1920,
+      "height": 1080,
+      "duration": 15.1,
+      "bytes": 13717977,
+      "sha256": "4de89155b63cce9ed1478e6fa120d04a862ef11760058377d9129aef6e5abff8",
+      "video": "media/floating-island-20261201.mp4",
+      "poster": "media/floating-island-20261201.jpg",
+      "scene": "media/floating-island-20261201.scene"
+    },
+    {
       "id": "d11-intro-battle-20261119a",
       "title": "D11 : Intro + Battle (Short 9:16)",
       "summary": [
