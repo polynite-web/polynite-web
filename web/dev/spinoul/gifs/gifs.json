@@ -1,0 +1,101 @@
+{
+  "about": "Official Spinoul GIFs: see-through, looping. Each url is stable: a better take replaces the file under the same name.",
+  "gifs": [
+    {
+      "id": "panther/salute",
+      "spinoul": "panther",
+      "name": "Coco",
+      "gesture": "salute",
+      "title": "Salute",
+      "url": "https://spinoul.polynite.io/gifs/panther/salute.gif",
+      "width": 156,
+      "height": 240,
+      "loop_s": 1.5,
+      "transparent": true
+    },
+    {
+      "id": "panther/salute-rise",
+      "spinoul": "panther",
+      "name": "Coco",
+      "gesture": "salute-rise",
+      "title": "Rise and salute",
+      "url": "https://spinoul.polynite.io/gifs/panther/salute-rise.gif",
+      "width": 148,
+      "height": 240,
+      "loop_s": 5.67,
+      "transparent": true
+    },
+    {
+      "id": "tiger/salute",
+      "spinoul": "tiger",
+      "name": "Tiger",
+      "gesture": "salute",
+      "title": "Salute",
+      "url": "https://spinoul.polynite.io/gifs/tiger/salute.gif",
+      "width": 160,
+      "height": 240,
+      "loop_s": 1.5,
+      "transparent": true
+    },
+    {
+      "id": "tiger/salute-rise",
+      "spinoul": "tiger",
+      "name": "Tiger",
+      "gesture": "salute-rise",
+      "title": "Rise and salute",
+      "url": "https://spinoul.polynite.io/gifs/tiger/salute-rise.gif",
+      "width": 154,
+      "height": 240,
+      "loop_s": 5.67,
+      "transparent": true
+    },
+    {
+      "id": "wolf/salute",
+      "spinoul": "wolf",
+      "name": "Wolf",
+      "gesture": "salute",
+      "title": "Salute",
+      "url": "https://spinoul.polynite.io/gifs/wolf/salute.gif",
+      "width": 144,
+      "height": 240,
+      "loop_s": 1.5,
+      "transparent": true
+    },
+    {
+      "id": "wolf/salute-rise",
+      "spinoul": "wolf",
+      "name": "Wolf",
+      "gesture": "salute-rise",
+      "title": "Rise and salute",
+      "url": "https://spinoul.polynite.io/gifs/wolf/salute-rise.gif",
+      "width": 136,
+      "height": 240,
+      "loop_s": 5.67,
+      "transparent": true
+    },
+    {
+      "id": "rat/salute",
+      "spinoul": "rat",
+      "name": "Rat",
+      "gesture": "salute",
+      "title": "Salute",
+      "url": "https://spinoul.polynite.io/gifs/rat/salute.gif",
+      "width": 152,
+      "height": 240,
+      "loop_s": 1.5,
+      "transparent": true
+    },
+    {
+      "id": "rat/salute-rise",
+      "spinoul": "rat",
+      "name": "Rat",
+      "gesture": "salute-rise",
+      "title": "Rise and salute",
+      "url": "https://spinoul.polynite.io/gifs/rat/salute-rise.gif",
+      "width": 146,
+      "height": 240,
+      "loop_s": 5.67,
+      "transparent": true
+    }
+  ]
+}
