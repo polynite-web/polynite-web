@@ -1,5 +1,19 @@
 {
   "about": "Official Spinoul GIFs: see-through, looping. Each url is stable: a better take replaces the file under the same name.",
+  "sets": {
+    "welcome": {
+      "title": "Welcome",
+      "about": "someone joins the server"
+    },
+    "dm": {
+      "title": "DM",
+      "about": "the welcome sent in private"
+    },
+    "hello": {
+      "title": "Hello",
+      "about": "hi, good morning"
+    }
+  },
   "gifs": [
     {
       "id": "panther/salute",
@@ -11,7 +25,13 @@
       "width": 156,
       "height": 240,
       "loop_s": 1.5,
-      "transparent": true
+      "transparent": true,
+      "sets": [
+        "welcome",
+        "hello",
+        "dm"
+      ],
+      "alt": "Coco the pink panther up on its hind legs, waving hello with one paw"
     },
     {
       "id": "panther/salute-rise",
@@ -23,7 +43,12 @@
       "width": 148,
       "height": 240,
       "loop_s": 5.67,
-      "transparent": true
+      "transparent": true,
+      "sets": [
+        "welcome",
+        "hello"
+      ],
+      "alt": "Coco the pink panther rises on its hind legs, waves hello twice and comes back down on all fours"
     },
     {
       "id": "panther/sit-salute",
@@ -35,7 +60,13 @@
       "width": 184,
       "height": 240,
       "loop_s": 1.5,
-      "transparent": true
+      "transparent": true,
+      "sets": [
+        "welcome",
+        "hello",
+        "dm"
+      ],
+      "alt": "Coco the pink panther sitting, waving hello with one paw by its cheek"
     },
     {
       "id": "panther/sit-salute-raise",
@@ -47,7 +78,13 @@
       "width": 172,
       "height": 240,
       "loop_s": 5.29,
-      "transparent": true
+      "transparent": true,
+      "sets": [
+        "welcome",
+        "hello",
+        "dm"
+      ],
+      "alt": "Coco the pink panther sitting, raises a paw to wave hello and puts it back down"
     },
     {
       "id": "tiger/salute",
@@ -59,7 +96,13 @@
       "width": 160,
       "height": 240,
       "loop_s": 1.5,
-      "transparent": true
+      "transparent": true,
+      "sets": [
+        "welcome",
+        "hello",
+        "dm"
+      ],
+      "alt": "The tiger Spinoul up on its hind legs, waving hello with one paw"
     },
     {
       "id": "tiger/salute-rise",
@@ -71,7 +114,12 @@
       "width": 154,
       "height": 240,
       "loop_s": 5.67,
-      "transparent": true
+      "transparent": true,
+      "sets": [
+        "welcome",
+        "hello"
+      ],
+      "alt": "The tiger Spinoul rises on its hind legs, waves hello twice and comes back down on all fours"
     },
     {
       "id": "tiger/sit-salute",
@@ -83,7 +131,13 @@
       "width": 178,
       "height": 240,
       "loop_s": 1.5,
-      "transparent": true
+      "transparent": true,
+      "sets": [
+        "welcome",
+        "hello",
+        "dm"
+      ],
+      "alt": "The tiger Spinoul sitting, waving hello with one paw by its cheek"
     },
     {
       "id": "tiger/sit-salute-raise",
@@ -95,7 +149,13 @@
       "width": 174,
       "height": 240,
       "loop_s": 5.62,
-      "transparent": true
+      "transparent": true,
+      "sets": [
+        "welcome",
+        "hello",
+        "dm"
+      ],
+      "alt": "The tiger Spinoul sitting, raises a paw to wave hello and puts it back down"
     },
     {
       "id": "wolf/salute",
@@ -107,7 +167,13 @@
       "width": 144,
       "height": 240,
       "loop_s": 1.5,
-      "transparent": true
+      "transparent": true,
+      "sets": [
+        "welcome",
+        "hello",
+        "dm"
+      ],
+      "alt": "The wolf Spinoul up on its hind legs, waving hello with one paw"
     },
     {
       "id": "wolf/salute-rise",
@@ -119,7 +185,12 @@
       "width": 136,
       "height": 240,
       "loop_s": 5.67,
-      "transparent": true
+      "transparent": true,
+      "sets": [
+        "welcome",
+        "hello"
+      ],
+      "alt": "The wolf Spinoul rises on its hind legs, waves hello twice and comes back down on all fours"
     },
     {
       "id": "wolf/sit-salute",
@@ -131,7 +202,13 @@
       "width": 150,
       "height": 240,
       "loop_s": 1.5,
-      "transparent": true
+      "transparent": true,
+      "sets": [
+        "welcome",
+        "hello",
+        "dm"
+      ],
+      "alt": "The wolf Spinoul sitting, waving hello with one paw by its cheek"
     },
     {
       "id": "wolf/sit-salute-raise",
@@ -143,7 +220,13 @@
       "width": 146,
       "height": 240,
       "loop_s": 5.46,
-      "transparent": true
+      "transparent": true,
+      "sets": [
+        "welcome",
+        "hello",
+        "dm"
+      ],
+      "alt": "The wolf Spinoul sitting, raises a paw to wave hello and puts it back down"
     },
     {
       "id": "rat/salute",
@@ -155,7 +238,13 @@
       "width": 152,
       "height": 240,
       "loop_s": 1.5,
-      "transparent": true
+      "transparent": true,
+      "sets": [
+        "welcome",
+        "hello",
+        "dm"
+      ],
+      "alt": "The rat Spinoul up on its hind legs, waving hello with one paw"
     },
     {
       "id": "rat/salute-rise",
@@ -167,7 +256,12 @@
       "width": 146,
       "height": 240,
       "loop_s": 5.67,
-      "transparent": true
+      "transparent": true,
+      "sets": [
+        "welcome",
+        "hello"
+      ],
+      "alt": "The rat Spinoul rises on its hind legs, waves hello twice and comes back down on all fours"
     },
     {
       "id": "rat/sit-salute",
@@ -179,7 +273,13 @@
       "width": 198,
       "height": 240,
       "loop_s": 1.5,
-      "transparent": true
+      "transparent": true,
+      "sets": [
+        "welcome",
+        "hello",
+        "dm"
+      ],
+      "alt": "The rat Spinoul sitting, waving hello with one paw by its cheek"
     },
     {
       "id": "rat/sit-salute-raise",
@@ -191,7 +291,13 @@
       "width": 202,
       "height": 240,
       "loop_s": 6.54,
-      "transparent": true
+      "transparent": true,
+      "sets": [
+        "welcome",
+        "hello",
+        "dm"
+      ],
+      "alt": "The rat Spinoul sitting, raises a paw to wave hello and puts it back down"
     }
   ]
 }
