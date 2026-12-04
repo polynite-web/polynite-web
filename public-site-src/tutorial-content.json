@@ -5,7 +5,7 @@
     "level": "Intermediate",
     "topic": "creation",
     "description": "Recipe-authored gold handles reshape a connected temple and gallery. Move a source, retain its doorway and roof links, and save your own edition.",
-    "prompt": "Create a detailed Japanese temple garden with procedural materials, repeated shared geometry and reflected stone floors. Keep building composition in declarative recipes. Add useful bounded input.handle controls for the hall roof rise and doorway width, and the gallery width, length and passage height. Expose the Constructions HUD. Inspect bindings, preview connections and estimate changes. Preserve stable IDs, overrides and existing content. Save and reopen the full scene.",
+    "prompt": "Create a Japanese temple garden in Polynite with a hall and a gallery connected by a doorway.\n\n- Use stone, wood and tile materials and soft reflections on the stone floor.\n- Build the hall and the gallery as editable recipes, not loose blocks.\n- Add gold handles so I can change the roof height, the doorway width and the gallery's size by dragging.\n- Keep the doorway lined up when I move or resize the hall, then save the scene.",
     "control": {
       "operation": "feature",
       "args": {
@@ -39,7 +39,7 @@
     "level": "Intermediate",
     "topic": "creation",
     "description": "Connect an independent gallery to a real exported doorway. Preview a compatible port, align its threshold and keep both recipes editable.",
-    "prompt": "In Polynite, discover architecture connections and the anchor/wall operators. Use an editable assembly recipe: export entrance from the hall wall opening and declare a root entry anchor on the gallery. Inspect both IDs, preview architecture.connections for gallery/from with target hall, then estimate and apply attach:{to:hall,anchor:entrance,from:back000000}. Keep the roof context link and recipes independent. Use compatible doorway dimensions, shared procedural materials and instances. Move/rotate/resize the provider and verify that the thresholds stay aligned and the walls leave a real passage. Preserve overrides; save and reopen the complete scene. Enable soft floor reflections in scene settings.",
+    "prompt": "Create a Japanese temple hall and a gallery joined through a real doorway in Polynite.\n\n- Cut a doorway in the hall wall and attach the gallery's entrance to it.\n- Make the doorway wide enough to walk through, with matching thresholds.\n- When I move, rotate or resize the hall, the gallery should follow and stay aligned.\n- Use shared stone and wood materials and a softly reflective floor, then save the scene.",
     "control": {
       "operation": "feature",
       "args": {
@@ -74,7 +74,7 @@
     "level": "Advanced",
     "topic": "creation",
     "description": "Attach a covered gallery to a Japanese hall. Its roof, walls and access steps follow the host while both assemblies remain editable.",
-    "prompt": "In Polynite discover roof, wall and context, then check commands.recipe_roof_ports. Let a provider roof export a named port, inspect roof_ports and attach an independent gallery at its authored doorway. Bind context:{name:hostroof,instance:hall,roof:main} and use roof join:@hostroof. Keep the host passage opening, gallery profiles, materials and repeated details in editable recipes. Estimate; change source proportions and pose; verify the dependent roof and walls. Preserve stable IDs and overrides, enable soft floor reflections, save and reopen the complete document.",
+    "prompt": "Create a temple hall in Polynite whose roof hosts a separate gallery.\n\n- Give the hall a curved roof with a doorway, and attach a gallery at that doorway.\n- Let the gallery's roof join the hall's roof cleanly.\n- Keep both buildings as editable recipes, so changing the hall's proportions updates the gallery's roof and walls.\n- Add a softly reflective floor, then save and reopen the scene to check it is complete.",
     "control": {
       "operation": "feature",
       "args": {
@@ -120,7 +120,7 @@
     "level": "Advanced",
     "topic": "creation",
     "description": "Compose a Japanese hall with roofs that meet, real openings and shared timber details. Change its proportions, then save and reopen your variation.",
-    "prompt": "In Polynite, discover architecture.operators for roof and wall and check commands.recipe_junctions. Compose an editable Japanese temple from a local joined roof and mitered wall chain. Cut the door and windows as real openings. Keep curvature, door width, materials and ornament choices in a module:assembly recipe; use shared prototypes for columns and repeated brackets. Estimate before applying. Change the roof rise and door width, inspect contacts and voids, save, reopen and resume by patching the same instance ID. Preserve the current scene.",
+    "prompt": "Create a Japanese temple hall in Polynite with a curved roof and real openings.\n\n- Join the roof neatly onto a continuous chain of walls with mitred corners.\n- Cut the door and the windows as real holes you can see through.\n- Repeat the columns and brackets from shared pieces, and keep roof curve, door width and materials editable.\n- Then make the roof a little higher and the door wider, and check nothing overlaps.",
     "control": {
       "operation": "feature",
       "args": {
@@ -162,7 +162,7 @@
     "level": "Beginner",
     "topic": "creation",
     "description": "Start with 28 blocks, then make it your own.",
-    "prompt": "Create a colourful procedural tower in Polynite.\n\n- Build seven layers of four cubes, alternating cyan, pink and yellow.\n- Frame the whole tower and make a smooth five-second camera orbit.\n- Add a short animated 3D title reading BUILD SOMETHING."
+    "prompt": "Create a colourful tower in Polynite.\n\n- Build seven layers of four cubes, alternating cyan, pink and yellow.\n- Frame the whole tower and make a smooth five-second camera orbit.\n- Add a short animated 3D title reading BUILD SOMETHING."
   },
   {
     "id": "block-explosion",
@@ -170,7 +170,7 @@
     "level": "Advanced",
     "topic": "physics",
     "description": "Launch, freeze the action, orbit and let it tumble.",
-    "prompt": "Create a colourful physics block explosion in Polynite.\n\n- Arrange 64 cubes as a compact cluster and launch them outwards with collisions and gravity.\n- Show an animated EXPLODE title, a brief camera push and subtle impact sound.\n- Freeze the action briefly, orbit around the suspended debris, then resume the fall.\n- Keep the whole effect visible in a replayable Cinematic sequence."
+    "prompt": "Create a colourful explosion of physics blocks in Polynite.\n\n- Pack 64 cubes into a tight cluster and blast them outwards, with gravity and collisions.\n- Add an animated EXPLODE title, a quick camera push and a soft impact sound.\n- Freeze the moment in mid-air, circle the camera around the flying blocks, then let them fall.\n- Make it a short film I can replay."
   },
   {
     "id": "brick-wall",
@@ -178,7 +178,7 @@
     "level": "Advanced",
     "topic": "physics",
     "description": "Tune the impact and the dust with 12 scene-owned controls.",
-    "prompt": "Create a procedural brick-wall demolition scene in Polynite.\n\n- A staggered wall of 30 rows by 10 columns of individually simulated glossy red bricks with small bevels.\n- A brown-grey metal wrecking ball on a physical chain, swung through the wall, with impact dust.\n- A pale floor with thin contour lines, a soft floor reflection, contact shadows and warm/cool lamps.\n- Define scene-owned MCP custom values for impact speed, ball and brick mass, friction, release angle and dust, with Gentle, Breach and Demolition presets.\n- A ten-second replayable film: the intact wall, the release, then a slow orbit through the falling debris.",
+    "prompt": "Create a brick wall demolition in Polynite.\n\n- Build a staggered wall of red bricks, 30 rows by 10 columns, each brick its own physical object.\n- Swing a metal wrecking ball on a chain through the wall, with dust on impact.\n- Use a pale floor with a soft reflection and warm and cool lamps.\n- Define scene-owned MCP custom values for impact speed, ball and brick mass and dust, with Gentle, Breach and Demolition presets.\n- Make a ten-second film: the intact wall, the swing, then a slow orbit through the falling bricks.",
     "control": {
       "operation": "settings_preset",
       "action_id": "replace-with-a-fresh-uuid",
@@ -285,7 +285,7 @@
     "level": "Intermediate",
     "topic": "text",
     "description": "A real 3D ring of letters around a simple shape.",
-    "prompt": "Create a cyan sphere with a golden 3D ring of letters in Polynite.\n\n- Make the ring read CREATE / VIEW / SHARE, anchored in world space around the sphere.\n- Rotate the letters slowly and orbit the camera for about six seconds.\n- Use soft lighting and keep the whole ring readable."
+    "prompt": "Create a cyan sphere with a golden ring of 3D letters around it in Polynite.\n\n- Make the ring read CREATE / VIEW / SHARE.\n- Turn the letters slowly around the sphere and orbit the camera for about six seconds.\n- Use soft lighting and keep every word readable."
   },
   {
     "id": "three-shapes",
@@ -293,7 +293,7 @@
     "level": "Beginner",
     "topic": "creation",
     "description": "Create, recolour and resize three simple objects.",
-    "prompt": "Create a cyan cube, a pink sphere and a golden cone side by side in Polynite.\n\n- Use contrasting silhouettes on a reflective ground plane.\n- Make the objects appear with a subtle blue edge reveal.\n- Create a smooth six-second Cinematic camera orbit that keeps all three shapes in view."
+    "prompt": "Create a cyan cube, a pink sphere and a golden cone side by side in Polynite.\n\n- Place them on a reflective floor.\n- Make them appear with a subtle glowing reveal.\n- Add a smooth six-second camera orbit that keeps all three shapes in view."
   },
   {
     "id": "falling-blocks",
@@ -301,7 +301,7 @@
     "level": "Beginner",
     "topic": "physics",
     "description": "Watch blocks and balls fall, bounce and settle.",
-    "prompt": "Create a colourful gravity-and-collision demo in Polynite.\n\n- Arrange eight dynamic cubes and four dynamic spheres above a solid ground plane.\n- Let them fall, bounce and settle with realistic collisions and subtle impact sounds.\n- Pause the initial pose briefly, then release the simulation and orbit the camera for about seven seconds.\n- Keep the initial state and sequence replayable."
+    "prompt": "Create a gravity demo in Polynite.\n\n- Hold eight colourful cubes and four spheres in the air above the floor.\n- Release them so they fall, bounce and settle, with soft impact sounds.\n- Pause on the starting pose for a moment, then orbit the camera for about seven seconds.\n- Make it a film I can replay from the start."
   },
   {
     "id": "camera-reveal",
@@ -309,7 +309,7 @@
     "level": "Beginner",
     "topic": "camera",
     "description": "Move from a close detail to a smooth wider orbit.",
-    "prompt": "Create a small colourful sculpture made from six cubes in Polynite.\n\n- Begin with a close view of one detail.\n- Pull the camera back over about 2.4 seconds to reveal the whole sculpture.\n- Blend smoothly into a four-second orbit, keeping the subject inside the frame."
+    "prompt": "Create a small colourful sculpture of six cubes in Polynite.\n\n- Start the camera very close on one detail.\n- Pull back over about two seconds to reveal the whole sculpture.\n- Blend smoothly into a four-second orbit that keeps it in frame."
   },
   {
     "id": "command-input",
@@ -318,7 +318,7 @@
     "topic": "cinematic",
     "preset": "command-input-v2",
     "description": "Animated typing, quiet cues and a glowing confirmation.",
-    "prompt": "Create a cyan cube and a pink sphere in Polynite, then animate a command confirmation.\n\n- Use command-input-v2 to type Make it blue in an illustrative command overlay, with discreet sounds and a glowing checkmark.\n- After confirmation, turn the sculpture blue and fade the overlay gently.\n- Create a roughly six-second camera orbit around the updated sculpture.",
+    "prompt": "Create a cyan cube and a pink sphere in Polynite, then show a command coming to life.\n\n- Show the words Make it blue being typed in a command box on screen, with soft sounds and a glowing checkmark.\n- Once it is confirmed, turn the sculpture blue and fade the command box away.\n- Finish with a six-second camera orbit around the blue sculpture.",
     "control": {
       "command": "replace",
       "seq": [
@@ -344,7 +344,7 @@
     "topic": "cinematic",
     "preset": "polynite-ending-v4",
     "description": "Keep the Polynite signature, choose its placement and soften its sound.",
-    "prompt": "Create a simple cyan cube and pink sphere scene in Polynite with a customised film ending.\n\n- Make a smooth 4.5-second camera orbit.\n- Use polynite-ending-v4 with the required Polynite signature in the short-portrait layout, placed higher in the frame, and sound volume 0.5.\n- Keep the scene fade, shine-only bloom and discreet ending sounds coordinated.\n- Record a portrait MP4 to show the ending; keep the live scene preview free of the closing signature.",
+    "prompt": "Create a simple cyan cube and pink sphere in Polynite and give its video a custom ending.\n\n- Orbit the camera smoothly for about four and a half seconds.\n- End with the Polynite signature in the short portrait layout, placed a little higher, with the ending sound at half volume.\n- Record a portrait MP4 to show the ending.\n- Keep the signature out of the live preview; it only appears in the video.",
     "control": {
       "command": "set_branding",
       "preset": "polynite-ending-v4",
@@ -358,7 +358,7 @@
     "level": "Beginner",
     "topic": "export",
     "description": "Record a smooth film, preview it and keep your own copy.",
-    "prompt": "Create and record a small procedural sculpture in Polynite.\n\n- Arrange nine colourful spheres above a softly reflective ground plane.\n- Add a subtle appearance reveal and a smooth six-second Cinematic camera orbit.\n- Record the authored sequence from its initial state as a landscape MP4 at 1080p and 60 FPS, with discreet sounds.\n- Wait for completion, then provide the actual downloadable MP4 and an editable .scene containing the scene and its sequence."
+    "prompt": "Create and record a small sculpture in Polynite.\n\n- Float nine colourful spheres above a softly reflective floor.\n- Make them appear gently and orbit the camera smoothly for six seconds.\n- Record it from the start as a landscape MP4 at 1080p and 60 fps, with soft sounds.\n- When the recording is done, give me the download link and the editable scene file."
   },
   {
     "id": "forest-rain",
@@ -366,7 +366,7 @@
     "level": "Advanced",
     "topic": "physics",
     "description": "Static tree colliders meet falling spheres and cubes.",
-    "prompt": "Create a small stylised forest under colourful rain in Polynite.\n\n- Build tree trunks and canopies as static colliders.\n- Drop ten colourful spheres and ten cubes above the forest as dynamic bodies.\n- Make them collide with the trees and ground, with gravity and discreet impact sounds.\n- Create a slow seven-second camera orbit that keeps the forest and collisions visible."
+    "prompt": "Create a small stylised forest in Polynite under a rain of colourful shapes.\n\n- Make the tree trunks and canopies solid, so things bounce off them.\n- Drop ten colourful spheres and ten cubes from above the trees.\n- Let them hit the trees and the ground with gravity and soft impact sounds.\n- Orbit the camera slowly for seven seconds, keeping the forest and the collisions in view."
   },
   {
     "id": "domino-chain",
@@ -374,7 +374,7 @@
     "level": "Advanced",
     "topic": "physics",
     "description": "A small impulse sends a row of coloured dominos tumbling.",
-    "prompt": "Create a row of 20 colourful physics dominos in Polynite.\n\n- Use upright blocks at least 0.10 m thick, spaced closely enough to strike the next piece when they fall.\n- Give only the first domino a gentle initial tilt and angular velocity.\n- Let the chain reaction unfold with realistic collisions and subtle impact sounds.\n- Keep the camera close enough to see each collision in a replayable eight-second Cinematic sequence."
+    "prompt": "Create a row of 20 colourful dominoes in Polynite.\n\n- Stand them upright, close enough that each one knocks over the next.\n- Tip only the first one so the chain reaction starts by itself.\n- Add realistic collisions and soft clicking sounds.\n- Keep the camera close enough to see each domino fall, in an eight-second film I can replay."
   },
   {
     "id": "autumn-lantern-cottage",
@@ -382,7 +382,7 @@
     "level": "Advanced",
     "topic": "cinematic",
     "description": "Polynite's complete demo: volumetric light pouring from each window, a white garden lantern, a synthesised guitar score, and a logo that dances to the notes, in a seamless 15-second loop.",
-    "prompt": "Create a warm autumn cottage diorama in Polynite with a perfect 15-second visual loop, volumetric light, a synthesised score and a logo that dances to it.\n\n- Discover the connected engine capabilities. Save the current editable film and restore it after any temporary tests.\n- Generate a coherent random cottage with a recorded nonzero integer seed, detail 0.68, fantasy 0.3 and roof_curve 1.15. Generate the dependent path, garden and trees, in that order. Keep windows, shutters and the door clear of ivy. Add stone paving, pumpkins and long grass.\n- Use seeded cards trees with autumn foliage, count 3, detail 0.68 and leaf_density 1.\n- Set a blue-violet twilight sky, subtle stars and a cool moon, with restrained bloom.\n- Volumetric light: give each window and the door a warm spot light with volume above 0 and a portal matching its opening, so the mullions cut shafts through the air. Tune them with op light volume (strength, length, steps, export_steps). Each light has on_at, off_at and a brief flicker inside the loop.\n- Garden lantern: a point light named lantern, and glass with glow {light:'lantern', gain:2.4}, so the glass shines with that light.\n- Synchronize wind, grass, smoke and falling leaves to 15 seconds. Keep sky twinkle and cloud speeds zero.\n- Music: set initial.music_on 1, music_score 1 and music_notes as [time, instrument, midi, gain] within the 15 seconds, then reload the document. Voices are synthesised live: use no audio file. Put a soft note on each window's on_at.\n- Logo: {op:'logo_fx', on:true, start:0.6, glow:1, wave:1, sparkles:1, press:1, dance:1, beat:1} makes the exported watermark answer those notes.\n- Make one continuous 15-second camera orbit. Expose lighting, wind, vegetation and quality controls in Scene settings.\n- Inspect real frames, listen to the film, compare render endpoints at 0 and 15 seconds, and save the editable scene. Do not claim that random generation alone guarantees a perfect loop.",
+    "prompt": "Create a warm autumn cottage at twilight in Polynite, as a seamless 15-second looping film.\n\n- Generate a cosy cottage with a path, a garden, pumpkins, long grass and three autumn trees.\n- Set a blue-violet evening sky with a few stars and a cool moon.\n- Let warm light pour out of each window and the door in visible beams, flickering now and then, and add a glowing garden lantern.\n- Compose a short gentle guitar score and make the logo dance to its notes.\n- Make the end of the loop match its start exactly, then record it.",
     "viewer_note": "The scene opens as saved; the prompt asks for a new nonzero seed. The silent preview loops its first 15 seconds; the full film has sound and a short ending. The dancing logo is part of the exported film. Detailed cards cost more than rounded foliage. Exact visual endpoints were verified natively; this is not a claim that every physics or audio simulation loops.",
     "settings_groups": [
       {
@@ -481,7 +481,7 @@
     "level": "Intermediate",
     "topic": "creation",
     "description": "Turn on Polynite's infinite world through MCP: a ship flies over mountains, plains, seas and red-rock mesas that never end, and the scene saves exactly.",
-    "prompt": "Create an endless flight in Polynite.\n\n- Check scene.capabilities for the infinite operation.\n- Turn it on with scene.apply {op:'infinite', on:true, seed:7, follow:3}, hide the flat floor (floor_enable 0) and keep the sky on with a warm sun.\n- Add a 20-second loop_orbit camera behind the ship (front_yaw 0) and record a short film.",
+    "prompt": "Create an endless flight in Polynite.\n\n- Turn on the infinite world, with a ship flying over mountains, plains and seas.\n- Hide the flat floor and keep the sky, with a warm sun.\n- Follow the ship with a slow 20-second looping camera from behind, then record a short film.",
     "control": {
       "operation": "local",
       "method": "scene.apply",
@@ -552,7 +552,7 @@
     "level": "Beginner",
     "topic": "shapes",
     "description": "Draw a vector HUD over a small studio through MCP: a ring, a gauge arc, a leader line and a label, traced stroke by stroke.",
-    "prompt": "Create a small night studio in Polynite and draw a first SDF shape over it.\n\n- Build the studio on the standard floor: a dark cylinder pedestal, a glowing cyan sphere on it, an orange cube and a pink cone beside it; deep blue floor tiles, a light floor mirror and soft bloom.\n- Call scene.shape help once to read the grammar. Shapes live on a 100-unit canvas, y up; items are drawn and traced in list order.\n- Upsert a screen shape with id 'first', space 'screen', at [0.6, 0.38], size 0.42, style 'hologram': a circle (r 40) with id 'ring', an arc (r 32, a0 210, a1 -30, w 3), a line from '#ring.right' to [70, 22], a polyline to [132, 22] and the text 'HELLO SDF'.\n- Make it appear with in {fx:'trace', dur:2.6} and leave with out {fx:'trace', dur:1.2}; set show:'film' and add the film step {op:'shape', at:0.4, dur:10.2, id:'first'}.\n- Add a slow 11-second camera orbit, record a short film and check a frame with scene.capture.",
+    "prompt": "Draw a glowing vector HUD over a small night studio in Polynite.\n\n- Build the studio: a dark pedestal with a glowing cyan sphere, an orange cube and a pink cone, on a blue tiled floor with a soft reflection.\n- Over it, draw a hologram-style ring, a curved gauge arc, a line leading to a label and the text HELLO SDF.\n- Make the drawing trace itself in stroke by stroke, then trace out again.\n- Orbit the camera slowly for about eleven seconds and record a short film.",
     "control": {
       "operation": "local",
       "method": "scene.shape",
@@ -657,7 +657,7 @@
     "level": "Intermediate",
     "topic": "shapes",
     "description": "Rounded boxes, ellipses, stars, pies, SVG paths with holes, subtracted and smoothly merged shapes, dashes, repetition and a curved arrow.",
-    "prompt": "Create a gallery of filled SDF shapes in Polynite over a small night studio.\n\n- Reuse a studio on the standard floor (pedestal, glowing sphere, cube, cone) and read scene.shape help.\n- Upsert one screen shape, style 'neon', size 0.42: a rounded box (size [36,24], r 5, angle 12, fill and stroke, color 2), a green ellipse (color [0.4,1,0.55,1]), a filled star, a pie sector (r 16, a0 90, a1 -150) and a filled heart as an SVG path with two cubic curves.\n- Second row: a box with a circle cut out of it (op:'subtract'), two discs merged with op:'smooth' (k 6), a dashed circle (dash [4,3]), twelve ticks from one line with repeat {radial:12, c} and a curved arrow with a dot tail.\n- Trace it in over 3.2 s, fade it out, and show it with a film step {op:'shape', at:0.4, dur:11.4, id:'fills'} under a slow camera orbit.\n- Check status: cost.tiles and cost.vs_one_quad show how the shape was cut into quads that fit its ink.",
+    "prompt": "Draw a gallery of filled vector shapes over a small night studio in Polynite.\n\n- Use a neon style.\n- First row: a rounded box, an ellipse, a star, a pie slice and a heart.\n- Second row: a box with a round hole, two discs melted together, a dashed circle, a ring of twelve ticks and a curved arrow.\n- Trace the shapes in, fade them out, and orbit the camera slowly while they are on screen.",
     "control": {
       "operation": "local",
       "method": "scene.shape",
@@ -750,7 +750,7 @@
     "level": "Intermediate",
     "topic": "shapes",
     "description": "A gauge, a progress ring, a radar, a speed readout and bars driven by one animated value; an arc spun by time.",
-    "prompt": "Create a live HUD in Polynite whose numbers move.\n\n- Over a small night studio on the standard floor, upsert a screen shape 'live' (style 'hologram', size 0.42) with v:[0,0,0,0].\n- Animate v0 with keys: {t:1, v0:0}, {t:6.5, v0:0.92}, {t:9.5, v0:0.55}. Any number in the drawing can use it: '$v0', '$v0*0.8'.\n- Add widgets: gauge {value:'$v0', label:'POWER'}, progress {value:'$v0*0.8'}, radar {sweep:120, blips}, readout {label:'SPEED', value:'{v0*1200:0}', unit:'km/h'} and bars with values like '$v0' or '0.4+sin($t*3)*0.2'.\n- Spin an arc with time: a0 '90-$t*120', a1 '-30-$t*120', and print the clock with text 'T+{t:1}s'.\n- Show it with {op:'shape', at:0.4, dur:11.4, id:'live'} and record. Later, set values without redrawing with scene.shape values {id:'live', v:[0.3]}.",
+    "prompt": "Create a live hologram dashboard in Polynite whose numbers move.\n\n- Over a small night studio, draw a gauge labelled POWER, a progress bar, a radar sweep, a SPEED readout in km/h and a few bars.\n- Drive them all from one value that rises to about 90%, then settles near 55%.\n- Add a spinning arc and a clock that counts the seconds.\n- Show it for about eleven seconds and record it.",
     "control": {
       "operation": "local",
       "method": "scene.shape",
@@ -791,7 +791,7 @@
     "level": "Advanced",
     "topic": "shapes",
     "description": "A ring of ticks lying flat around an object and a label that always faces the camera, with an arrow pointing down at it.",
-    "prompt": "Create a HUD that lives in the 3D scene in Polynite.\n\n- Build a small night studio on the standard floor with a glowing sphere at [0, 1.15, 0] on a pedestal.\n- Upsert a world shape 'halo' with space 'world', p [0, 0.34, 0], face 'up' (lying flat) and size 3.2 (metres for 100 units): a circle r 48, 36 ticks from one line with repeat {radial:36}, two arcs (one in color 2). Turn it slowly with anim {rotate:0.04, pulse:0.5}.\n- Upsert a world shape 'tag' at p [0, 2.45, 0], face 'camera', size 2.8: a bracket, the centred text 'CORE ORB' and an arrow down to the sphere with a dot head. Grow it in with keys {t:0, scale:0.8, opacity:0.5} to {t:1.2, scale:1, opacity:1} and a light flicker.\n- World shapes are depth-tested: the sphere hides the ring where it passes behind it. Show both with film steps and record under a camera orbit.\n- Anchors can follow scene objects too: to:'@model', or a point inside a drawing such as an arrow's 'to'.",
+    "prompt": "Create a HUD that lives inside the 3D scene in Polynite.\n\n- Build a small night studio with a glowing sphere on a pedestal.\n- Lay a slowly turning ring of ticks flat on the floor around the pedestal.\n- Float a label reading CORE ORB above the sphere, always facing the camera, with an arrow pointing down at it.\n- Let the sphere hide the ring where it passes behind it, then orbit the camera and record.",
     "control": {
       "operation": "local",
       "method": "scene.shape",
@@ -873,7 +873,7 @@
     "level": "Advanced",
     "topic": "shapes",
     "description": "The same panel - bracket, gauge, radar and bars - in hologram, neon, darkpunk, vaporwave, blueprint and amber, with their scanlines, glitch, gradient and CRT looks.",
-    "prompt": "Compare Polynite's six SDF shape styles with one widget panel.\n\n- Over a small night studio, upsert six screen shapes 'panel-<style>' laid out in a 3 x 2 grid (at [0.2,0.3], [0.5,0.3], [0.8,0.3], [0.2,0.72], [0.5,0.72], [0.8,0.72], size 0.3).\n- Each panel: a bracket (size [110,80]) labelled with its style, a gauge driven by '$v0', a small radar and six bars. Animate v0 from 0.1 to 0.9 with keys.\n- Give each panel a style: hologram (raster and scan band), neon (glow and fringe), darkpunk (glitch, colour split, raster), vaporwave (pink to cyan gradient), blueprint (clean lines) and amber (CRT).\n- Stagger their film steps by a quarter second so they trace in one after another, then record.\n- Override any effect with fx: {scanlines, band, chroma, jitter, gradient:{axis, color}}.",
+    "prompt": "Compare six hologram styles side by side in Polynite.\n\n- Over a small night studio, draw six small panels in a 3 by 2 grid.\n- Give each panel the same gauge, small radar and bars, labelled with its style.\n- Use one style per panel: hologram, neon, darkpunk, vaporwave, blueprint and amber.\n- Make the gauges rise together, trace the panels in one after another, then record.",
     "control": {
       "operation": "local",
       "method": "scene.shape",
@@ -962,7 +962,7 @@
     "level": "Intermediate",
     "topic": "creation",
     "description": "Raise the land under a Japanese garden pavilion. Four independent feet adapt while its deck stays level, using one editable recipe and shared terrain operators.",
-    "prompt": "Create a Japanese garden pavilion that adapts to Polynite's infinite terrain.\n\n- Check commands.recipe_terrain, then discover architecture.operators for spatial queries.\n- Compose an assembly recipe with context:[{name:'ground',terrain:'infinite'}]. Sample four feet with height; keep the deck above their maximum plus floor_clearance.\n- Choose dimensions in the recipe: an unbounded terrain has no footprint width or depth.\n- Expose width, depth, roof curl and floor_clearance. Raise a broad patch of ground, then return it to the initial state in a five-second film.\n- Keep the existing user scene and use stable IDs. Verify the contacts visually.",
+    "prompt": "Create a Japanese garden pavilion on rolling ground in Polynite.\n\n- Use the infinite terrain instead of the flat floor.\n- Give the pavilion four separate feet that follow the ground while its deck stays level.\n- Keep its width, depth, roof curl and floor height editable.\n- Make a five-second film where a patch of ground rises under the pavilion and then settles back.",
     "control": {
       "operation": "feature",
       "feature": "architecture.edit",
