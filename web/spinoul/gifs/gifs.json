@@ -5,6 +5,14 @@
       "title": "Welcome",
       "about": "someone joins the server"
     },
+    "farewell": {
+      "title": "Farewell",
+      "about": "someone leaves"
+    },
+    "ban": {
+      "title": "Ban",
+      "about": "someone is banned"
+    },
     "dm": {
       "title": "DM",
       "about": "the welcome sent in private"
@@ -12,6 +20,42 @@
     "hello": {
       "title": "Hello",
       "about": "hi, good morning"
+    },
+    "bye": {
+      "title": "Bye",
+      "about": "see you, good night"
+    },
+    "joy": {
+      "title": "Joy",
+      "about": "happy, yay"
+    },
+    "play": {
+      "title": "Play",
+      "about": "playful, let us play"
+    },
+    "love": {
+      "title": "Love",
+      "about": "hug, thanks, affection"
+    },
+    "laugh": {
+      "title": "Laugh",
+      "about": "that is funny"
+    },
+    "sad": {
+      "title": "Sad",
+      "about": "sorry, sad news"
+    },
+    "surprise": {
+      "title": "Surprise",
+      "about": "what? wow"
+    },
+    "curious": {
+      "title": "Curious",
+      "about": "hmm? tell me more"
+    },
+    "sleep": {
+      "title": "Sleep",
+      "about": "tired, nap, good night"
     }
   },
   "gifs": [
@@ -85,6 +129,159 @@
         "dm"
       ],
       "alt": "Coco the pink panther sitting, raises a paw to wave hello and puts it back down"
+    },
+    {
+      "id": "panther/bye",
+      "spinoul": "panther",
+      "name": "Coco",
+      "gesture": "bye",
+      "title": "Bye",
+      "url": "https://spinoul.polynite.io/gifs/panther/bye.gif",
+      "width": 156,
+      "height": 240,
+      "loop_s": 1.5,
+      "transparent": true,
+      "sets": [
+        "farewell",
+        "bye"
+      ],
+      "alt": "Coco the pink panther waving goodbye with a soft smile"
+    },
+    {
+      "id": "panther/sleep",
+      "spinoul": "panther",
+      "name": "Coco",
+      "gesture": "sleep",
+      "title": "Sleep",
+      "url": "https://spinoul.polynite.io/gifs/panther/sleep.gif",
+      "width": 200,
+      "height": 240,
+      "loop_s": 3.17,
+      "transparent": true,
+      "sets": [
+        "sleep",
+        "bye"
+      ],
+      "alt": "Coco the pink panther lying down, asleep, breathing slowly"
+    },
+    {
+      "id": "panther/hug",
+      "spinoul": "panther",
+      "name": "Coco",
+      "gesture": "hug",
+      "title": "Hug",
+      "url": "https://spinoul.polynite.io/gifs/panther/hug.gif",
+      "width": 162,
+      "height": 240,
+      "loop_s": 5.71,
+      "transparent": true,
+      "sets": [
+        "love",
+        "welcome",
+        "dm"
+      ],
+      "alt": "Coco the pink panther sitting, holds its paws to its chest in a hug"
+    },
+    {
+      "id": "panther/surprised",
+      "spinoul": "panther",
+      "name": "Coco",
+      "gesture": "surprised",
+      "title": "Surprised",
+      "url": "https://spinoul.polynite.io/gifs/panther/surprised.gif",
+      "width": 140,
+      "height": 240,
+      "loop_s": 3.71,
+      "transparent": true,
+      "sets": [
+        "surprise"
+      ],
+      "alt": "Coco the pink panther wide-eyed with surprise"
+    },
+    {
+      "id": "panther/dance",
+      "spinoul": "panther",
+      "name": "Coco",
+      "gesture": "dance",
+      "title": "Happy dance",
+      "url": "https://spinoul.polynite.io/gifs/panther/dance.gif",
+      "width": 314,
+      "height": 240,
+      "loop_s": 1.42,
+      "transparent": true,
+      "sets": [
+        "joy",
+        "welcome"
+      ],
+      "alt": "Coco the pink panther dancing, hips swaying"
+    },
+    {
+      "id": "panther/laugh",
+      "spinoul": "panther",
+      "name": "Coco",
+      "gesture": "laugh",
+      "title": "Laugh",
+      "url": "https://spinoul.polynite.io/gifs/panther/laugh.gif",
+      "width": 176,
+      "height": 240,
+      "loop_s": 1.67,
+      "transparent": true,
+      "sets": [
+        "laugh",
+        "joy"
+      ],
+      "alt": "Coco the pink panther giggling and bouncing"
+    },
+    {
+      "id": "panther/sad",
+      "spinoul": "panther",
+      "name": "Coco",
+      "gesture": "sad",
+      "title": "Sad",
+      "url": "https://spinoul.polynite.io/gifs/panther/sad.gif",
+      "width": 166,
+      "height": 240,
+      "loop_s": 3.25,
+      "transparent": true,
+      "sets": [
+        "sad",
+        "farewell"
+      ],
+      "alt": "Coco the pink panther sitting, head low, sad"
+    },
+    {
+      "id": "panther/play",
+      "spinoul": "panther",
+      "name": "Coco",
+      "gesture": "play",
+      "title": "Play",
+      "url": "https://spinoul.polynite.io/gifs/panther/play.gif",
+      "width": 138,
+      "height": 240,
+      "loop_s": 2.25,
+      "transparent": true,
+      "sets": [
+        "play",
+        "ban"
+      ],
+      "alt": "Coco the pink panther up on its hind legs, batting the air with its fore paws"
+    },
+    {
+      "id": "panther/curious",
+      "spinoul": "panther",
+      "name": "Coco",
+      "gesture": "curious",
+      "title": "Curious",
+      "url": "https://spinoul.polynite.io/gifs/panther/curious.gif",
+      "width": 156,
+      "height": 240,
+      "loop_s": 3.0,
+      "transparent": true,
+      "sets": [
+        "curious",
+        "dm"
+      ],
+      "alt": "Coco the pink panther tilting its head one way then the other"
     },
     {
       "id": "tiger/salute",
