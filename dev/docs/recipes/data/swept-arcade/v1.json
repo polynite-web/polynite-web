@@ -1,7 +1,9 @@
 {
   "id": "swept-arcade",
   "title": "One curve. A whole arcade.",
+  "seo_title": "Procedural 3D arcade swept from a single curve",
   "summary": "Sweep a tapered section along an authored arch and repeat the ribs into a cedar passage.",
+  "seo_description": "Sweep a tapered section along an arch and repeat the ribs into a cedar passage: a procedural 3D arcade from one curve. Open the scene and edit the recipe.",
   "category": "Architecture",
   "level": "Compose & explore",
   "operators": [

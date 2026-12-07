@@ -87,7 +87,9 @@
   ],
   "id": "handle-temple-garden",
   "title": "A garden you can shape.",
+  "seo_title": "Reshape a 3D temple with on-model handles",
   "summary": "Recipe-authored gold handles reshape a connected temple and gallery. Move a source, retain its doorway and roof links, and save your own edition.",
+  "seo_description": "Gold handles authored in the recipe reshape a connected 3D temple and gallery. Move one, keep its doorway and roof links, and save your own edition.",
   "version": 1,
   "collection": "architecture-handles",
   "variants": [

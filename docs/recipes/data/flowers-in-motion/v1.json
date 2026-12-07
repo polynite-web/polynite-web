@@ -1,9 +1,11 @@
 {
   "id": "flowers-in-motion",
   "title": "One toolkit. Three flowers.",
+  "seo_title": "Animated 3D flowers from one procedural toolkit",
   "category": "Botanical",
   "level": "Start here",
   "summary": "Compose petals, leaves and a folded lip from shared surfaces, then animate their opening.",
+  "seo_description": "Build a lotus, a daisy and an orchid in 3D from shared procedural surfaces, then animate them opening. Watch the film, open the scene and edit the recipe.",
   "operators": [
     "surface",
     "primitive",

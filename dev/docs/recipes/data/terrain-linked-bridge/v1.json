@@ -2,9 +2,11 @@
   "id": "terrain-linked-bridge",
   "version": 1,
   "title": "A bridge between living shores",
+  "seo_title": "Terrain-fitted 3D arched bridge, procedural",
   "category": "Architecture",
   "level": "Build on it",
   "summary": "An editable arched bridge follows two construction anchors and clears sampled terrain. Deck, rails and feet share one profile; the same operators can compose a different crossing.",
+  "seo_description": "A procedural 3D arched bridge follows two anchors and clears the terrain; deck, rails and feet share one profile. Open the scene and compose your own crossing.",
   "operators": [
     "spatial",
     "context",

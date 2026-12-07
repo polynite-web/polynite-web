@@ -1,0 +1,14 @@
+{
+ "format": "landscape",
+ "fps": 30,
+ "watermark": 0,
+ "name": "s02_title",
+ "secs": 10,
+ "start": [
+  [
+   "Skip",
+   1.6
+  ]
+ ],
+ "bot": null
+}

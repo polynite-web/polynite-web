@@ -71,7 +71,9 @@
   ],
   "id": "linked-temple-garden",
   "title": "A garden where buildings meet.",
+  "seo_title": "3D temple garden of linked procedural buildings",
   "summary": "The temple, its adapting gallery, pagoda and planting remain independent recipes. Source edits propagate through roof and doorway links.",
+  "seo_description": "Temple, adapting gallery, pagoda and planting stay independent 3D recipes; source edits propagate through roof and doorway links. Open the scene and try it.",
   "version": 1,
   "collection": "connected-assemblies",
   "variants": [

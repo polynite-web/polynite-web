@@ -1,0 +1,47 @@
+{
+ "format": "landscape",
+ "fps": 60,
+ "watermark": 0,
+ "name": "x_survive",
+ "secs": 20,
+ "start": [
+  [
+   "Skip",
+   1.6
+  ],
+  [
+   "Pick2",
+   0.3
+  ]
+ ],
+ "bot": {
+  "skill": 0.9,
+  "cinema": 0.55,
+  "beam": 0.0,
+  "dash": 1.0,
+  "react": 0.14
+ },
+ "set": {
+  "wlvl": 3,
+  "nova_aim": 0
+ },
+ "steps": [
+  [
+   4.2,
+   {
+    "__ops": [
+     {
+      "op": "camera.move",
+      "in": 0.7,
+      "out": 1.0,
+      "zoom": 0.44,
+      "pitch": -18,
+      "at": "player",
+      "lean": 0.62,
+      "time": 15.0
+     }
+    ]
+   }
+  ]
+ ]
+}

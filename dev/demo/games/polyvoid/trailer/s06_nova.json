@@ -1,0 +1,46 @@
+{
+ "format": "landscape",
+ "fps": 30,
+ "watermark": 0,
+ "name": "s06_nova",
+ "secs": 20,
+ "start": [
+  [
+   "Skip",
+   1.6
+  ],
+  [
+   "Pick1",
+   0.3
+  ]
+ ],
+ "set": {
+  "wlvl": 4
+ },
+ "bot": {
+  "skill": 0.8,
+  "cinema": 0.9,
+  "beam": 1.0,
+  "charge": 4.0
+ },
+ "steps": [
+  [
+   2.0,
+   {
+    "__shield": [
+     "player",
+     8
+    ]
+   }
+  ],
+  [
+   9.0,
+   {
+    "__shield": [
+     "player",
+     8
+    ]
+   }
+  ]
+ ]
+}

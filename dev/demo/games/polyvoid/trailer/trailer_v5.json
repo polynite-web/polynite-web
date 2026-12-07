@@ -1,0 +1,125 @@
+{
+ "name": "trailer_v5",
+ "bpm": 150,
+ "clips": [
+  {
+   "shot": "s01_intro",
+   "in": 6.6,
+   "dur": 9.0,
+   "sfx": 1.0,
+   "fadein": 0.8,
+   "zoom": 1.12,
+   "ybias": 0.35
+  },
+  {
+   "shot": "s01_intro",
+   "in": 19.6,
+   "beats": 8,
+   "sfx": 0.6,
+   "flash": 0.35,
+   "zoom": 2.05,
+   "ybias": 0.0
+  },
+  {
+   "shot": "v5_square",
+   "in": 0.85,
+   "beats": 6,
+   "sfx": 0.5,
+   "flash": 0.2
+  },
+  {
+   "shot": "v5_square",
+   "in": 5.4,
+   "beats": 16,
+   "sfx": 0.35,
+   "text": "DODGE.",
+   "tin": 1.6
+  },
+  {
+   "shot": "v5_hex",
+   "in": 0.85,
+   "beats": 6,
+   "sfx": 0.5,
+   "flash": 0.2
+  },
+  {
+   "shot": "v5_hex",
+   "in": 11.6,
+   "beats": 12,
+   "sfx": 0.35,
+   "text": "SURVIVE.",
+   "tin": 0.8
+  },
+  {
+   "shot": "v5_fall",
+   "in": 6.5,
+   "beats": 12,
+   "sfx": 0.5,
+   "flash": 0.15,
+   "text": "FREE THEM.",
+   "tin": 2.4
+  },
+  {
+   "shot": "v5_mice",
+   "in": 16.0,
+   "beats": 10,
+   "sfx": 0.45,
+   "text": "CALL THEM.",
+   "tin": 0.4
+  },
+  {
+   "shot": "v5_weaver",
+   "in": 0.85,
+   "beats": 6,
+   "sfx": 0.5,
+   "flash": 0.2
+  },
+  {
+   "shot": "v5_weaver",
+   "in": 5.2,
+   "beats": 12,
+   "sfx": 0.35,
+   "text": "IT HUNTS.",
+   "tin": 2.4
+  },
+  {
+   "shot": "v5_weaver",
+   "in": 24.0,
+   "beats": 8,
+   "sfx": 0.35,
+   "text": "LOOK UP.",
+   "tin": 0.4
+  },
+  {
+   "shot": "v5_nova",
+   "in": 7.5,
+   "beats": 12,
+   "sfx": 0.6,
+   "flash": 0.3,
+   "text": "UNLEASH.",
+   "tin": 1.2,
+   "fadeout": 0.25
+  }
+ ],
+ "beds": [
+  {
+   "file": "b_final",
+   "loop": 12.8,
+   "t0": 1.975,
+   "count": 8,
+   "at": 9.0,
+   "dur": 47.400000000000006,
+   "fout": 3.0,
+   "gain": 1.0
+  }
+ ],
+ "end": {
+  "text": "POLYVOID",
+  "sub": "WISHLIST NOW ON STEAM",
+  "beats": 10,
+  "shot": "s01_intro",
+  "in": 24.0,
+  "zoom": 2.05,
+  "ybias": 0.0
+ }
+}

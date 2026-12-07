@@ -1,0 +1,68 @@
+{
+ "format": "landscape",
+ "fps": 30,
+ "watermark": 0,
+ "name": "c02_square_fall",
+ "secs": 20,
+ "start": [
+  [
+   "Skip",
+   1.6
+  ],
+  [
+   "Pick1",
+   0.3
+  ]
+ ],
+ "bot": {
+  "skill": 0.85,
+  "cinema": 0.9,
+  "beam": 0.0
+ },
+ "set": {
+  "wlvl": 3,
+  "nova_aim": 0
+ },
+ "steps": [
+  [
+   6.6,
+   {
+    "__hp": [
+     "boss",
+     1
+    ]
+   }
+  ],
+  [
+   6.8,
+   {
+    "__ops": [
+     {
+      "op": "fx.slowmo",
+      "scale": 0.35,
+      "time": 1.6
+     }
+    ]
+   }
+  ],
+  [
+   7.6,
+   {
+    "__ops": [
+     {
+      "op": "camera.move",
+      "zoom": 0.5,
+      "yaw": 20,
+      "pitch": -18,
+      "at": "boss",
+      "lean": 0.85,
+      "in": 0.3,
+      "out": 1.0,
+      "time": 5.0,
+      "orbit": -40
+     }
+    ]
+   }
+  ]
+ ]
+}

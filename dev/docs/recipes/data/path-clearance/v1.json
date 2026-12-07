@@ -1,9 +1,11 @@
 {
   "id": "path-clearance",
   "title": "A path makes room.",
+  "seo_title": "Procedural 3D path and fence that make room",
   "category": "Architecture",
   "level": "Build on it",
   "summary": "Move or widen a path and let an editable fence reserve a clear passage around it.",
+  "seo_description": "Move or widen a 3D garden path and an editable procedural fence steps aside to keep a clear passage. Watch it, open the scene and change the recipe.",
   "operators": [
     "spatial",
     "context",

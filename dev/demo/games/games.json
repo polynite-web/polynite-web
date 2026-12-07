@@ -56,6 +56,16 @@
    "by": "A feasibility test: built by an LLM in the browser, from the MCP catalog alone.",
    "scene": "demo/games/dev/rpg.scene",
    "dev": true
+  },
+  {
+   "id": "litemage",
+   "title": "Litemage",
+   "summary": "A wizard with a staff in a sunny meadow. Blow a hamlet apart, scar the ground, set the grass alight, then wind time back. Or duel a rival wizard, best of three.",
+   "controls": "Move: WASD or the left stick. View: drag with the right button, the right half of the screen, or J L I K. Cast: left button, F or Enter. Spells: 1 to 0, and R. Dash: Shift. Duel: G. Pause: Esc.",
+   "by": "A Polynite game - every spell, rule and stone is scene data, made through MCP.",
+   "scene": "demo/games/litemage/litemage.scene",
+   "thumb": "demo/games/litemage/thumb.jpg",
+   "dev": true
   }
  ]
 }

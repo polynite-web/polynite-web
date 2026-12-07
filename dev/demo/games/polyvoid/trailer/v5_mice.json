@@ -1,0 +1,88 @@
+{
+ "format": "landscape",
+ "fps": 30,
+ "watermark": 0,
+ "name": "v5_mice",
+ "secs": 28,
+ "start": [
+  [
+   "Skip",
+   1.6
+  ],
+  [
+   "Pick2",
+   0.3
+  ]
+ ],
+ "bot": {
+  "skill": 0.85,
+  "cinema": 0.9,
+  "beam": 0.0
+ },
+ "set": {
+  "wlvl": 3,
+  "nova_aim": 0
+ },
+ "steps": [
+  [
+   1.0,
+   {
+    "mice_q": 40
+   }
+  ],
+  [
+   4.4,
+   {
+    "__ops": [
+     {
+      "op": "camera.move",
+      "zoom": 0.6,
+      "pitch": -7,
+      "at": "player",
+      "lean": 0.35,
+      "behind": true,
+      "time": 11.5,
+      "in": 0.8,
+      "out": 1.0
+     }
+    ]
+   }
+  ],
+  [
+   15.8,
+   {
+    "__ops": [
+     {
+      "op": "camera.move",
+      "zoom": 0.6,
+      "pitch": -7,
+      "at": "player",
+      "lean": 0.35,
+      "behind": true,
+      "time": 12.0,
+      "in": 0.8,
+      "out": 1.0
+     }
+    ]
+   }
+  ],
+  [
+   16.2,
+   {
+    "__key": "Call"
+   }
+  ],
+  [
+   16.3,
+   {
+    "__ops": [
+     {
+      "op": "fx.slowmo",
+      "scale": 0.5,
+      "time": 1.4
+     }
+    ]
+   }
+  ]
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "op": "create",
+ "id": "cork",
+ "t": "form",
+ "recipe": "cork",
+ "res": 0.0006,
+ "materials": {
+  "cork": {
+   "m": "wood",
+   "color": [
+    0.6,
+    0.45,
+    0.28
+   ]
+  },
+  "glass": {
+   "color": [
+    0.75,
+    0.85,
+    0.9
+   ],
+   "rough": 0.12,
+   "glow": 0.15,
+   "ao": 0
+  }
+ },
+ "forms": [
+  {
+   "id": "cork",
+   "material": "cork",
+   "shape": {
+    "kind": "rcone",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "to": [
+     0,
+     0.0196,
+     0
+    ],
+    "r": [
+     0.0112,
+     0.0134
+    ]
+   }
+  },
+  {
+   "id": "neck",
+   "material": "glass",
+   "shape": {
+    "kind": "torus",
+    "at": [
+     0,
+     0.0028,
+     0
+    ],
+    "r": [
+     0.0134,
+     0.0036
+    ]
+   }
+  }
+ ],
+ "body": {
+  "motion": "dynamic",
+  "mass": 0.01,
+  "friction": 0.7,
+  "restitution": 0.5
+ }
+}

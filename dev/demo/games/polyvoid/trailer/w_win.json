@@ -1,0 +1,99 @@
+{
+ "format": "landscape",
+ "fps": 60,
+ "watermark": 0,
+ "name": "w_win",
+ "secs": 22,
+ "start": [
+  [
+   "Skip",
+   1.6
+  ],
+  [
+   "Pick1",
+   0.3
+  ]
+ ],
+ "bot": {
+  "skill": 0.85,
+  "cinema": 0.9,
+  "beam": 0.0
+ },
+ "set": {
+  "wlvl": 4,
+  "nova_aim": 0,
+  "forms": 0
+ },
+ "steps": [
+  [
+   1.0,
+   {
+    "mice_q": 30
+   }
+  ],
+  [
+   4.4,
+   {
+    "__ops": [
+     {
+      "op": "camera.move",
+      "in": 0.8,
+      "out": 1.0,
+      "time": 6.0,
+      "zoom": 0.55,
+      "pitch": -14,
+      "at": "player",
+      "lean": 0.5
+     }
+    ]
+   }
+  ],
+  [
+   3.8,
+   {
+    "__shield": [
+     "player",
+     8
+    ]
+   }
+  ],
+  [
+   3.9,
+   {
+    "__ops": [
+     {
+      "op": "input.press",
+      "action": "Fire",
+      "hold": 3.4
+     }
+    ]
+   }
+  ],
+  [
+   9.6,
+   {
+    "__hp": [
+     "boss",
+     1
+    ]
+   }
+  ],
+  [
+   11.8,
+   {
+    "__ops": [
+     {
+      "op": "camera.move",
+      "in": 0.8,
+      "out": 1.0,
+      "zoom": 0.42,
+      "pitch": -20,
+      "at": "player",
+      "lean": 0.85,
+      "time": 8.0
+     }
+    ]
+   }
+  ]
+ ]
+}

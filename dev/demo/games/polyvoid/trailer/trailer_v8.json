@@ -1,0 +1,161 @@
+{
+ "name": "trailer_v8",
+ "bpm": 150,
+ "hit_gain": 0.85,
+ "stab_gain": 0.7,
+ "clips": [
+  {
+   "shot": "v8_swarm",
+   "in": 4.9,
+   "dur": 1.5,
+   "sfx": 0.6,
+   "punch": 0.1,
+   "hit": true
+  },
+  {
+   "shot": "s01_intro",
+   "in": 9.4,
+   "dur": 3.4,
+   "sfx": 1.0,
+   "flash": 0.2,
+   "text": "THEY TOOK HER.",
+   "type": true,
+   "tin": 1.2,
+   "ty": "(h*0.18)",
+   "tsize": 0.11,
+   "zoom": 1.12,
+   "ybias": 0.35
+  },
+  {
+   "shot": "s01_intro",
+   "in": 19.6,
+   "beats": 6,
+   "sfx": 0.6,
+   "flash": 0.4,
+   "zoom": 2.05,
+   "ybias": 0.0,
+   "hit": true
+  },
+  {
+   "shot": "v8_square",
+   "in": 5.4,
+   "beats": 8,
+   "sfx": 0.35
+  },
+  {
+   "shot": "v8_hex",
+   "in": 11.4,
+   "beats": 8,
+   "sfx": 0.4
+  },
+  {
+   "shot": "v8_swarm",
+   "in": 5.8,
+   "beats": 8,
+   "sfx": 0.45
+  },
+  {
+   "shot": "v8_swarm",
+   "in": 15.2,
+   "beats": 6,
+   "sfx": 0.5,
+   "punch": 0.08,
+   "hit": true
+  },
+  {
+   "shot": "v8_win",
+   "in": 10.4,
+   "beats": 10,
+   "sfx": 0.8,
+   "flash": 0.2,
+   "hit": true
+  },
+  {
+   "shot": "v5_nova",
+   "in": 1.1,
+   "beats": 4,
+   "sfx": 0.45,
+   "punch": 0.1,
+   "stab": 57,
+   "duck": 0.3,
+   "hit": true
+  },
+  {
+   "shot": "v5_hex",
+   "in": 0.95,
+   "beats": 3,
+   "sfx": 0.45,
+   "punch": 0.1,
+   "stab": 60,
+   "duck": 0.3
+  },
+  {
+   "shot": "s09_pentarch",
+   "in": 0.95,
+   "beats": 3,
+   "sfx": 0.45,
+   "punch": 0.1,
+   "stab": 62,
+   "duck": 0.3
+  },
+  {
+   "shot": "s10_triad",
+   "in": 0.95,
+   "beats": 2,
+   "sfx": 0.45,
+   "punch": 0.1,
+   "stab": 64,
+   "duck": 0.3
+  },
+  {
+   "shot": "s11_octave",
+   "in": 0.95,
+   "beats": 2,
+   "sfx": 0.45,
+   "punch": 0.1,
+   "stab": 67,
+   "duck": 0.3
+  },
+  {
+   "shot": "v5_weaver",
+   "in": 0.95,
+   "beats": 4,
+   "sfx": 0.45,
+   "punch": 0.1,
+   "stab": 69,
+   "duck": 0.3,
+   "hit": true
+  },
+  {
+   "shot": "v8_nova",
+   "in": 7.6,
+   "beats": 8,
+   "sfx": 0.6,
+   "flash": 0.35,
+   "punch": 0.14,
+   "hit": true,
+   "fadeout": 0.2
+  }
+ ],
+ "beds": [
+  {
+   "file": "b_final",
+   "loop": 12.8,
+   "t0": 1.975,
+   "count": 8,
+   "at": 4.9,
+   "dur": 33.00000000000001,
+   "fout": 3.0,
+   "gain": 1.0
+  }
+ ],
+ "end": {
+  "text": "POLYVOID",
+  "sub": "WISHLIST NOW ON STEAM",
+  "beats": 10,
+  "shot": "s01_intro",
+  "in": 24.0,
+  "zoom": 2.05,
+  "ybias": 0.0
+ }
+}

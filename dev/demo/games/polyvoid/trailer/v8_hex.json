@@ -1,0 +1,58 @@
+{
+ "format": "landscape",
+ "fps": 30,
+ "watermark": 0,
+ "name": "v8_hex",
+ "secs": 26,
+ "start": [
+  [
+   "Skip",
+   1.6
+  ],
+  [
+   "Pick2",
+   0.3
+  ]
+ ],
+ "bot": {
+  "skill": 0.85,
+  "cinema": 0.9,
+  "beam": 0.0
+ },
+ "set": {
+  "wlvl": 3,
+  "nova_aim": 0
+ },
+ "steps": [
+  [
+   4.4,
+   {
+    "__ops": [
+     {
+      "op": "camera.move",
+      "in": 0.8,
+      "out": 1.0,
+      "zoom": 0.58,
+      "pitch": -8,
+      "at": "player",
+      "lean": 0.35,
+      "behind": true,
+      "time": 18.0
+     }
+    ]
+   }
+  ],
+  [
+   12.2,
+   {
+    "__ops": [
+     {
+      "op": "shape.play",
+      "id": "tl_survive",
+      "time": 2.4
+     }
+    ]
+   }
+  ]
+ ]
+}

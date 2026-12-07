@@ -1,0 +1,83 @@
+{
+ "format": "landscape",
+ "fps": 60,
+ "watermark": 0,
+ "name": "y_dodge",
+ "secs": 14,
+ "start": [
+  [
+   "Skip",
+   1.6
+  ],
+  [
+   "Pick1",
+   0.3
+  ]
+ ],
+ "bot": {
+  "skill": 0.9,
+  "cinema": 0.55,
+  "beam": 0.0,
+  "dash": 1.0,
+  "react": 0.14
+ },
+ "set": {
+  "wlvl": 4,
+  "nova_aim": 0
+ },
+ "steps": [
+  [
+   4.2,
+   {
+    "__ops": [
+     {
+      "op": "camera.move",
+      "in": 0.7,
+      "out": 1.0,
+      "zoom": 0.46,
+      "pitch": -16,
+      "at": "player",
+      "lean": 0.55,
+      "time": 9.0
+     }
+    ]
+   }
+  ],
+  [
+   8.0,
+   {
+    "__ops": [
+     {
+      "op": "input.point",
+      "deg": "angle(player) + 75",
+      "r": 9,
+      "hold": 0.5
+     },
+     {
+      "op": "input.press",
+      "action": "Dash",
+      "hold": 0.12
+     }
+    ]
+   }
+  ],
+  [
+   10.5,
+   {
+    "__ops": [
+     {
+      "op": "input.point",
+      "deg": "angle(player) + -75",
+      "r": 9,
+      "hold": 0.5
+     },
+     {
+      "op": "input.press",
+      "action": "Dash",
+      "hold": 0.12
+     }
+    ]
+   }
+  ]
+ ]
+}

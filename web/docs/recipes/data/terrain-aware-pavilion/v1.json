@@ -1,9 +1,11 @@
 {
   "id": "terrain-aware-pavilion",
   "title": "A pavilion that follows the ground",
+  "seo_title": "Terrain-adaptive 3D pavilion, Japanese garden",
   "category": "Architecture",
   "level": "Build on it",
   "summary": "Raise the land under a Japanese garden pavilion. Four independent feet adapt while its deck stays level, using one editable recipe and shared terrain operators.",
+  "seo_description": "Raise the land under a Japanese garden pavilion: its four feet adapt and its deck stays level. One editable procedural 3D recipe and shared terrain operators.",
   "operators": [
     "spatial",
     "context",

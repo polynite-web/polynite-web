@@ -1,0 +1,28 @@
+{
+ "format": "landscape",
+ "fps": 30,
+ "watermark": 0,
+ "name": "s09_pentarch",
+ "secs": 14,
+ "start": [
+  [
+   "Skip",
+   1.6
+  ],
+  [
+   "DevPick3",
+   0.0
+  ],
+  [
+   "Pick3",
+   0.3
+  ]
+ ],
+ "set": {
+  "wlvl": 3
+ },
+ "bot": {
+  "skill": 0.8,
+  "cinema": 0.9
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "op": "create",
+ "id": "potion",
+ "t": "form",
+ "recipe": "potion",
+ "res": 0.0012,
+ "materials": {
+  "life": {
+   "color": [
+    0.85,
+    0.05,
+    0.1
+   ],
+   "rough": 0.12,
+   "glow": 0.55,
+   "ao": 0
+  },
+  "glass": {
+   "color": [
+    0.75,
+    0.85,
+    0.9
+   ],
+   "rough": 0.12,
+   "glow": 0.15,
+   "ao": 0
+  },
+  "cork": {
+   "m": "wood",
+   "color": [
+    0.6,
+    0.45,
+    0.28
+   ]
+  },
+  "gold": {
+   "color": [
+    1.0,
+    0.8,
+    0.4
+   ],
+   "metal": 1,
+   "rough": 0.18,
+   "ao": 1,
+   "edge": 1,
+   "edge_color": [
+    1.0,
+    0.97,
+    0.8
+   ]
+  }
+ },
+ "forms": [
+  {
+   "id": "flask",
+   "material": "life",
+   "shape": {
+    "kind": "lathe",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "len": 0.1008,
+    "profile": [
+     [
+      0,
+      0.0246
+     ],
+     [
+      0.08,
+      0.0426
+     ],
+     [
+      0.45,
+      0.0448
+     ],
+     [
+      0.85,
+      0.0246
+     ],
+     [
+      1,
+      0.0134
+     ]
+    ]
+   }
+  },
+  {
+   "id": "neck",
+   "material": "glass",
+   "shape": {
+    "kind": "rcone",
+    "at": [
+     0,
+     0.098,
+     0
+    ],
+    "to": [
+     0,
+     0.1232,
+     0
+    ],
+    "r": [
+     0.0134,
+     0.0134
+    ]
+   }
+  },
+  {
+   "id": "lip",
+   "material": "glass",
+   "shape": {
+    "kind": "torus",
+    "at": [
+     0,
+     0.1232,
+     0
+    ],
+    "r": [
+     0.0134,
+     0.0036
+    ]
+   }
+  },
+  {
+   "id": "cork",
+   "material": "cork",
+   "shape": {
+    "kind": "rcone",
+    "at": [
+     0,
+     0.1204,
+     0
+    ],
+    "to": [
+     0,
+     0.14,
+     0
+    ],
+    "r": [
+     0.0112,
+     0.0134
+    ]
+   }
+  },
+  {
+   "id": "tie",
+   "material": "gold",
+   "shape": {
+    "kind": "torus",
+    "at": [
+     0,
+     0.1036,
+     0
+    ],
+    "r": [
+     0.0148,
+     0.0022
+    ]
+   }
+  }
+ ],
+ "body": {
+  "motion": "dynamic",
+  "mass": 0.3,
+  "friction": 0.6,
+  "restitution": 0.2
+ },
+ "break": {
+  "into": [
+   "shard",
+   "shard2",
+   "shard3",
+   "drop",
+   "cork",
+   "shard",
+   "drop",
+   "shard2",
+   "drop",
+   "shard3"
+  ],
+  "n": 10,
+  "speed": 1.1,
+  "up": 1.0,
+  "spin": 12,
+  "mass": 0.01,
+  "leave": "puddle",
+  "grow": 0.9
+ }
+}

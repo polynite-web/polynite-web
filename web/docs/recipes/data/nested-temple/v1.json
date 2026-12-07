@@ -1,7 +1,9 @@
 {
   "id": "nested-temple",
   "title": "A temple, built from shared parts.",
+  "seo_title": "Procedural 3D pagoda built from nested parts",
   "summary": "Compose brackets into frontages, frontages into storeys, and storeys into a tapered pagoda. Curved hipped roofs, visible ribs, lattice panels and gilt fittings remain editable recipe data.",
+  "seo_description": "Brackets become frontages, frontages become storeys, storeys a tapered 3D pagoda with curved hipped roofs and lattice panels. Every part stays editable.",
   "category": "Architecture",
   "level": "Advanced",
   "operators": [

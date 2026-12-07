@@ -1,0 +1,6 @@
+{"name": "v6_joy", "secs": 22, "format": "landscape", "fps": 30, "watermark": 0, "start": [["Skip", 1.6], ["DevPick6", 0.3]],
+ "bot": {"skill": 0.85, "cinema": 0.9, "beam": 0.0}, "set": {"wlvl": 3, "nova_aim": 0},
+ "steps": [[1.0, {"mice_q": 30}],
+           [4.4, {"__ops": [{"op": "camera.move", "zoom": 0.58, "pitch": -7, "at": "player", "lean": 0.35, "behind": true, "time": 7.0, "in": 0.8, "out": 1.0}]}],
+           [9.0, {"__hp": ["spider", 25]}],
+           [10.9, {"__ops": [{"op": "camera.move", "zoom": 0.42, "pitch": -16, "at": "player", "lean": 0.85, "time": 8.0, "in": 0.6, "out": 1.0}]}]]}

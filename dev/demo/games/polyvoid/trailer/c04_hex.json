@@ -1,0 +1,67 @@
+{
+ "format": "landscape",
+ "fps": 30,
+ "watermark": 0,
+ "name": "c04_hex",
+ "secs": 30,
+ "start": [
+  [
+   "Skip",
+   1.6
+  ],
+  [
+   "Pick2",
+   0.3
+  ]
+ ],
+ "bot": {
+  "skill": 0.85,
+  "cinema": 0.9,
+  "beam": 0.0
+ },
+ "set": {
+  "wlvl": 3,
+  "nova_aim": 0
+ },
+ "steps": [
+  [
+   4.3,
+   {
+    "__ops": [
+     {
+      "op": "camera.move",
+      "zoom": 0.42,
+      "yaw": 22,
+      "pitch": -26,
+      "at": "hex",
+      "lean": 0.9,
+      "in": 0.4,
+      "out": 1.2,
+      "time": 4.2,
+      "orbit": -26
+     }
+    ]
+   }
+  ],
+  [
+   19.5,
+   {
+    "__ops": [
+     {
+      "op": "camera.move",
+      "zoom": 0.62,
+      "yaw": -30,
+      "pitch": -8,
+      "at": "hex",
+      "lean": 0.6,
+      "in": 0.8,
+      "out": 1.5,
+      "time": 8.0,
+      "orbit": 40,
+      "lift": -1.5
+     }
+    ]
+   }
+  ]
+ ]
+}

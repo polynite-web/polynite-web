@@ -2,9 +2,11 @@
   "id": "clearance-japanese-garden",
   "version": 1,
   "title": "A Japanese garden with room to grow",
+  "seo_title": "Japanese garden in 3D with automatic placement",
   "category": "Architecture",
   "level": "Build on it",
   "summary": "A pavilion, connected paths and planting share explicit roof, passage and pond reservations. Growing the pavilion repositions a lantern; pair constraints keep the placed objects apart.",
+  "seo_description": "A 3D Japanese garden where roof, passage and pond reservations keep objects apart: grow the pavilion and a lantern finds a new place. An editable recipe.",
   "operators": [
     "footprint",
     "spatial",

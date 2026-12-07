@@ -1,0 +1,82 @@
+{
+ "format": "landscape",
+ "fps": 60,
+ "watermark": 0,
+ "name": "w_dodge",
+ "secs": 18,
+ "start": [
+  [
+   "Skip",
+   1.6
+  ],
+  [
+   "Pick1",
+   0.3
+  ]
+ ],
+ "bot": {
+  "skill": 0.9,
+  "cinema": 0.9,
+  "beam": 0.0,
+  "dash": 1.0
+ },
+ "set": {
+  "wlvl": 4,
+  "nova_aim": 0
+ },
+ "steps": [
+  [
+   4.4,
+   {
+    "__ops": [
+     {
+      "op": "camera.move",
+      "in": 0.8,
+      "out": 1.0,
+      "time": 13.0,
+      "zoom": 0.5,
+      "pitch": -14,
+      "at": "player",
+      "lean": 0.55
+     }
+    ]
+   }
+  ],
+  [
+   7.3,
+   {
+    "__key": "Dash"
+   }
+  ],
+  [
+   8.2,
+   {
+    "__key": "Dash"
+   }
+  ],
+  [
+   9.1,
+   {
+    "__key": "Dash"
+   }
+  ],
+  [
+   11.8,
+   {
+    "__key": "Dash"
+   }
+  ],
+  [
+   12.7,
+   {
+    "__key": "Dash"
+   }
+  ],
+  [
+   13.6,
+   {
+    "__key": "Dash"
+   }
+  ]
+ ]
+}

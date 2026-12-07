@@ -1,0 +1,23 @@
+{
+ "format": "landscape",
+ "fps": 30,
+ "watermark": 0,
+ "name": "v8_intro",
+ "secs": 16,
+ "start": [],
+ "bot": null,
+ "steps": [
+  [
+   10.9,
+   {
+    "__ops": [
+     {
+      "op": "shape.play",
+      "id": "tl_took",
+      "time": 2.4
+     }
+    ]
+   }
+  ]
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "format": "landscape",
+ "fps": 60,
+ "watermark": 0,
+ "name": "w_hexcard",
+ "secs": 6,
+ "start": [
+  [
+   "Skip",
+   1.6
+  ],
+  [
+   "Pick2",
+   0.3
+  ]
+ ],
+ "bot": {
+  "skill": 0.85,
+  "cinema": 0.9,
+  "beam": 0.0
+ },
+ "set": {
+  "wlvl": 3,
+  "nova_aim": 0
+ },
+ "steps": []
+}

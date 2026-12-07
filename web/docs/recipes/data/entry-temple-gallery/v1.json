@@ -76,7 +76,9 @@
   ],
   "id": "entry-temple-gallery",
   "title": "A temple with a way through.",
+  "seo_title": "3D temple gallery joined at a real doorway",
   "summary": "Connect an independent gallery to a real exported doorway. Preview a compatible port, align its threshold and keep both recipes editable.",
+  "seo_description": "A covered gallery connects to a 3D temple's exported doorway: a compatible port is previewed, the threshold aligned, and both procedural recipes stay editable.",
   "version": 1,
   "collection": "entry-connections",
   "variants": [

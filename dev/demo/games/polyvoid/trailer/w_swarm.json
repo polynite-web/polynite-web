@@ -1,0 +1,77 @@
+{
+ "format": "landscape",
+ "fps": 60,
+ "watermark": 0,
+ "name": "w_swarm",
+ "secs": 26,
+ "start": [
+  [
+   "Skip",
+   1.6
+  ],
+  [
+   "Pick2",
+   0.3
+  ]
+ ],
+ "bot": {
+  "skill": 0.9,
+  "cinema": 0.9,
+  "beam": 0.0,
+  "dash": 1.0
+ },
+ "set": {
+  "wlvl": 3,
+  "nova_aim": 0
+ },
+ "steps": [
+  [
+   1.0,
+   {
+    "mice_q": 40
+   }
+  ],
+  [
+   5.0,
+   {
+    "__ops": [
+     {
+      "op": "camera.move",
+      "in": 0.8,
+      "out": 1.0,
+      "zoom": 0.4,
+      "pitch": -3,
+      "at": "mouse6",
+      "lean": 0.75,
+      "behind": true,
+      "time": 9.5
+     }
+    ]
+   }
+  ],
+  [
+   15.0,
+   {
+    "__ops": [
+     {
+      "op": "camera.move",
+      "in": 0.8,
+      "out": 1.0,
+      "zoom": 0.55,
+      "pitch": -6,
+      "at": "player",
+      "lean": 0.4,
+      "behind": true,
+      "time": 10.0
+     }
+    ]
+   }
+  ],
+  [
+   15.6,
+   {
+    "__key": "Call"
+   }
+  ]
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "format": "landscape",
+ "fps": 30,
+ "watermark": 0,
+ "name": "s03_square_open",
+ "secs": 26,
+ "start": [
+  [
+   "Skip",
+   1.6
+  ],
+  [
+   "Pick1",
+   0.3
+  ]
+ ],
+ "bot": {
+  "skill": 0.8,
+  "cinema": 0.9
+ }
+}

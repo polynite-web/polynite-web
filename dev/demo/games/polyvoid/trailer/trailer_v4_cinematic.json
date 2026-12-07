@@ -1,0 +1,178 @@
+{
+ "name": "trailer_v4_cinematic",
+ "bpm": 150,
+ "clips": [
+  {
+   "shot": "s01_intro",
+   "in": 0.6,
+   "dur": 2.6,
+   "sfx": 1.0,
+   "fadein": 0.6,
+   "zoom": 1.12,
+   "ybias": 0.35
+  },
+  {
+   "shot": "s01_intro",
+   "in": 5.0,
+   "dur": 4.4,
+   "sfx": 1.0,
+   "text": "SOMETHING WATCHES.",
+   "tin": 1.0,
+   "zoom": 1.12,
+   "ybias": 0.35
+  },
+  {
+   "shot": "s01_intro",
+   "in": 10.6,
+   "dur": 5.0,
+   "sfx": 1.0,
+   "zoom": 1.12,
+   "ybias": 0.35
+  },
+  {
+   "shot": "s01_intro",
+   "in": 19.6,
+   "beats": 8,
+   "sfx": 0.6,
+   "flash": 0.35,
+   "zoom": 2.05,
+   "ybias": 0.0
+  },
+  {
+   "shot": "c01_square",
+   "in": 0.85,
+   "beats": 8,
+   "sfx": 0.5,
+   "flash": 0.2
+  },
+  {
+   "shot": "c01_square",
+   "in": 4.4,
+   "beats": 16,
+   "sfx": 0.35,
+   "text": "DODGE.",
+   "tin": 1.6
+  },
+  {
+   "shot": "c04_hex",
+   "in": 0.85,
+   "beats": 8,
+   "sfx": 0.5,
+   "flash": 0.2
+  },
+  {
+   "shot": "c04_hex",
+   "in": 11.6,
+   "beats": 8,
+   "sfx": 0.35,
+   "text": "SURVIVE.",
+   "tin": 0.8
+  },
+  {
+   "shot": "c02_square_fall",
+   "in": 6.75,
+   "beats": 12,
+   "sfx": 0.5,
+   "flash": 0.15,
+   "text": "FREE THEM.",
+   "tin": 2.4
+  },
+  {
+   "shot": "c05_mice",
+   "in": 16.6,
+   "beats": 12,
+   "sfx": 0.45,
+   "text": "CALL THEM.",
+   "tin": 0.5
+  },
+  {
+   "shot": "c06_weaver",
+   "in": 0.85,
+   "beats": 8,
+   "sfx": 0.5,
+   "flash": 0.2
+  },
+  {
+   "shot": "c06_weaver",
+   "in": 4.6,
+   "beats": 16,
+   "sfx": 0.35,
+   "text": "IT HUNTS.",
+   "tin": 3.2
+  },
+  {
+   "shot": "c06_weaver",
+   "in": 19.2,
+   "beats": 8,
+   "sfx": 0.35
+  },
+  {
+   "shot": "c06_weaver",
+   "in": 23.8,
+   "beats": 8,
+   "sfx": 0.35,
+   "text": "LOOK UP.",
+   "tin": 0.4
+  },
+  {
+   "shot": "s09_pentarch",
+   "in": 0.9,
+   "beats": 4,
+   "sfx": 0.35,
+   "flash": 0.15
+  },
+  {
+   "shot": "s10_triad",
+   "in": 0.9,
+   "beats": 4,
+   "sfx": 0.35,
+   "flash": 0.15
+  },
+  {
+   "shot": "s11_octave",
+   "in": 0.9,
+   "beats": 4,
+   "sfx": 0.35,
+   "flash": 0.15
+  },
+  {
+   "shot": "c03_nova",
+   "in": 7.6,
+   "beats": 16,
+   "sfx": 0.6,
+   "flash": 0.3,
+   "text": "UNLEASH.",
+   "tin": 2.0
+  },
+  {
+   "shot": "c03_nova",
+   "in": 17.6,
+   "beats": 12,
+   "sfx": 0.6,
+   "fadeout": 0.25
+  }
+ ],
+ "beds": [
+  {
+   "file": "b_final",
+   "loop": 12.8,
+   "after": 0.3,
+   "skip_loops": 1,
+   "count": 8,
+   "at": 12.0,
+   "dur": 65.80000000000001,
+   "fout": 3.0,
+   "gain": 1.0,
+   "t0": 1.975
+  }
+ ],
+ "end": {
+  "text": "POLYVOID",
+  "sub": "WISHLIST NOW ON STEAM",
+  "beats": 12,
+  "shot": "s01_intro",
+  "in": 24.0,
+  "zoom": 2.05,
+  "ybias": 0.0
+ }
+}

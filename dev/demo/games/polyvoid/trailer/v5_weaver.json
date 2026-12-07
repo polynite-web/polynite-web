@@ -1,0 +1,102 @@
+{
+ "format": "landscape",
+ "fps": 30,
+ "watermark": 0,
+ "name": "v5_weaver",
+ "secs": 30,
+ "start": [
+  [
+   "Skip",
+   1.6
+  ],
+  [
+   "DevPick6",
+   0.3
+  ]
+ ],
+ "bot": {
+  "skill": 0.85,
+  "cinema": 0.9,
+  "beam": 0.0
+ },
+ "set": {
+  "wlvl": 3,
+  "nova_aim": 0
+ },
+ "steps": [
+  [
+   4.4,
+   {
+    "__ops": [
+     {
+      "op": "camera.move",
+      "zoom": 0.38,
+      "yaw": -25,
+      "pitch": -14,
+      "at": "spider",
+      "lean": 0.9,
+      "time": 8.5,
+      "orbit": 12,
+      "lift": -0.8,
+      "in": 0.8,
+      "out": 1.0
+     }
+    ]
+   }
+  ],
+  [
+   13.4,
+   {
+    "__hp": [
+     "spider",
+     1800
+    ]
+   }
+  ],
+  [
+   14.0,
+   {
+    "__ops": [
+     {
+      "op": "camera.move",
+      "zoom": 0.62,
+      "pitch": -10,
+      "at": "player",
+      "lean": 0.35,
+      "behind": true,
+      "time": 8.5,
+      "in": 0.8,
+      "out": 1.0
+     }
+    ]
+   }
+  ],
+  [
+   22.4,
+   {
+    "__hp": [
+     "spider",
+     900
+    ]
+   }
+  ],
+  [
+   23.0,
+   {
+    "__ops": [
+     {
+      "op": "camera.move",
+      "zoom": 0.62,
+      "pitch": -10,
+      "at": "player",
+      "lean": 0.35,
+      "behind": true,
+      "time": 7.0,
+      "in": 0.8,
+      "out": 1.0
+     }
+    ]
+   }
+  ]
+ ]
+}

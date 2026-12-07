@@ -1,0 +1,220 @@
+{
+ "name": "trailer_v10",
+ "bpm": 150,
+ "fps": 60,
+ "hit_gain": 0.8,
+ "stab_gain": 0.75,
+ "clips": [
+  {
+   "shot": "w_swarm",
+   "in": 5.6,
+   "dur": 1.5,
+   "sfx": 0.6,
+   "punch": 0.1,
+   "hit": true
+  },
+  {
+   "shot": "w_intro",
+   "in": 9.4,
+   "dur": 3.4,
+   "sfx": 1.0,
+   "flash": 0.2,
+   "otext": {
+    "text": "THEY TOOK HER.",
+    "yaw": 18,
+    "y": "H*0.2",
+    "tin": 1.1
+   },
+   "zoom": 1.12,
+   "ybias": 0.35
+  },
+  {
+   "shot": "w_intro",
+   "in": 19.6,
+   "beats": 6,
+   "sfx": 0.6,
+   "flash": 0.4,
+   "hit": true,
+   "zoom": 3.0,
+   "ybias": 0.03,
+   "shade": 0.78
+  },
+  {
+   "shot": "w_dodge",
+   "in": 7.0,
+   "beats": 8,
+   "sfx": 0.35,
+   "otext": {
+    "text": "DODGE.",
+    "yaw": 18,
+    "tin": 0.4
+   }
+  },
+  {
+   "shot": "w_hex",
+   "in": 12.0,
+   "beats": 8,
+   "sfx": 0.4,
+   "otext": {
+    "text": "SURVIVE.",
+    "yaw": -18,
+    "tin": 0.5
+   }
+  },
+  {
+   "shot": "w_save",
+   "in": 7.0,
+   "beats": 10,
+   "sfx": 0.5,
+   "flash": 0.15,
+   "mslow": [
+    0.3,
+    1.2,
+    0.6
+   ],
+   "otext": {
+    "text": "SAVE THE MICE.",
+    "yaw": 16,
+    "tin": 2.0,
+    "size": 0.11
+   }
+  },
+  {
+   "shot": "w_swarm",
+   "in": 5.8,
+   "beats": 6,
+   "sfx": 0.45,
+   "otext": {
+    "text": "THEY FIGHT WITH YOU.",
+    "yaw": -16,
+    "tin": 0.3,
+    "size": 0.09
+   }
+  },
+  {
+   "shot": "w_swarm",
+   "in": 15.3,
+   "beats": 6,
+   "sfx": 0.5,
+   "punch": 0.08,
+   "hit": true
+  },
+  {
+   "shot": "w_win",
+   "in": 10.4,
+   "beats": 10,
+   "sfx": 0.8,
+   "flash": 0.2,
+   "hit": true,
+   "mslow": [
+    1.6,
+    1.4,
+    0.5
+   ]
+  },
+  {
+   "shot": "w_sqcard",
+   "in": 1.0,
+   "beats": 3,
+   "sfx": 0.45,
+   "punch": 0.12,
+   "stab": 57,
+   "duck": 0.8,
+   "hit": true
+  },
+  {
+   "shot": "w_hexcard",
+   "in": 0.95,
+   "beats": 2,
+   "sfx": 0.45,
+   "punch": 0.12,
+   "stab": 60,
+   "duck": 0.8,
+   "hit": true
+  },
+  {
+   "shot": "w_pentarch",
+   "in": 0.95,
+   "beats": 2,
+   "sfx": 0.45,
+   "punch": 0.12,
+   "stab": 62,
+   "duck": 0.8,
+   "hit": true
+  },
+  {
+   "shot": "w_triad",
+   "in": 0.95,
+   "beats": 2,
+   "sfx": 0.45,
+   "punch": 0.12,
+   "stab": 64,
+   "duck": 0.8,
+   "hit": true
+  },
+  {
+   "shot": "w_octave",
+   "in": 0.95,
+   "beats": 2,
+   "sfx": 0.45,
+   "punch": 0.12,
+   "stab": 67,
+   "duck": 0.8,
+   "hit": true
+  },
+  {
+   "shot": "w_spider",
+   "in": 0.95,
+   "beats": 3,
+   "sfx": 0.45,
+   "punch": 0.12,
+   "stab": 69,
+   "duck": 0.8,
+   "hit": true
+  },
+  {
+   "shot": "w_nova",
+   "in": 7.4,
+   "beats": 8,
+   "sfx": 0.6,
+   "flash": 0.35,
+   "punch": 0.14,
+   "hit": true,
+   "fadeout": 0.2,
+   "mslow": [
+    0.6,
+    2.2,
+    0.6
+   ],
+   "otext": {
+    "text": "UNLEASH.",
+    "yaw": 20,
+    "tin": 0.6,
+    "size": 0.15
+   }
+  }
+ ],
+ "beds": [
+  {
+   "file": "b_final",
+   "loop": 12.8,
+   "t0": 1.975,
+   "count": 8,
+   "at": 4.9,
+   "dur": 34.6,
+   "fout": 3.0,
+   "gain": 1.0
+  }
+ ],
+ "end": {
+  "text": "POLYVOID",
+  "sub": "WISHLIST NOW ON STEAM",
+  "beats": 10,
+  "shot": "w_intro",
+  "in": 24.0,
+  "freeze": true,
+  "zoom": 3.0,
+  "ybias": 0.03,
+  "shade": 0.78
+ }
+}

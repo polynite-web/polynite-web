@@ -1,0 +1,183 @@
+{
+ "name": "trailer_v6",
+ "bpm": 150,
+ "hit_gain": 0.9,
+ "clips": [
+  {
+   "shot": "s01_intro",
+   "in": 9.4,
+   "dur": 6.0,
+   "sfx": 1.0,
+   "zoom": 1.12,
+   "ybias": 0.35
+  },
+  {
+   "card": "THEY TOOK HER.",
+   "dur": 1.8,
+   "hit": true
+  },
+  {
+   "shot": "s01_intro",
+   "in": 19.6,
+   "beats": 6,
+   "sfx": 0.6,
+   "flash": 0.4,
+   "zoom": 2.05,
+   "ybias": 0.0,
+   "hit": true
+  },
+  {
+   "shot": "v5_nova",
+   "in": 7.75,
+   "beats": 4,
+   "sfx": 0.6,
+   "punch": 0.12,
+   "hit": true
+  },
+  {
+   "card": "SIX BOSSES.",
+   "beats": 2
+  },
+  {
+   "shot": "v5_square",
+   "in": 0.9,
+   "beats": 4,
+   "sfx": 0.5,
+   "punch": 0.1,
+   "hit": true
+  },
+  {
+   "shot": "v5_hex",
+   "in": 0.9,
+   "beats": 4,
+   "sfx": 0.5,
+   "punch": 0.1,
+   "hit": true
+  },
+  {
+   "shot": "v6_joy",
+   "in": 0.9,
+   "beats": 4,
+   "sfx": 0.5,
+   "punch": 0.1,
+   "hit": true
+  },
+  {
+   "card": "ONE RING.",
+   "beats": 2
+  },
+  {
+   "shot": "v5_square",
+   "in": 6.2,
+   "beats": 8,
+   "sfx": 0.35
+  },
+  {
+   "shot": "v5_hex",
+   "in": 11.6,
+   "beats": 8,
+   "sfx": 0.4
+  },
+  {
+   "card": "SAVE THE MICE.",
+   "beats": 2,
+   "tsize": 0.11
+  },
+  {
+   "shot": "v6_joy",
+   "in": 4.8,
+   "beats": 8,
+   "sfx": 0.45,
+   "text": "THEY FIGHT WITH YOU.",
+   "tin": 0.6,
+   "tsize": 0.08
+  },
+  {
+   "shot": "v5_mice",
+   "in": 16.0,
+   "beats": 6,
+   "sfx": 0.5,
+   "punch": 0.08,
+   "hit": true
+  },
+  {
+   "shot": "v5_fall",
+   "in": 6.5,
+   "beats": 8,
+   "sfx": 0.5,
+   "flash": 0.15
+  },
+  {
+   "shot": "v6_joy",
+   "in": 9.8,
+   "beats": 6,
+   "sfx": 0.6
+  },
+  {
+   "shot": "v5_weaver",
+   "in": 5.6,
+   "beats": 2,
+   "sfx": 0.35,
+   "punch": 0.08
+  },
+  {
+   "shot": "v5_weaver",
+   "in": 24.2,
+   "beats": 2,
+   "sfx": 0.35,
+   "punch": 0.08
+  },
+  {
+   "shot": "s09_pentarch",
+   "in": 0.95,
+   "beats": 2,
+   "sfx": 0.35,
+   "punch": 0.08
+  },
+  {
+   "shot": "s10_triad",
+   "in": 0.95,
+   "beats": 2,
+   "sfx": 0.35,
+   "punch": 0.08
+  },
+  {
+   "shot": "s11_octave",
+   "in": 0.95,
+   "beats": 2,
+   "sfx": 0.35,
+   "punch": 0.08
+  },
+  {
+   "shot": "v5_nova",
+   "in": 7.5,
+   "beats": 8,
+   "sfx": 0.6,
+   "flash": 0.35,
+   "punch": 0.14,
+   "hit": true,
+   "fadeout": 0.2
+  }
+ ],
+ "beds": [
+  {
+   "file": "b_final",
+   "loop": 12.8,
+   "t0": 1.975,
+   "count": 8,
+   "at": 7.8,
+   "dur": 40.2,
+   "fout": 3.0,
+   "gain": 1.0
+  }
+ ],
+ "end": {
+  "text": "POLYVOID",
+  "sub": "WISHLIST NOW ON STEAM",
+  "beats": 10,
+  "shot": "s01_intro",
+  "in": 24.0,
+  "zoom": 2.05,
+  "ybias": 0.0
+ }
+}

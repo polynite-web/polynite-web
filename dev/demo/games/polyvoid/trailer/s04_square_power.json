@@ -1,0 +1,38 @@
+{
+ "format": "landscape",
+ "fps": 30,
+ "watermark": 0,
+ "name": "s04_square_power",
+ "secs": 24,
+ "start": [
+  [
+   "Skip",
+   1.6
+  ],
+  [
+   "Pick1",
+   0.3
+  ]
+ ],
+ "set": {
+  "wlvl": 3
+ },
+ "bot": {
+  "skill": 0.8,
+  "cinema": 0.9
+ },
+ "steps": [
+  [
+   1.0,
+   {
+    "mice_q": 16
+   }
+  ],
+  [
+   17.0,
+   {
+    "__key": "Call"
+   }
+  ]
+ ]
+}

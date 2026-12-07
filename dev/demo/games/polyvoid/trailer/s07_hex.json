@@ -1,0 +1,24 @@
+{
+ "format": "landscape",
+ "fps": 30,
+ "watermark": 0,
+ "name": "s07_hex",
+ "secs": 30,
+ "start": [
+  [
+   "Skip",
+   1.6
+  ],
+  [
+   "Pick2",
+   0.3
+  ]
+ ],
+ "set": {
+  "wlvl": 3
+ },
+ "bot": {
+  "skill": 0.8,
+  "cinema": 0.9
+ }
+}

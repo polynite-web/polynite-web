@@ -36,7 +36,9 @@
   ],
   "id": "joined-roof-workshop",
   "title": "One roof. Real openings.",
+  "seo_title": "Procedural 3D roof joining two building wings",
   "summary": "Two intersecting wings become one upper roof envelope. A mitered wall chain follows the underside; doors and windows remain real voids.",
+  "seo_description": "Two intersecting wings become one 3D roof; a mitered wall chain follows the underside while doors and windows stay real openings. Edit the procedural recipe.",
   "instances": [
     "hall"
   ],

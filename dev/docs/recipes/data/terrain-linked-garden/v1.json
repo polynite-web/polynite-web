@@ -2,9 +2,11 @@
   "id": "terrain-linked-garden",
   "version": 1,
   "title": "A Japanese garden, connected",
+  "seo_title": "Japanese garden in 3D that adapts to terrain",
   "category": "Architecture",
   "level": "Build on it",
   "summary": "A connected Japanese garden: pavilion, curved approach, terrain-fitted bridge, landings and planting share explicit construction anchors. Change the land or a landing and the connections adapt.",
+  "seo_description": "A connected 3D Japanese garden: pavilion, curved approach, terrain-fitted bridge, landings and planting share anchors. Change the land and the links adapt.",
   "operators": [
     "spatial",
     "context",

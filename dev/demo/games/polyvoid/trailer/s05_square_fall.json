@@ -1,0 +1,35 @@
+{
+ "format": "landscape",
+ "fps": 30,
+ "watermark": 0,
+ "name": "s05_square_fall",
+ "secs": 18,
+ "start": [
+  [
+   "Skip",
+   1.6
+  ],
+  [
+   "Pick1",
+   0.3
+  ]
+ ],
+ "set": {
+  "wlvl": 2
+ },
+ "bot": {
+  "skill": 0.8,
+  "cinema": 0.9
+ },
+ "steps": [
+  [
+   7.0,
+   {
+    "__hp": [
+     "boss",
+     1
+    ]
+   }
+  ]
+ ]
+}

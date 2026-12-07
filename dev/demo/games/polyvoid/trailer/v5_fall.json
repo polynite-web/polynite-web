@@ -1,0 +1,84 @@
+{
+ "format": "landscape",
+ "fps": 30,
+ "watermark": 0,
+ "name": "v5_fall",
+ "secs": 18,
+ "start": [
+  [
+   "Skip",
+   1.6
+  ],
+  [
+   "Pick1",
+   0.3
+  ]
+ ],
+ "bot": {
+  "skill": 0.85,
+  "cinema": 0.9,
+  "beam": 0.0
+ },
+ "set": {
+  "wlvl": 3,
+  "nova_aim": 0
+ },
+ "steps": [
+  [
+   4.4,
+   {
+    "__ops": [
+     {
+      "op": "camera.move",
+      "zoom": 0.6,
+      "pitch": -6,
+      "at": "player",
+      "lean": 0.35,
+      "behind": true,
+      "time": 6.0,
+      "in": 0.8,
+      "out": 1.0
+     }
+    ]
+   }
+  ],
+  [
+   6.6,
+   {
+    "__hp": [
+     "boss",
+     1
+    ]
+   }
+  ],
+  [
+   6.8,
+   {
+    "__ops": [
+     {
+      "op": "fx.slowmo",
+      "scale": 0.3,
+      "time": 1.8
+     }
+    ]
+   }
+  ],
+  [
+   7.6,
+   {
+    "__ops": [
+     {
+      "op": "camera.move",
+      "zoom": 0.5,
+      "pitch": -20,
+      "at": "boss",
+      "lean": 0.8,
+      "time": 5.0,
+      "in": 0.5,
+      "out": 1.0
+     }
+    ]
+   }
+  ]
+ ]
+}

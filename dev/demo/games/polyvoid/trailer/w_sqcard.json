@@ -1,0 +1,49 @@
+{
+ "format": "landscape",
+ "fps": 60,
+ "watermark": 0,
+ "name": "w_sqcard",
+ "secs": 6,
+ "start": [
+  [
+   "Skip",
+   1.6
+  ],
+  [
+   "Pick1",
+   0.3
+  ]
+ ],
+ "bot": {
+  "skill": 0.85,
+  "cinema": 0.9,
+  "beam": 0.0
+ },
+ "set": {
+  "wlvl": 4,
+  "nova_aim": 0
+ },
+ "steps": [
+  [
+   3.8,
+   {
+    "__shield": [
+     "player",
+     8
+    ]
+   }
+  ],
+  [
+   3.9,
+   {
+    "__ops": [
+     {
+      "op": "input.press",
+      "action": "Fire",
+      "hold": 3.4
+     }
+    ]
+   }
+  ]
+ ]
+}

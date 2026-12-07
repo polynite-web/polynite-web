@@ -1,0 +1,71 @@
+{
+ "format": "landscape",
+ "fps": 30,
+ "watermark": 0,
+ "name": "c05_mice",
+ "secs": 28,
+ "start": [
+  [
+   "Skip",
+   1.6
+  ],
+  [
+   "Pick2",
+   0.3
+  ]
+ ],
+ "bot": {
+  "skill": 0.85,
+  "cinema": 0.9,
+  "beam": 0.0
+ },
+ "set": {
+  "wlvl": 3,
+  "nova_aim": 0
+ },
+ "steps": [
+  [
+   0.5,
+   {
+    "mice_q": 40
+   }
+  ],
+  [
+   16.6,
+   {
+    "__ops": [
+     {
+      "op": "camera.move",
+      "zoom": 0.55,
+      "yaw": 0,
+      "pitch": -10,
+      "at": "player",
+      "lean": 0.7,
+      "in": 0.5,
+      "out": 1.2,
+      "time": 6.0,
+      "orbit": 20
+     }
+    ]
+   }
+  ],
+  [
+   16.2,
+   {
+    "__key": "Call"
+   }
+  ],
+  [
+   16.3,
+   {
+    "__ops": [
+     {
+      "op": "fx.slowmo",
+      "scale": 0.45,
+      "time": 1.4
+     }
+    ]
+   }
+  ]
+ ]
+}

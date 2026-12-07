@@ -1,0 +1,25 @@
+{
+ "format": "landscape",
+ "fps": 60,
+ "watermark": 0,
+ "name": "w_triad",
+ "secs": 6,
+ "start": [
+  [
+   "Skip",
+   1.6
+  ],
+  [
+   "DevPick4",
+   0.3
+  ]
+ ],
+ "set": {
+  "wlvl": 3
+ },
+ "bot": {
+  "skill": 0.8,
+  "cinema": 0.9
+ },
+ "steps": []
+}

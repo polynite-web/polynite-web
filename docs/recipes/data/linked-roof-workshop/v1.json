@@ -61,7 +61,9 @@
   ],
   "id": "linked-roof-workshop",
   "title": "Two assemblies. One meeting point.",
+  "seo_title": "Two 3D buildings linked at a shared roof",
   "summary": "A separate gallery meets a named roof port. Change the hall and its neighbour follows without merging their recipes.",
+  "seo_description": "A separate gallery meets a named roof port: change the hall and its 3D neighbour follows, without merging their procedural recipes. Open and edit in Polynite.",
   "version": 1,
   "collection": "connected-assemblies",
   "variants": [

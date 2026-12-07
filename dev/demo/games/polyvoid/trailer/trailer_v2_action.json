@@ -1,0 +1,121 @@
+{
+ "name": "trailer_v2_action",
+ "clips": [
+  {
+   "shot": "s06_nova",
+   "in": 13.0,
+   "dur": 2.6,
+   "sfx": 0.6
+  },
+  {
+   "shot": "s01_intro",
+   "in": 19.4,
+   "dur": 2.0,
+   "sfx": 0.3,
+   "flash": 0.3,
+   "zoom": 1.12,
+   "ybias": 0.35
+  },
+  {
+   "shot": "s03_square_open",
+   "in": 3.5,
+   "dur": 4.5,
+   "sfx": 0.4,
+   "flash": 0.15
+  },
+  {
+   "shot": "s07_hex",
+   "in": 14.0,
+   "dur": 5.0,
+   "sfx": 0.4
+  },
+  {
+   "shot": "s07_hex",
+   "in": 24.0,
+   "dur": 3.5,
+   "sfx": 0.4
+  },
+  {
+   "shot": "s05_square_fall",
+   "in": 7.5,
+   "dur": 3.5,
+   "sfx": 0.5,
+   "flash": 0.15
+  },
+  {
+   "shot": "s08_mice_swarm",
+   "in": 23.0,
+   "dur": 4.5,
+   "sfx": 0.4
+  },
+  {
+   "shot": "s09_pentarch",
+   "in": 0.9,
+   "dur": 1.2,
+   "sfx": 0.4,
+   "flash": 0.15
+  },
+  {
+   "shot": "s10_triad",
+   "in": 0.9,
+   "dur": 1.2,
+   "sfx": 0.4,
+   "flash": 0.15
+  },
+  {
+   "shot": "s11_octave",
+   "in": 0.9,
+   "dur": 1.2,
+   "sfx": 0.4,
+   "flash": 0.15
+  },
+  {
+   "shot": "s12_weaver",
+   "in": 0.9,
+   "dur": 1.2,
+   "sfx": 0.4,
+   "flash": 0.15
+  },
+  {
+   "shot": "s06_nova",
+   "in": 5.5,
+   "dur": 3.0,
+   "sfx": 0.6,
+   "flash": 0.2
+  },
+  {
+   "shot": "s06_nova",
+   "in": 14.5,
+   "dur": 3.3,
+   "sfx": 0.6,
+   "fadeout": 0.3
+  }
+ ],
+ "beds": [
+  {
+   "file": "m01_rage",
+   "in": 6.1,
+   "at": 0.0,
+   "dur": 24.0,
+   "fin": 0.05,
+   "fout": 0.6
+  },
+  {
+   "file": "m02_final",
+   "in": 6.1,
+   "at": 23.5,
+   "dur": 18.7,
+   "fin": 0.5,
+   "fout": 2.0
+  }
+ ],
+ "end": {
+  "text": "POLYVOID",
+  "sub": "WISHLIST NOW ON STEAM",
+  "dur": 5,
+  "shot": "s01_intro",
+  "in": 24.0,
+  "zoom": 2.05,
+  "ybias": 0.0
+ }
+}

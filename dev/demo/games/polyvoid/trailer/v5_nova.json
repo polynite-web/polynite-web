@@ -1,0 +1,97 @@
+{
+ "format": "landscape",
+ "fps": 30,
+ "watermark": 0,
+ "name": "v5_nova",
+ "secs": 20,
+ "start": [
+  [
+   "Skip",
+   1.6
+  ],
+  [
+   "Pick1",
+   0.3
+  ]
+ ],
+ "bot": {
+  "skill": 0.85,
+  "cinema": 0.9,
+  "beam": 0.0
+ },
+ "set": {
+  "wlvl": 4,
+  "nova_aim": 0
+ },
+ "steps": [
+  [
+   3.8,
+   {
+    "__shield": [
+     "player",
+     8
+    ]
+   }
+  ],
+  [
+   3.9,
+   {
+    "__ops": [
+     {
+      "op": "input.press",
+      "action": "Fire",
+      "hold": 3.4
+     }
+    ]
+   }
+  ],
+  [
+   4.0,
+   {
+    "__ops": [
+     {
+      "op": "camera.move",
+      "zoom": 0.6,
+      "pitch": -6,
+      "at": "player",
+      "lean": 0.35,
+      "behind": true,
+      "time": 3.4,
+      "in": 0.8,
+      "out": 1.0
+     }
+    ]
+   }
+  ],
+  [
+   7.9,
+   {
+    "__ops": [
+     {
+      "op": "camera.move",
+      "zoom": 0.5,
+      "pitch": -4,
+      "at": "player",
+      "lean": 0.25,
+      "behind": true,
+      "time": 6.0,
+      "in": 0.8,
+      "out": 1.0
+     }
+    ]
+   }
+  ],
+  [
+   8.0,
+   {
+    "__ops": [
+     {
+      "op": "fx.slowmo",
+      "scale": 0.35,
+      "time": 2.2
+     }
+    ]
+   }
+  ]
+ ]
+}

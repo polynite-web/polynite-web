@@ -1,0 +1,66 @@
+{
+ "name": "trailer_v3_teaser",
+ "clips": [
+  {
+   "shot": "s01_intro",
+   "in": 10.6,
+   "dur": 5.0,
+   "sfx": 1.0,
+   "fadein": 0.3,
+   "text": "THEY TOOK HER.",
+   "tin": 2.6,
+   "zoom": 1.12,
+   "ybias": 0.35
+  },
+  {
+   "shot": "s01_intro",
+   "in": 19.2,
+   "dur": 2.2,
+   "sfx": 0.6,
+   "flash": 0.3,
+   "zoom": 1.12,
+   "ybias": 0.35
+  },
+  {
+   "shot": "s07_hex",
+   "in": 24.0,
+   "dur": 3.5,
+   "sfx": 0.4
+  },
+  {
+   "shot": "s08_mice_swarm",
+   "in": 23.5,
+   "dur": 3.5,
+   "sfx": 0.4
+  },
+  {
+   "shot": "s06_nova",
+   "in": 12.5,
+   "dur": 5.1,
+   "sfx": 0.6,
+   "flash": 0.25,
+   "text": "GET HER BACK.",
+   "tin": 1.6,
+   "fadeout": 0.3
+  }
+ ],
+ "beds": [
+  {
+   "file": "m01_rage",
+   "in": 6.1,
+   "at": 7.2,
+   "dur": 16.6,
+   "fin": 0.05,
+   "fout": 2.0
+  }
+ ],
+ "end": {
+  "text": "POLYVOID",
+  "sub": "WISHLIST NOW ON STEAM",
+  "dur": 4,
+  "shot": "s01_intro",
+  "in": 24.0,
+  "zoom": 2.05,
+  "ybias": 0.0
+ }
+}

@@ -48,7 +48,9 @@
   ],
   "id": "joined-temple-garden",
   "title": "A temple courtyard, composed.",
+  "seo_title": "3D temple courtyard: hall, pagoda and lotus pond",
   "summary": "Combine the joined hall with a nested pagoda, shared garden lanterns, a pond and a lotus. Building tools stay generic; the complete scene is a recipe composition.",
+  "seo_description": "A joined temple hall, a nested pagoda, garden lanterns, a pond and a lotus, composed in 3D from generic building tools. Open the scene and edit any recipe.",
   "instances": [
     "hall",
     "tower",

@@ -1,0 +1,113 @@
+{
+ "format": "landscape",
+ "fps": 60,
+ "watermark": 0,
+ "name": "y_survive",
+ "secs": 18,
+ "start": [
+  [
+   "Skip",
+   1.6
+  ],
+  [
+   "Pick2",
+   0.3
+  ]
+ ],
+ "bot": {
+  "skill": 0.75,
+  "cinema": 0.55,
+  "beam": 0.0,
+  "dash": 1.0,
+  "react": 0.14
+ },
+ "set": {
+  "wlvl": 3,
+  "nova_aim": 0
+ },
+ "steps": [
+  [
+   4.2,
+   {
+    "__ops": [
+     {
+      "op": "camera.move",
+      "in": 0.7,
+      "out": 1.0,
+      "zoom": 0.46,
+      "pitch": -18,
+      "at": "player",
+      "lean": 0.6,
+      "time": 13.0
+     }
+    ]
+   }
+  ],
+  [
+   12.6,
+   {
+    "__ops": [
+     {
+      "op": "input.point",
+      "deg": "angle(player) + 60",
+      "r": 9,
+      "hold": 0.5
+     },
+     {
+      "op": "input.press",
+      "action": "Dash",
+      "hold": 0.12
+     }
+    ]
+   }
+  ],
+  [
+   13.6,
+   {
+    "__ops": [
+     {
+      "op": "input.point",
+      "deg": "angle(player) + -70",
+      "r": 9,
+      "hold": 0.5
+     },
+     {
+      "op": "input.press",
+      "action": "Dash",
+      "hold": 0.12
+     }
+    ]
+   }
+  ],
+  [
+   13.65,
+   {
+    "__ops": [
+     {
+      "op": "fx.slowmo",
+      "scale": 0.5,
+      "time": 1.0
+     }
+    ]
+   }
+  ],
+  [
+   14.8,
+   {
+    "__ops": [
+     {
+      "op": "input.point",
+      "deg": "angle(player) + 65",
+      "r": 9,
+      "hold": 0.5
+     },
+     {
+      "op": "input.press",
+      "action": "Dash",
+      "hold": 0.12
+     }
+    ]
+   }
+  ]
+ ]
+}
