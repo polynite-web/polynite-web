@@ -1,5 +1,63 @@
 {
   "about": "Official Spinoul GIFs: see-through, looping. Each url is stable: a better take replaces the file under the same name.",
+  "sets": {
+    "welcome": {
+      "title": "Welcome",
+      "about": "someone joins the server"
+    },
+    "farewell": {
+      "title": "Farewell",
+      "about": "someone leaves"
+    },
+    "ban": {
+      "title": "Ban",
+      "about": "someone is banned"
+    },
+    "dm": {
+      "title": "DM",
+      "about": "the welcome sent in private"
+    },
+    "hello": {
+      "title": "Hello",
+      "about": "hi, good morning"
+    },
+    "bye": {
+      "title": "Bye",
+      "about": "see you, good night"
+    },
+    "joy": {
+      "title": "Joy",
+      "about": "happy, yay"
+    },
+    "play": {
+      "title": "Play",
+      "about": "playful, let us play"
+    },
+    "love": {
+      "title": "Love",
+      "about": "hug, thanks, affection"
+    },
+    "laugh": {
+      "title": "Laugh",
+      "about": "that is funny"
+    },
+    "sad": {
+      "title": "Sad",
+      "about": "sorry, sad news"
+    },
+    "surprise": {
+      "title": "Surprise",
+      "about": "what? wow"
+    },
+    "curious": {
+      "title": "Curious",
+      "about": "hmm? tell me more"
+    },
+    "sleep": {
+      "title": "Sleep",
+      "about": "tired, nap, good night"
+    }
+  },
   "gifs": [
     {
       "id": "panther/salute",
@@ -11,7 +69,13 @@
       "width": 156,
       "height": 240,
       "loop_s": 1.5,
-      "transparent": true
+      "transparent": true,
+      "sets": [
+        "welcome",
+        "hello",
+        "dm"
+      ],
+      "alt": "Coco the pink panther up on its hind legs, waving hello with one paw"
     },
     {
       "id": "panther/salute-rise",
@@ -23,7 +87,12 @@
       "width": 148,
       "height": 240,
       "loop_s": 5.67,
-      "transparent": true
+      "transparent": true,
+      "sets": [
+        "welcome",
+        "hello"
+      ],
+      "alt": "Coco the pink panther rises on its hind legs, waves hello twice and comes back down on all fours"
     },
     {
       "id": "panther/sit-salute",
@@ -35,7 +104,13 @@
       "width": 184,
       "height": 240,
       "loop_s": 1.5,
-      "transparent": true
+      "transparent": true,
+      "sets": [
+        "welcome",
+        "hello",
+        "dm"
+      ],
+      "alt": "Coco the pink panther sitting, waving hello with one paw by its cheek"
     },
     {
       "id": "panther/sit-salute-raise",
@@ -47,7 +122,166 @@
       "width": 172,
       "height": 240,
       "loop_s": 5.29,
-      "transparent": true
+      "transparent": true,
+      "sets": [
+        "welcome",
+        "hello",
+        "dm"
+      ],
+      "alt": "Coco the pink panther sitting, raises a paw to wave hello and puts it back down"
+    },
+    {
+      "id": "panther/bye",
+      "spinoul": "panther",
+      "name": "Coco",
+      "gesture": "bye",
+      "title": "Bye",
+      "url": "https://spinoul.polynite.io/gifs/panther/bye.gif",
+      "width": 156,
+      "height": 240,
+      "loop_s": 1.5,
+      "transparent": true,
+      "sets": [
+        "farewell",
+        "bye"
+      ],
+      "alt": "Coco the pink panther waving goodbye with a soft smile"
+    },
+    {
+      "id": "panther/sleep",
+      "spinoul": "panther",
+      "name": "Coco",
+      "gesture": "sleep",
+      "title": "Sleep",
+      "url": "https://spinoul.polynite.io/gifs/panther/sleep.gif",
+      "width": 200,
+      "height": 240,
+      "loop_s": 3.17,
+      "transparent": true,
+      "sets": [
+        "sleep",
+        "bye"
+      ],
+      "alt": "Coco the pink panther lying down, asleep, breathing slowly"
+    },
+    {
+      "id": "panther/hug",
+      "spinoul": "panther",
+      "name": "Coco",
+      "gesture": "hug",
+      "title": "Hug",
+      "url": "https://spinoul.polynite.io/gifs/panther/hug.gif",
+      "width": 162,
+      "height": 240,
+      "loop_s": 5.71,
+      "transparent": true,
+      "sets": [
+        "love",
+        "welcome",
+        "dm"
+      ],
+      "alt": "Coco the pink panther sitting, holds its paws to its chest in a hug"
+    },
+    {
+      "id": "panther/surprised",
+      "spinoul": "panther",
+      "name": "Coco",
+      "gesture": "surprised",
+      "title": "Surprised",
+      "url": "https://spinoul.polynite.io/gifs/panther/surprised.gif",
+      "width": 140,
+      "height": 240,
+      "loop_s": 3.71,
+      "transparent": true,
+      "sets": [
+        "surprise"
+      ],
+      "alt": "Coco the pink panther wide-eyed with surprise"
+    },
+    {
+      "id": "panther/dance",
+      "spinoul": "panther",
+      "name": "Coco",
+      "gesture": "dance",
+      "title": "Happy dance",
+      "url": "https://spinoul.polynite.io/gifs/panther/dance.gif",
+      "width": 314,
+      "height": 240,
+      "loop_s": 1.42,
+      "transparent": true,
+      "sets": [
+        "joy",
+        "welcome"
+      ],
+      "alt": "Coco the pink panther dancing, hips swaying"
+    },
+    {
+      "id": "panther/laugh",
+      "spinoul": "panther",
+      "name": "Coco",
+      "gesture": "laugh",
+      "title": "Laugh",
+      "url": "https://spinoul.polynite.io/gifs/panther/laugh.gif",
+      "width": 176,
+      "height": 240,
+      "loop_s": 1.67,
+      "transparent": true,
+      "sets": [
+        "laugh",
+        "joy"
+      ],
+      "alt": "Coco the pink panther giggling and bouncing"
+    },
+    {
+      "id": "panther/sad",
+      "spinoul": "panther",
+      "name": "Coco",
+      "gesture": "sad",
+      "title": "Sad",
+      "url": "https://spinoul.polynite.io/gifs/panther/sad.gif",
+      "width": 166,
+      "height": 240,
+      "loop_s": 3.25,
+      "transparent": true,
+      "sets": [
+        "sad",
+        "farewell"
+      ],
+      "alt": "Coco the pink panther sitting, head low, sad"
+    },
+    {
+      "id": "panther/play",
+      "spinoul": "panther",
+      "name": "Coco",
+      "gesture": "play",
+      "title": "Play",
+      "url": "https://spinoul.polynite.io/gifs/panther/play.gif",
+      "width": 138,
+      "height": 240,
+      "loop_s": 2.25,
+      "transparent": true,
+      "sets": [
+        "play",
+        "ban"
+      ],
+      "alt": "Coco the pink panther up on its hind legs, batting the air with its fore paws"
+    },
+    {
+      "id": "panther/curious",
+      "spinoul": "panther",
+      "name": "Coco",
+      "gesture": "curious",
+      "title": "Curious",
+      "url": "https://spinoul.polynite.io/gifs/panther/curious.gif",
+      "width": 156,
+      "height": 240,
+      "loop_s": 3.0,
+      "transparent": true,
+      "sets": [
+        "curious",
+        "dm"
+      ],
+      "alt": "Coco the pink panther tilting its head one way then the other"
     },
     {
       "id": "tiger/salute",
@@ -59,7 +293,13 @@
       "width": 160,
       "height": 240,
       "loop_s": 1.5,
-      "transparent": true
+      "transparent": true,
+      "sets": [
+        "welcome",
+        "hello",
+        "dm"
+      ],
+      "alt": "The tiger Spinoul up on its hind legs, waving hello with one paw"
     },
     {
       "id": "tiger/salute-rise",
@@ -71,7 +311,12 @@
       "width": 154,
       "height": 240,
       "loop_s": 5.67,
-      "transparent": true
+      "transparent": true,
+      "sets": [
+        "welcome",
+        "hello"
+      ],
+      "alt": "The tiger Spinoul rises on its hind legs, waves hello twice and comes back down on all fours"
     },
     {
       "id": "tiger/sit-salute",
@@ -83,7 +328,13 @@
       "width": 178,
       "height": 240,
       "loop_s": 1.5,
-      "transparent": true
+      "transparent": true,
+      "sets": [
+        "welcome",
+        "hello",
+        "dm"
+      ],
+      "alt": "The tiger Spinoul sitting, waving hello with one paw by its cheek"
     },
     {
       "id": "tiger/sit-salute-raise",
@@ -95,7 +346,166 @@
       "width": 174,
       "height": 240,
       "loop_s": 5.62,
-      "transparent": true
+      "transparent": true,
+      "sets": [
+        "welcome",
+        "hello",
+        "dm"
+      ],
+      "alt": "The tiger Spinoul sitting, raises a paw to wave hello and puts it back down"
+    },
+    {
+      "id": "tiger/bye",
+      "spinoul": "tiger",
+      "name": "Tiger",
+      "gesture": "bye",
+      "title": "Bye",
+      "url": "https://spinoul.polynite.io/gifs/tiger/bye.gif",
+      "width": 160,
+      "height": 240,
+      "loop_s": 1.5,
+      "transparent": true,
+      "sets": [
+        "farewell",
+        "bye"
+      ],
+      "alt": "The tiger Spinoul waving goodbye with a soft smile"
+    },
+    {
+      "id": "tiger/sleep",
+      "spinoul": "tiger",
+      "name": "Tiger",
+      "gesture": "sleep",
+      "title": "Sleep",
+      "url": "https://spinoul.polynite.io/gifs/tiger/sleep.gif",
+      "width": 204,
+      "height": 240,
+      "loop_s": 3.21,
+      "transparent": true,
+      "sets": [
+        "sleep",
+        "bye"
+      ],
+      "alt": "The tiger Spinoul lying down, asleep, breathing slowly"
+    },
+    {
+      "id": "tiger/hug",
+      "spinoul": "tiger",
+      "name": "Tiger",
+      "gesture": "hug",
+      "title": "Hug",
+      "url": "https://spinoul.polynite.io/gifs/tiger/hug.gif",
+      "width": 166,
+      "height": 240,
+      "loop_s": 5.71,
+      "transparent": true,
+      "sets": [
+        "love",
+        "welcome",
+        "dm"
+      ],
+      "alt": "The tiger Spinoul sitting, holds its paws to its chest in a hug"
+    },
+    {
+      "id": "tiger/surprised",
+      "spinoul": "tiger",
+      "name": "Tiger",
+      "gesture": "surprised",
+      "title": "Surprised",
+      "url": "https://spinoul.polynite.io/gifs/tiger/surprised.gif",
+      "width": 158,
+      "height": 240,
+      "loop_s": 4.21,
+      "transparent": true,
+      "sets": [
+        "surprise"
+      ],
+      "alt": "The tiger Spinoul wide-eyed with surprise"
+    },
+    {
+      "id": "tiger/dance",
+      "spinoul": "tiger",
+      "name": "Tiger",
+      "gesture": "dance",
+      "title": "Happy dance",
+      "url": "https://spinoul.polynite.io/gifs/tiger/dance.gif",
+      "width": 314,
+      "height": 240,
+      "loop_s": 1.42,
+      "transparent": true,
+      "sets": [
+        "joy",
+        "welcome"
+      ],
+      "alt": "The tiger Spinoul dancing, hips swaying"
+    },
+    {
+      "id": "tiger/laugh",
+      "spinoul": "tiger",
+      "name": "Tiger",
+      "gesture": "laugh",
+      "title": "Laugh",
+      "url": "https://spinoul.polynite.io/gifs/tiger/laugh.gif",
+      "width": 180,
+      "height": 240,
+      "loop_s": 1.67,
+      "transparent": true,
+      "sets": [
+        "laugh",
+        "joy"
+      ],
+      "alt": "The tiger Spinoul giggling and bouncing"
+    },
+    {
+      "id": "tiger/sad",
+      "spinoul": "tiger",
+      "name": "Tiger",
+      "gesture": "sad",
+      "title": "Sad",
+      "url": "https://spinoul.polynite.io/gifs/tiger/sad.gif",
+      "width": 174,
+      "height": 240,
+      "loop_s": 3.17,
+      "transparent": true,
+      "sets": [
+        "sad",
+        "farewell"
+      ],
+      "alt": "The tiger Spinoul sitting, head low, sad"
+    },
+    {
+      "id": "tiger/play",
+      "spinoul": "tiger",
+      "name": "Tiger",
+      "gesture": "play",
+      "title": "Play",
+      "url": "https://spinoul.polynite.io/gifs/tiger/play.gif",
+      "width": 142,
+      "height": 240,
+      "loop_s": 2.25,
+      "transparent": true,
+      "sets": [
+        "play",
+        "ban"
+      ],
+      "alt": "The tiger Spinoul up on its hind legs, batting the air with its fore paws"
+    },
+    {
+      "id": "tiger/curious",
+      "spinoul": "tiger",
+      "name": "Tiger",
+      "gesture": "curious",
+      "title": "Curious",
+      "url": "https://spinoul.polynite.io/gifs/tiger/curious.gif",
+      "width": 162,
+      "height": 240,
+      "loop_s": 3.0,
+      "transparent": true,
+      "sets": [
+        "curious",
+        "dm"
+      ],
+      "alt": "The tiger Spinoul tilting its head one way then the other"
     },
     {
       "id": "wolf/salute",
@@ -107,7 +517,13 @@
       "width": 144,
       "height": 240,
       "loop_s": 1.5,
-      "transparent": true
+      "transparent": true,
+      "sets": [
+        "welcome",
+        "hello",
+        "dm"
+      ],
+      "alt": "The wolf Spinoul up on its hind legs, waving hello with one paw"
     },
     {
       "id": "wolf/salute-rise",
@@ -119,7 +535,12 @@
       "width": 136,
       "height": 240,
       "loop_s": 5.67,
-      "transparent": true
+      "transparent": true,
+      "sets": [
+        "welcome",
+        "hello"
+      ],
+      "alt": "The wolf Spinoul rises on its hind legs, waves hello twice and comes back down on all fours"
     },
     {
       "id": "wolf/sit-salute",
@@ -131,7 +552,13 @@
       "width": 150,
       "height": 240,
       "loop_s": 1.5,
-      "transparent": true
+      "transparent": true,
+      "sets": [
+        "welcome",
+        "hello",
+        "dm"
+      ],
+      "alt": "The wolf Spinoul sitting, waving hello with one paw by its cheek"
     },
     {
       "id": "wolf/sit-salute-raise",
@@ -143,7 +570,166 @@
       "width": 146,
       "height": 240,
       "loop_s": 5.46,
-      "transparent": true
+      "transparent": true,
+      "sets": [
+        "welcome",
+        "hello",
+        "dm"
+      ],
+      "alt": "The wolf Spinoul sitting, raises a paw to wave hello and puts it back down"
+    },
+    {
+      "id": "wolf/bye",
+      "spinoul": "wolf",
+      "name": "Wolf",
+      "gesture": "bye",
+      "title": "Bye",
+      "url": "https://spinoul.polynite.io/gifs/wolf/bye.gif",
+      "width": 140,
+      "height": 240,
+      "loop_s": 1.5,
+      "transparent": true,
+      "sets": [
+        "farewell",
+        "bye"
+      ],
+      "alt": "The wolf Spinoul waving goodbye with a soft smile"
+    },
+    {
+      "id": "wolf/sleep",
+      "spinoul": "wolf",
+      "name": "Wolf",
+      "gesture": "sleep",
+      "title": "Sleep",
+      "url": "https://spinoul.polynite.io/gifs/wolf/sleep.gif",
+      "width": 176,
+      "height": 240,
+      "loop_s": 6.37,
+      "transparent": true,
+      "sets": [
+        "sleep",
+        "bye"
+      ],
+      "alt": "The wolf Spinoul lying down, asleep, breathing slowly"
+    },
+    {
+      "id": "wolf/hug",
+      "spinoul": "wolf",
+      "name": "Wolf",
+      "gesture": "hug",
+      "title": "Hug",
+      "url": "https://spinoul.polynite.io/gifs/wolf/hug.gif",
+      "width": 160,
+      "height": 240,
+      "loop_s": 5.67,
+      "transparent": true,
+      "sets": [
+        "love",
+        "welcome",
+        "dm"
+      ],
+      "alt": "The wolf Spinoul sitting, holds its paws to its chest in a hug"
+    },
+    {
+      "id": "wolf/surprised",
+      "spinoul": "wolf",
+      "name": "Wolf",
+      "gesture": "surprised",
+      "title": "Surprised",
+      "url": "https://spinoul.polynite.io/gifs/wolf/surprised.gif",
+      "width": 128,
+      "height": 240,
+      "loop_s": 4.29,
+      "transparent": true,
+      "sets": [
+        "surprise"
+      ],
+      "alt": "The wolf Spinoul wide-eyed with surprise"
+    },
+    {
+      "id": "wolf/dance",
+      "spinoul": "wolf",
+      "name": "Wolf",
+      "gesture": "dance",
+      "title": "Happy dance",
+      "url": "https://spinoul.polynite.io/gifs/wolf/dance.gif",
+      "width": 216,
+      "height": 240,
+      "loop_s": 2.87,
+      "transparent": true,
+      "sets": [
+        "joy",
+        "welcome"
+      ],
+      "alt": "The wolf Spinoul dancing, hips swaying"
+    },
+    {
+      "id": "wolf/laugh",
+      "spinoul": "wolf",
+      "name": "Wolf",
+      "gesture": "laugh",
+      "title": "Laugh",
+      "url": "https://spinoul.polynite.io/gifs/wolf/laugh.gif",
+      "width": 148,
+      "height": 240,
+      "loop_s": 1.67,
+      "transparent": true,
+      "sets": [
+        "laugh",
+        "joy"
+      ],
+      "alt": "The wolf Spinoul giggling and bouncing"
+    },
+    {
+      "id": "wolf/sad",
+      "spinoul": "wolf",
+      "name": "Wolf",
+      "gesture": "sad",
+      "title": "Sad",
+      "url": "https://spinoul.polynite.io/gifs/wolf/sad.gif",
+      "width": 152,
+      "height": 240,
+      "loop_s": 6.37,
+      "transparent": true,
+      "sets": [
+        "sad",
+        "farewell"
+      ],
+      "alt": "The wolf Spinoul sitting, head low, sad"
+    },
+    {
+      "id": "wolf/play",
+      "spinoul": "wolf",
+      "name": "Wolf",
+      "gesture": "play",
+      "title": "Play",
+      "url": "https://spinoul.polynite.io/gifs/wolf/play.gif",
+      "width": 126,
+      "height": 240,
+      "loop_s": 2.25,
+      "transparent": true,
+      "sets": [
+        "play",
+        "ban"
+      ],
+      "alt": "The wolf Spinoul up on its hind legs, batting the air with its fore paws"
+    },
+    {
+      "id": "wolf/curious",
+      "spinoul": "wolf",
+      "name": "Wolf",
+      "gesture": "curious",
+      "title": "Curious",
+      "url": "https://spinoul.polynite.io/gifs/wolf/curious.gif",
+      "width": 154,
+      "height": 240,
+      "loop_s": 3.0,
+      "transparent": true,
+      "sets": [
+        "curious",
+        "dm"
+      ],
+      "alt": "The wolf Spinoul tilting its head one way then the other"
     },
     {
       "id": "rat/salute",
@@ -155,7 +741,13 @@
       "width": 152,
       "height": 240,
       "loop_s": 1.5,
-      "transparent": true
+      "transparent": true,
+      "sets": [
+        "welcome",
+        "hello",
+        "dm"
+      ],
+      "alt": "The rat Spinoul up on its hind legs, waving hello with one paw"
     },
     {
       "id": "rat/salute-rise",
@@ -167,7 +759,12 @@
       "width": 146,
       "height": 240,
       "loop_s": 5.67,
-      "transparent": true
+      "transparent": true,
+      "sets": [
+        "welcome",
+        "hello"
+      ],
+      "alt": "The rat Spinoul rises on its hind legs, waves hello twice and comes back down on all fours"
     },
     {
       "id": "rat/sit-salute",
@@ -176,10 +773,16 @@
       "gesture": "sit-salute",
       "title": "Seated salute",
       "url": "https://spinoul.polynite.io/gifs/rat/sit-salute.gif",
-      "width": 200,
+      "width": 198,
       "height": 240,
       "loop_s": 1.5,
-      "transparent": true
+      "transparent": true,
+      "sets": [
+        "welcome",
+        "hello",
+        "dm"
+      ],
+      "alt": "The rat Spinoul sitting, waving hello with one paw by its cheek"
     },
     {
       "id": "rat/sit-salute-raise",
@@ -191,7 +794,166 @@
       "width": 202,
       "height": 240,
       "loop_s": 6.54,
-      "transparent": true
+      "transparent": true,
+      "sets": [
+        "welcome",
+        "hello",
+        "dm"
+      ],
+      "alt": "The rat Spinoul sitting, raises a paw to wave hello and puts it back down"
+    },
+    {
+      "id": "rat/bye",
+      "spinoul": "rat",
+      "name": "Rat",
+      "gesture": "bye",
+      "title": "Bye",
+      "url": "https://spinoul.polynite.io/gifs/rat/bye.gif",
+      "width": 150,
+      "height": 240,
+      "loop_s": 1.5,
+      "transparent": true,
+      "sets": [
+        "farewell",
+        "bye"
+      ],
+      "alt": "The rat Spinoul waving goodbye with a soft smile"
+    },
+    {
+      "id": "rat/sleep",
+      "spinoul": "rat",
+      "name": "Rat",
+      "gesture": "sleep",
+      "title": "Sleep",
+      "url": "https://spinoul.polynite.io/gifs/rat/sleep.gif",
+      "width": 242,
+      "height": 234,
+      "loop_s": 6.37,
+      "transparent": true,
+      "sets": [
+        "sleep",
+        "bye"
+      ],
+      "alt": "The rat Spinoul lying down, asleep, breathing slowly"
+    },
+    {
+      "id": "rat/hug",
+      "spinoul": "rat",
+      "name": "Rat",
+      "gesture": "hug",
+      "title": "Hug",
+      "url": "https://spinoul.polynite.io/gifs/rat/hug.gif",
+      "width": 164,
+      "height": 240,
+      "loop_s": 5.08,
+      "transparent": true,
+      "sets": [
+        "love",
+        "welcome",
+        "dm"
+      ],
+      "alt": "The rat Spinoul sitting, holds its paws to its chest in a hug"
+    },
+    {
+      "id": "rat/surprised",
+      "spinoul": "rat",
+      "name": "Rat",
+      "gesture": "surprised",
+      "title": "Surprised",
+      "url": "https://spinoul.polynite.io/gifs/rat/surprised.gif",
+      "width": 194,
+      "height": 240,
+      "loop_s": 3.67,
+      "transparent": true,
+      "sets": [
+        "surprise"
+      ],
+      "alt": "The rat Spinoul wide-eyed with surprise"
+    },
+    {
+      "id": "rat/dance",
+      "spinoul": "rat",
+      "name": "Rat",
+      "gesture": "dance",
+      "title": "Happy dance",
+      "url": "https://spinoul.polynite.io/gifs/rat/dance.gif",
+      "width": 280,
+      "height": 240,
+      "loop_s": 1.42,
+      "transparent": true,
+      "sets": [
+        "joy",
+        "welcome"
+      ],
+      "alt": "The rat Spinoul dancing, hips swaying"
+    },
+    {
+      "id": "rat/laugh",
+      "spinoul": "rat",
+      "name": "Rat",
+      "gesture": "laugh",
+      "title": "Laugh",
+      "url": "https://spinoul.polynite.io/gifs/rat/laugh.gif",
+      "width": 186,
+      "height": 240,
+      "loop_s": 1.67,
+      "transparent": true,
+      "sets": [
+        "laugh",
+        "joy"
+      ],
+      "alt": "The rat Spinoul giggling and bouncing"
+    },
+    {
+      "id": "rat/sad",
+      "spinoul": "rat",
+      "name": "Rat",
+      "gesture": "sad",
+      "title": "Sad",
+      "url": "https://spinoul.polynite.io/gifs/rat/sad.gif",
+      "width": 206,
+      "height": 240,
+      "loop_s": 6.37,
+      "transparent": true,
+      "sets": [
+        "sad",
+        "farewell"
+      ],
+      "alt": "The rat Spinoul sitting, head low, sad"
+    },
+    {
+      "id": "rat/play",
+      "spinoul": "rat",
+      "name": "Rat",
+      "gesture": "play",
+      "title": "Play",
+      "url": "https://spinoul.polynite.io/gifs/rat/play.gif",
+      "width": 142,
+      "height": 240,
+      "loop_s": 2.25,
+      "transparent": true,
+      "sets": [
+        "play",
+        "ban"
+      ],
+      "alt": "The rat Spinoul up on its hind legs, batting the air with its fore paws"
+    },
+    {
+      "id": "rat/curious",
+      "spinoul": "rat",
+      "name": "Rat",
+      "gesture": "curious",
+      "title": "Curious",
+      "url": "https://spinoul.polynite.io/gifs/rat/curious.gif",
+      "width": 206,
+      "height": 240,
+      "loop_s": 3.0,
+      "transparent": true,
+      "sets": [
+        "curious",
+        "dm"
+      ],
+      "alt": "The rat Spinoul tilting its head one way then the other"
     }
   ]
 }

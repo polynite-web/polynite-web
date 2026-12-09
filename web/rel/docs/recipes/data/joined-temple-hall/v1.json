@@ -43,7 +43,9 @@
   ],
   "id": "joined-temple-hall",
   "title": "A temple hall that holds together.",
+  "seo_title": "Procedural 3D temple hall with joined roofs",
   "summary": "Curved joined roofs, true openings, shared columns, repeated brackets and gold ridges. Adjust proportions without reconstructing the temple by hand.",
+  "seo_description": "A 3D temple hall with curved joined roofs, true openings, shared columns, repeated brackets and gold ridges. Change its proportions without rebuilding by hand.",
   "instances": [
     "hall"
   ],

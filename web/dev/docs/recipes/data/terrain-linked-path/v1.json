@@ -2,9 +2,11 @@
   "id": "terrain-linked-path",
   "version": 1,
   "title": "A path that meets the ground",
+  "seo_title": "3D stone path that follows the terrain",
   "category": "Architecture",
   "level": "Build on it",
   "summary": "An editable stone path follows sampled ground and smoothly joins raised construction anchors. Change its bend, width or landing height without replacing its recipe.",
+  "seo_description": "An editable 3D stone path follows sampled ground and joins raised landings smoothly. Change its bend, width or landing height without rebuilding the recipe.",
   "operators": [
     "spatial",
     "context",

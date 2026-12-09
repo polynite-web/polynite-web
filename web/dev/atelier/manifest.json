@@ -786,6 +786,31 @@
       "video": "media/d11-long-battle-20261124a.mp4",
       "poster": "media/d11-long-battle-20261124a.jpg",
       "scene": "media/d11-long-battle-20261124a.scene"
+    },
+    {
+      "id": "lion-sawa-duet-20261209-portrait",
+      "title": "Sawa Sawa : le duo des lionceaux (9:16)",
+      "summary": [
+        "Un lion et une lionne chantent Sawa Sawa en duo dans le ruisseau, en un seul plan : ils sautent dans l'eau (grand splash), le lion fait des cercles de la patte sur « come along », se retourne et file à gauche, la lionne le suit en courbe en le regardant, puis l'oiseau de fin.",
+        "Chanson 2, version courte (prise G78). Master 4K 60 i/s, son à -23 LUFS, publié en 1080p60. La version longue suivra."
+      ],
+      "note": "Affiche extraite du master 4K à 25,7 s (« come along »).",
+      "collection": "creatures",
+      "captured_at": "2026-12-09T12:20:00-05:00",
+      "published_at": "",
+      "revision": "moteur 32d04e1be",
+      "reference": false,
+      "framing": "native",
+      "scene_name": "lion",
+      "format": "portrait",
+      "width": 1080,
+      "height": 1920,
+      "duration": 32.58,
+      "bytes": 19544252,
+      "sha256": "b7556a225e1c8b07653d5b3b9d19af86fd709dd658e8104adc18e9170be5cd09",
+      "video": "media/lion-sawa-duet-20261209-portrait.mp4",
+      "poster": "media/lion-sawa-duet-20261209-portrait.jpg",
+      "scene": "media/lion-sawa-duet-20261209.scene"
     }
   ]
 }

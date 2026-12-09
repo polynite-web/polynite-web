@@ -2,9 +2,11 @@
   "id": "footprint-placement",
   "version": 1,
   "title": "Give every object room",
+  "seo_title": "Automatic 3D object placement with clearance",
   "category": "Architecture",
   "level": "Build on it",
   "summary": "An object moves to the first free candidate when a neighbouring construction grows. Named reservations, complete-object radius and clearance remain editable recipe data.",
+  "seo_description": "When a neighbouring construction grows, an object moves to the first free spot. Procedural 3D placement with named reservations and editable clearance.",
   "operators": [
     "footprint",
     "spatial",

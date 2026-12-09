@@ -180,7 +180,9 @@
       ],
       "id": "handle-temple-garden",
       "title": "A garden you can shape.",
+      "seo_title": "Reshape a 3D temple with on-model handles",
       "summary": "Recipe-authored gold handles reshape a connected temple and gallery. Move a source, retain its doorway and roof links, and save your own edition.",
+      "seo_description": "Gold handles authored in the recipe reshape a connected 3D temple and gallery. Move one, keep its doorway and roof links, and save your own edition.",
       "version": 1,
       "collection": "architecture-handles",
       "variants": [
@@ -326,7 +328,9 @@
       ],
       "id": "entry-temple-garden",
       "title": "A Japanese garden, joined at the door.",
+      "seo_title": "Japanese temple garden in 3D, joined at the door",
       "summary": "The hall, its gallery and the garden stay editable. A real doorway controls their connection, while the linked roofs and access steps adapt.",
+      "seo_description": "A 3D Japanese temple garden: hall, gallery and garden stay editable while a real doorway drives their connection, and linked roofs and access steps adapt.",
       "version": 1,
       "collection": "entry-connections",
       "variants": [
@@ -465,7 +469,9 @@
       ],
       "id": "entry-temple-gallery",
       "title": "A temple with a way through.",
+      "seo_title": "3D temple gallery joined at a real doorway",
       "summary": "Connect an independent gallery to a real exported doorway. Preview a compatible port, align its threshold and keep both recipes editable.",
+      "seo_description": "A covered gallery connects to a 3D temple's exported doorway: a compatible port is previewed, the threshold aligned, and both procedural recipes stay editable.",
       "version": 1,
       "collection": "entry-connections",
       "variants": [
@@ -602,7 +608,9 @@
       ],
       "id": "entry-roof-workshop",
       "title": "An entrance that really connects.",
+      "seo_title": "Connect two 3D buildings through a real doorway",
       "summary": "Connect an independent gallery to a real exported doorway. Preview a compatible port, align its threshold and keep both recipes editable.",
+      "seo_description": "Connect an independent gallery to a building's real exported doorway in 3D: preview a compatible port, align the threshold and keep both recipes editable.",
       "version": 1,
       "collection": "entry-connections",
       "variants": [
@@ -736,7 +744,9 @@
       ],
       "id": "linked-temple-garden",
       "title": "A garden where buildings meet.",
+      "seo_title": "3D temple garden of linked procedural buildings",
       "summary": "The temple, its adapting gallery, pagoda and planting remain independent recipes. Source edits propagate through roof and doorway links.",
+      "seo_description": "Temple, adapting gallery, pagoda and planting stay independent 3D recipes; source edits propagate through roof and doorway links. Open the scene and try it.",
       "version": 1,
       "collection": "connected-assemblies",
       "variants": [
@@ -864,7 +874,9 @@
       ],
       "id": "linked-temple-gallery",
       "title": "A temple with room to grow.",
+      "seo_title": "3D temple and gallery linked by a roof junction",
       "summary": "A detailed hall and an independent covered gallery share an explicit roof junction, a real doorway and editable proportions.",
+      "seo_description": "A detailed 3D temple hall and an independent covered gallery share a roof junction, a real doorway and editable proportions. Procedural, open and editable.",
       "version": 1,
       "collection": "connected-assemblies",
       "variants": [
@@ -989,7 +1001,9 @@
       ],
       "id": "linked-roof-workshop",
       "title": "Two assemblies. One meeting point.",
+      "seo_title": "Two 3D buildings linked at a shared roof",
       "summary": "A separate gallery meets a named roof port. Change the hall and its neighbour follows without merging their recipes.",
+      "seo_description": "A separate gallery meets a named roof port: change the hall and its 3D neighbour follows, without merging their procedural recipes. Open and edit in Polynite.",
       "version": 1,
       "collection": "connected-assemblies",
       "variants": [
@@ -1101,7 +1115,9 @@
       ],
       "id": "joined-temple-garden",
       "title": "A temple courtyard, composed.",
+      "seo_title": "3D temple courtyard: hall, pagoda and lotus pond",
       "summary": "Combine the joined hall with a nested pagoda, shared garden lanterns, a pond and a lotus. Building tools stay generic; the complete scene is a recipe composition.",
+      "seo_description": "A joined temple hall, a nested pagoda, garden lanterns, a pond and a lotus, composed in 3D from generic building tools. Open the scene and edit any recipe.",
       "instances": [
         "hall",
         "tower",
@@ -1246,7 +1262,9 @@
       ],
       "id": "joined-temple-hall",
       "title": "A temple hall that holds together.",
+      "seo_title": "Procedural 3D temple hall with joined roofs",
       "summary": "Curved joined roofs, true openings, shared columns, repeated brackets and gold ridges. Adjust proportions without reconstructing the temple by hand.",
+      "seo_description": "A 3D temple hall with curved joined roofs, true openings, shared columns, repeated brackets and gold ridges. Change its proportions without rebuilding by hand.",
       "instances": [
         "hall"
       ],
@@ -1377,7 +1395,9 @@
       ],
       "id": "joined-roof-workshop",
       "title": "One roof. Real openings.",
+      "seo_title": "Procedural 3D roof joining two building wings",
       "summary": "Two intersecting wings become one upper roof envelope. A mitered wall chain follows the underside; doors and windows remain real voids.",
+      "seo_description": "Two intersecting wings become one 3D roof; a mitered wall chain follows the underside while doors and windows stay real openings. Edit the procedural recipe.",
       "instances": [
         "hall"
       ],
@@ -1535,7 +1555,9 @@
     {
       "id": "nested-temple",
       "title": "A temple, built from shared parts.",
+      "seo_title": "Procedural 3D pagoda built from nested parts",
       "summary": "Compose brackets into frontages, frontages into storeys, and storeys into a tapered pagoda. Curved hipped roofs, visible ribs, lattice panels and gilt fittings remain editable recipe data.",
+      "seo_description": "Brackets become frontages, frontages become storeys, storeys a tapered 3D pagoda with curved hipped roofs and lattice panels. Every part stays editable.",
       "category": "Procedural workshop",
       "level": "Advanced",
       "operators": [
@@ -1637,7 +1659,9 @@
     {
       "id": "modular-facade",
       "title": "A facade from reusable parts.",
+      "seo_title": "Modular 3D building facade from reusable parts",
       "summary": "Compose pilasters, window frames, sills and floor bands from shared profiles and primitive prototypes.",
+      "seo_description": "Compose pilasters, window frames, sills and floor bands into a 3D building facade from shared profiles and primitives, as one editable procedural recipe.",
       "category": "Procedural workshop",
       "level": "Compose & explore",
       "operators": [
@@ -1753,7 +1777,9 @@
     {
       "id": "swept-arcade",
       "title": "One curve. A whole arcade.",
+      "seo_title": "Procedural 3D arcade swept from a single curve",
       "summary": "Sweep a tapered section along an authored arch and repeat the ribs into a cedar passage.",
+      "seo_description": "Sweep a tapered section along an arch and repeat the ribs into a cedar passage: a procedural 3D arcade from one curve. Open the scene and edit the recipe.",
       "category": "Procedural workshop",
       "level": "Compose & explore",
       "operators": [
@@ -1872,7 +1898,9 @@
     {
       "id": "profile-studio",
       "title": "Draw a profile. Share the shape.",
+      "seo_title": "Procedural 3D vases from one editable profile",
       "summary": "Turn an editable width profile into glazed vessels and repeat them on stone plinths.",
+      "seo_description": "Draw an editable width profile and turn it into glazed 3D vessels, repeated on stone plinths. A procedural recipe to watch, open in Polynite and reshape.",
       "category": "Procedural workshop",
       "level": "Compose & explore",
       "operators": [
@@ -1989,7 +2017,9 @@
     {
       "id": "japanese-garden",
       "title": "The garden of five quiet moments",
+      "seo_title": "Japanese garden in 3D, built step by step",
       "summary": "A low tea pavilion with entrance steps, a bridge across the pond and clear connected garden paths.",
+      "seo_description": "A Japanese garden in 3D: a low tea pavilion, entrance steps, a bridge across the pond and connected paths, built step by step from editable procedural recipes.",
       "category": "Japanese gardens",
       "level": "Compose & explore",
       "operators": [
@@ -2246,7 +2276,9 @@
     {
       "id": "japanese-lotus",
       "title": "The lotus pond awakens",
+      "seo_title": "Animated 3D lotus pond, built step by step",
       "summary": "Pink, gold and lilac lotus flowers open above a small jade pond.",
+      "seo_description": "Pink, gold and lilac lotus flowers open above a small jade pond: an animated 3D scene built from editable procedural recipes. Open it and grow your own.",
       "category": "Japanese gardens",
       "level": "Compose & explore",
       "operators": [
@@ -2351,7 +2383,9 @@
     {
       "id": "japanese-passage",
       "title": "Leave a way through",
+      "seo_title": "Japanese garden path and fence in procedural 3D",
       "summary": "A cedar boundary makes room for a path as it moves and widens.",
+      "seo_description": "A cedar Japanese garden boundary makes room for a stone path as it moves and widens. A procedural 3D recipe you can open, play and edit in Polynite.",
       "category": "Japanese gardens",
       "level": "Compose & explore",
       "operators": [
@@ -2455,7 +2489,9 @@
     {
       "id": "japanese-bridge",
       "title": "A bridge between two shores",
+      "seo_title": "Japanese arched bridge in 3D, procedural recipe",
       "summary": "An arched vermilion footbridge whose deck and rails follow two movable banks.",
+      "seo_description": "An arched vermilion Japanese footbridge in 3D whose deck and rails follow two movable banks. Watch the film, open the scene and edit the procedural recipe.",
       "category": "Japanese gardens",
       "level": "Compose & explore",
       "operators": [
@@ -2559,7 +2595,9 @@
     {
       "id": "japanese-pavilion",
       "title": "A tea house on the hillside",
+      "seo_title": "Japanese tea house in 3D on a sloped island",
       "summary": "A cedar pavilion and jade roof, with four feet that follow a sloped stone island.",
+      "seo_description": "A cedar Japanese tea house with a jade roof, built in 3D from a procedural recipe; its four feet follow a sloped stone island. Open it and make your own.",
       "category": "Japanese gardens",
       "level": "Compose & explore",
       "operators": [
@@ -2749,9 +2787,11 @@
     {
       "id": "terrain-pavilion",
       "title": "A pavilion that finds its footing",
+      "seo_title": "3D pavilion on a slope: level deck, fitted feet",
       "category": "Landscapes that adapt",
       "level": "Build on it",
       "summary": "Sample four support heights, keep the deck level and fit each foot to the slope.",
+      "seo_description": "A procedural 3D pavilion samples four ground heights, keeps its deck level and fits each foot to the slope. Watch the film, then edit the recipe in Polynite.",
       "operators": [
         "spatial",
         "context",
@@ -2830,9 +2870,11 @@
     {
       "id": "flowers-in-motion",
       "title": "A garden made from shared tools",
+      "seo_title": "Animated 3D flowers from one procedural toolkit",
       "category": "Procedural workshop",
       "level": "Start here",
       "summary": "Compose petals, leaves and a folded lip from shared surfaces, then animate their opening.",
+      "seo_description": "Build a lotus, a daisy and an orchid in 3D from shared procedural surfaces, then animate them opening. Watch the film, open the scene and edit the recipe.",
       "operators": [
         "surface",
         "primitive",
@@ -2909,9 +2951,11 @@
       "id": "terrain-linked-path",
       "version": 1,
       "title": "A path that meets the ground",
+      "seo_title": "3D stone path that follows the terrain",
       "category": "Landscapes that adapt",
       "level": "Build on it",
       "summary": "An editable stone path follows sampled ground and smoothly joins raised construction anchors. Change its bend, width or landing height without replacing its recipe.",
+      "seo_description": "An editable 3D stone path follows sampled ground and joins raised landings smoothly. Change its bend, width or landing height without rebuilding the recipe.",
       "operators": [
         "spatial",
         "context",
@@ -3014,9 +3058,11 @@
       "id": "terrain-linked-bridge",
       "version": 1,
       "title": "A bridge between living shores",
+      "seo_title": "Terrain-fitted 3D arched bridge, procedural",
       "category": "Landscapes that adapt",
       "level": "Build on it",
       "summary": "An editable arched bridge follows two construction anchors and clears sampled terrain. Deck, rails and feet share one profile; the same operators can compose a different crossing.",
+      "seo_description": "A procedural 3D arched bridge follows two anchors and clears the terrain; deck, rails and feet share one profile. Open the scene and compose your own crossing.",
       "operators": [
         "spatial",
         "context",
@@ -3119,9 +3165,11 @@
       "id": "terrain-linked-garden",
       "version": 1,
       "title": "A Japanese garden, connected",
+      "seo_title": "Japanese garden in 3D that adapts to terrain",
       "category": "Landscapes that adapt",
       "level": "Build on it",
       "summary": "A connected Japanese garden: pavilion, curved approach, terrain-fitted bridge, landings and planting share explicit construction anchors. Change the land or a landing and the connections adapt.",
+      "seo_description": "A connected 3D Japanese garden: pavilion, curved approach, terrain-fitted bridge, landings and planting share anchors. Change the land and the links adapt.",
       "operators": [
         "spatial",
         "context",
@@ -3260,9 +3308,11 @@
       "id": "footprint-placement",
       "version": 1,
       "title": "Give every object room",
+      "seo_title": "Automatic 3D object placement with clearance",
       "category": "Landscapes that adapt",
       "level": "Build on it",
       "summary": "An object moves to the first free candidate when a neighbouring construction grows. Named reservations, complete-object radius and clearance remain editable recipe data.",
+      "seo_description": "When a neighbouring construction grows, an object moves to the first free spot. Procedural 3D placement with named reservations and editable clearance.",
       "operators": [
         "footprint",
         "spatial",
@@ -3365,9 +3415,11 @@
       "id": "clearance-japanese-garden",
       "version": 1,
       "title": "A Japanese garden with room to grow",
+      "seo_title": "Japanese garden in 3D with automatic placement",
       "category": "Landscapes that adapt",
       "level": "Build on it",
       "summary": "A pavilion, connected paths and planting share explicit roof, passage and pond reservations. Growing the pavilion repositions a lantern; pair constraints keep the placed objects apart.",
+      "seo_description": "A 3D Japanese garden where roof, passage and pond reservations keep objects apart: grow the pavilion and a lantern finds a new place. An editable recipe.",
       "operators": [
         "footprint",
         "spatial",
@@ -3677,6 +3729,40 @@
       "url": "https://explore.polynite.io/showcase/#wolf-pack-glade-wide",
       "open": "https://polynite.io/showcase/view?id=wolf-pack-glade-wide",
       "scene": "https://polynite.io/showcase/data/wolf-pack-glade-wide-v1.scene"
+    },
+    {
+      "id": "lion-sawa-duet",
+      "atelier": "lion-sawa-duet-20261209-portrait",
+      "title": "Sawa Sawa: the lion cubs' duet",
+      "category": "The Singing Lions",
+      "environment": "Jungle stream",
+      "summary": "One take, 9:16. Two lion cubs sing Sawa Sawa together in a jungle stream: they leap in with a big splash, he circles his paws to say \"come along\", then turns and runs off and she follows him on a curve, eyes on him. Their voices, faces and every step are the engine's own. The long version is coming soon.",
+      "prompt": "Make two lion cubs sing a duet in Polynite through MCP. Open the linked scene: the lion and the lioness are living bodies the engine walks, leaps and splashes through the water itself, and they sing with their own synthetic voices, their mouths and faces following the words. The song, its notes and its dance steps are the scene's: scene.cinematic {command:'films'} lists the films, and {command:'record', format:'portrait'} records this one.",
+      "tags": [
+        "Creatures",
+        "Lions",
+        "Singing",
+        "Duet",
+        "Water",
+        "One take",
+        "MCP",
+        "Editable"
+      ],
+      "version": 1,
+      "layout": "portrait",
+      "kind": "showcase",
+      "capabilities": [],
+      "compatibility": {
+        "browser": "not_verified"
+      },
+      "scene_sha256": "67fdf87a052c5d5af6a4191e89d5277f7000c692ca1ab9ba04012407cb949fa2",
+      "media": {
+        "video": "https://polynite.io/atelier/media/lion-sawa-duet-20261209-portrait.mp4",
+        "poster": "https://polynite.io/atelier/media/lion-sawa-duet-20261209-portrait.jpg"
+      },
+      "url": "https://explore.polynite.io/showcase/#lion-sawa-duet",
+      "open": "https://polynite.io/showcase/view?id=lion-sawa-duet",
+      "scene": "https://polynite.io/showcase/data/lion-sawa-duet-v1.scene"
     }
   ]
 }

@@ -165,5 +165,32 @@
     ]
    }
   }
- ]
+ ],
+ "body": {
+  "motion": "dynamic",
+  "mass": 0.3,
+  "friction": 0.6,
+  "restitution": 0.2
+ },
+ "break": {
+  "into": [
+   "shard",
+   "shard2",
+   "shard3",
+   "drop",
+   "cork",
+   "shard",
+   "drop",
+   "shard2",
+   "drop",
+   "shard3"
+  ],
+  "n": 10,
+  "speed": 1.1,
+  "up": 1.0,
+  "spin": 12,
+  "mass": 0.01,
+  "leave": "puddle",
+  "grow": 0.9
+ }
 }

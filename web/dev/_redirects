@@ -65,6 +65,13 @@
 /free-glb-models/* https://explore.polynite.io/discover/:splat 301
 /free-glb-models https://explore.polynite.io/discover/ 301
 /sitemap-pages.xml https://explore.polynite.io/sitemap-pages.xml 301
+# The lists of tutorials and of examples have no page of their own here (2026-12-02: both addresses answered 404, and a visitor or a crawler
+# that goes up from /tutorials/<name>/ lands on them). The tutorials are listed on Learn, the examples are the Showcase. Each tutorial
+# and example keeps its own address.
+/tutorials https://explore.polynite.io/learn/ 301
+/tutorials/ https://explore.polynite.io/learn/ 301
+/examples https://explore.polynite.io/showcase/ 301
+/examples/ https://explore.polynite.io/showcase/ 301
 /docs https://explore.polynite.io/learn/ 301
 /docs/ https://explore.polynite.io/learn/ 301
 /docs/index.html https://explore.polynite.io/learn/ 301

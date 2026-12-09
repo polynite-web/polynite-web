@@ -1,7 +1,9 @@
 {
   "id": "modular-facade",
   "title": "A facade from reusable parts.",
+  "seo_title": "Modular 3D building facade from reusable parts",
   "summary": "Compose pilasters, window frames, sills and floor bands from shared profiles and primitive prototypes.",
+  "seo_description": "Compose pilasters, window frames, sills and floor bands into a 3D building facade from shared profiles and primitives, as one editable procedural recipe.",
   "category": "Architecture",
   "level": "Compose & explore",
   "operators": [

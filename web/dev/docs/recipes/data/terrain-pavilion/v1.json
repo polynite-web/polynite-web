@@ -1,9 +1,11 @@
 {
   "id": "terrain-pavilion",
   "title": "A level floor. Feet that fit.",
+  "seo_title": "3D pavilion on a slope: level deck, fitted feet",
   "category": "Architecture",
   "level": "Build on it",
   "summary": "Sample four support heights, keep the deck level and fit each foot to the slope.",
+  "seo_description": "A procedural 3D pavilion samples four ground heights, keeps its deck level and fits each foot to the slope. Watch the film, then edit the recipe in Polynite.",
   "operators": [
     "spatial",
     "context",

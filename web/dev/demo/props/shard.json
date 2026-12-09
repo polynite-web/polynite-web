@@ -199,5 +199,11 @@
     }
    ]
   }
- ]
+ ],
+ "body": {
+  "motion": "dynamic",
+  "mass": 0.01,
+  "friction": 0.5,
+  "restitution": 0.25
+ }
 }
