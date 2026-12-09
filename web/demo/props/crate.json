@@ -70,6 +70,19 @@
        0
       ]
      }
+    },
+    {
+     "kind": "box",
+     "at": [
+      0,
+      0.3,
+      0
+     ],
+     "size": [
+      0.275,
+      0.275,
+      0.275
+     ]
     }
    ]
   },
@@ -257,5 +270,20 @@
     }
    ]
   }
- ]
+ ],
+ "body": {
+  "motion": "dynamic",
+  "mass": 8,
+  "friction": 0.8,
+  "restitution": 0.1
+ },
+ "break": {
+  "cells": 8,
+  "grain": "x",
+  "splinter": 3,
+  "cut": 1.35,
+  "speed": 1.2,
+  "up": 1.2,
+  "spin": 4
+ }
 }

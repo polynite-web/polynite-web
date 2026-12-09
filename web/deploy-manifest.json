@@ -1,13 +1,13 @@
 {
   "format": 1,
   "tier": "release",
-  "version": "v0610",
-  "sourceVersion": "v0604",
-  "engineBase": "engine/5b068b9149d54a326d0326a9e85b262e2a45f0f0fd9be7fc811d9b30b159ebad/",
+  "version": "v0611",
+  "sourceVersion": "v0602",
+  "engineBase": "engine/1625bdd8cb0ef6d3374cabe3a510c6a696e5175729a571b1b00de5ad602df4f6/",
   "engineHistory": [
+    "engine/1625bdd8cb0ef6d3374cabe3a510c6a696e5175729a571b1b00de5ad602df4f6/",
     "engine/5b068b9149d54a326d0326a9e85b262e2a45f0f0fd9be7fc811d9b30b159ebad/",
-    "engine/eb106b2be2cdfb222b41358b0ccee09d827c5a5ecac515181b02f222e726e4b4/",
-    "engine/d161193e92f06a125f4df4ae8013c65e3e6b4c31b962f28eff833c4b74f35a95/"
+    "engine/eb106b2be2cdfb222b41358b0ccee09d827c5a5ecac515181b02f222e726e4b4/"
   ],
   "files": {
     "404.html": {
@@ -23,16 +23,16 @@
       "sha256": "3b3f05e7d1fd1a694b4f78b76572ce1b9993091a9bc993016b63c1b6bc475787"
     },
     "Rc/defaults/app.json": {
-      "bytes": 515,
-      "sha256": "180e00dcf864da39f94253cc8a88c324c1a0ccd77dd7f0c63afc49b6909540db"
+      "bytes": 525,
+      "sha256": "9f750e391e89b88cd9a5a594045a9231e9e74b4649c20829d680eb600f731b48"
     },
     "Rc/defaults/app.json.br": {
-      "bytes": 219,
-      "sha256": "8159314e2a6e6f8503132524984954f409b2dd108523ef4a0629554904323bcb"
+      "bytes": 220,
+      "sha256": "8206bca11f8b076022b9a2994a18641e41f1fd92379df7b1a5e76db942743856"
     },
     "Rc/defaults/app.json.gz": {
-      "bytes": 256,
-      "sha256": "db90b9d08bff2d711f2e4aaed41b659ed3b7f0f238a02a3f7b0d7aa519003769"
+      "bytes": 264,
+      "sha256": "8361dd39a6575cf1db5efcacea90584e78da31ff26397f17aaba0caa49fafd09"
     },
     "Rc/font/legacy_clean.sdffont.json": {
       "bytes": 48563,
@@ -75,44 +75,44 @@
       "sha256": "25cb469630d04a4252e9928c5bf79be15ca0a53ebbad2659e5350ff2fc3ea7a0"
     },
     "_redirects": {
-      "bytes": 14038,
-      "sha256": "79e5505317fe0fbc7f4fa9b3427c80c37bfb3693868e14dcfba14e22906688a6"
+      "bytes": 14557,
+      "sha256": "e6d87febb71fa0607c12c905e7c870071698da81c19158f03313d1295c517478"
     },
     "app.html": {
       "bytes": 83849,
-      "sha256": "e11c246a96ae47732d8184b23a0e50e74c829289c1eda892cb8a9c8bb892a290"
+      "sha256": "7d8d8479bb542ce0f7930827a2b6ac486402f5ce06552d561096863023797202"
     },
     "app.html.br": {
-      "bytes": 25254,
-      "sha256": "a24f45a908f1bb271b6bdf7ed54daa5f5d2f853ae9a748f4f425e148ed778395"
+      "bytes": 25253,
+      "sha256": "dd9c8182a6f8cf30240cf6e3979f57f8c4a132606737ce500afe6d3497964425"
     },
     "app.html.gz": {
       "bytes": 26564,
-      "sha256": "f81faca461513b6a87f831dddb108df5311e96ca9e1f346928c4dd0781fa705f"
+      "sha256": "62c0ffe98f14316168184f01b056ea9444f5e808cc1e3abdb52636c042abd837"
     },
     "app.js": {
-      "bytes": 364027,
-      "sha256": "7dfce2ca5aec10737b0e8430167632848347d96b002d5a3c9510dac1f0ddbd66"
+      "bytes": 364039,
+      "sha256": "136b52223b0b18626dc77817cdbe37ad3e394e98d02399720f7b5f723edd810b"
     },
     "app.js.br": {
-      "bytes": 85311,
-      "sha256": "6859d2c9cc7eb85d9697a07f2b71b841f5d9a31ce09db88b9583ff10e0a060d7"
+      "bytes": 85319,
+      "sha256": "9111bac65ba60c3c4f3ceb37b114caed498673c5e9700d08cd6828791588ed3f"
     },
     "app.js.gz": {
-      "bytes": 91493,
-      "sha256": "54ac9022f460e52a8ab2faa7337286134c8271116057ce20553d78fd1adbc9d8"
+      "bytes": 91496,
+      "sha256": "8e8a2e0866a08e65c669bc7fc0a887d9223d8f54a089bb124153624f212edcf4"
     },
     "app.wasm": {
-      "bytes": 11036463,
-      "sha256": "2f53e35709d845858d34b9df8a4468833b844c7b28e168b7ebf2280b4777b508"
+      "bytes": 11922032,
+      "sha256": "1a47c8274cc6c6fa87eb3e661b0530c0dbff261994639166e803fe09a2061ffa"
     },
     "app.wasm.br": {
-      "bytes": 3583908,
-      "sha256": "d23d682ac7e77e6201d5fe1aaccf8cbcd27228521ec8c68aaa2d9c93009349c3"
+      "bytes": 3895012,
+      "sha256": "5516ba568bd8ce5e0f2dccacda5652e69fdafb7796de241dbe52bff2b1685d48"
     },
     "app.wasm.gz": {
-      "bytes": 4243970,
-      "sha256": "9674940fe4deced10474fda41bca9916ff33b2edab7c9f0672623112dc57270c"
+      "bytes": 4593123,
+      "sha256": "a38fb22cf191ac0f5338cc0ac3a464f3febd0449486efc9895d0c2f5744c7b15"
     },
     "apps/dice.app.json": {
       "bytes": 1547,
@@ -815,16 +815,16 @@
       "sha256": "89e6be489e42bbf9183f4a4da3b74351936e3616c1c50ca334ff17da5d4ac925"
     },
     "atelier/manifest.json": {
-      "bytes": 36734,
-      "sha256": "f8aef90ed55f88d3ea7a99ea0abfbde62a03dcbd2e7f55188ab7ea485a64f566"
+      "bytes": 37988,
+      "sha256": "7082770c6cd2932aba2c2e0ac20d674863d8ea61bd1817c7aafb9faee2449a61"
     },
     "atelier/manifest.json.br": {
-      "bytes": 8005,
-      "sha256": "770fd3a8964253ca1f9e6f294e0ca64ce62bec1306e9fc96c2be4449478aac1e"
+      "bytes": 8312,
+      "sha256": "eb17f8e0c0f637455669b3fd79979cb8ac23c7afcdc28a3f3f9f79eccd047a51"
     },
     "atelier/manifest.json.gz": {
-      "bytes": 8303,
-      "sha256": "50962456782e3c412b48cce8547cfabbd5382cc10b073732c55e72786124b13e"
+      "bytes": 8620,
+      "sha256": "fd649aaf390864e76815d66099c2649090520e3ee9f34acf755704ab749dc7a6"
     },
     "atelier/view.html": {
       "bytes": 1532,
@@ -1071,28 +1071,28 @@
       "sha256": "0beba9b571e72dcb3c3ed5299d7afb0f723a66120530f97fa125beacd2f06d21"
     },
     "demo/props/amulet.json": {
-      "bytes": 3941,
-      "sha256": "30afde89f7b7d644e009ac5a3f01f426ba50a2396c24b9781e67fa4f72b6de56"
+      "bytes": 4035,
+      "sha256": "ef8f8e72e55fd114789d2a04447e9153aa76773a40e1cb2d920c8cf65fcff733"
     },
     "demo/props/amulet.json.br": {
-      "bytes": 697,
-      "sha256": "cb47ea559b11c79efb9d5f1a95d8c549db4a624088cc9a2ead02cb120884500a"
+      "bytes": 739,
+      "sha256": "f6b92aae7737906a5dee83961a2b070356acbd8d8ebc8053888f1100a596d2d8"
     },
     "demo/props/amulet.json.gz": {
-      "bytes": 725,
-      "sha256": "6e171196456e382cc40660daae22cef0855780212755d7bb04966bbd9d9c1277"
+      "bytes": 775,
+      "sha256": "f7a7e8b2932339d443a0e68a6cda0edf5c8bab6290cb2ed03de9dd27877d82a5"
     },
     "demo/props/barrel.json": {
-      "bytes": 4045,
-      "sha256": "3c52d35d22e2a31d1aed31e4073ecdb0c268fb7b9f016e22538b11824a5af955"
+      "bytes": 4824,
+      "sha256": "3e71de8a0d0efd9be3b2f02114c38e538bca44da2f67776dd82e09111c706c6c"
     },
     "demo/props/barrel.json.br": {
-      "bytes": 579,
-      "sha256": "70f7ded16687a20eca3470ba73332d6ff956768af57da15f96e4cc028d60ad4b"
+      "bytes": 746,
+      "sha256": "fb93eb3827b2cdaa6a4ce40679a597c4ce561e3e6976f26a45e3bb459c3c33cd"
     },
     "demo/props/barrel.json.gz": {
-      "bytes": 606,
-      "sha256": "1f1062542fed36a501ff4f3fe75229bd9e208e0fededca95d49c2810612d03e2"
+      "bytes": 770,
+      "sha256": "a092648e9988688bf36b616542d6e77f46f65cc9548979485073e23bcffd1a60"
     },
     "demo/props/bones.json": {
       "bytes": 2210,
@@ -1143,16 +1143,16 @@
       "sha256": "02c3c40574ebad88b1080e5b68e8b43ee1bd4a27f6bb464cb52c9d40d7a1122a"
     },
     "demo/props/coin.json": {
-      "bytes": 1384,
-      "sha256": "e2ede95d847d215edc269d462d54665b1fb4e5a17087285c8519ff86f7205ef7"
+      "bytes": 1479,
+      "sha256": "03ade969ac66af9bd24f38563fa054efd0b2d36a24fb5d9897ed9fb8b23c2f50"
     },
     "demo/props/coin.json.br": {
-      "bytes": 354,
-      "sha256": "639a0a826812f04be080bacb8ded1b2d6c5c6ce5c4b61f52b43f5342607df03b"
+      "bytes": 396,
+      "sha256": "d9a65cdb0db0c025bf3343efc8c3f7c21e433024e8bc2ce503a8cdb4a9699656"
     },
     "demo/props/coin.json.gz": {
-      "bytes": 367,
-      "sha256": "01d7e84ddf7bd1fde0129b56c303455b4a041a3544c6773ad79c020faab1188a"
+      "bytes": 413,
+      "sha256": "973b78bf303504496aa1c7beb5da81ff11fad179b2d70e27a2659b8a5ec587ef"
     },
     "demo/props/coins.json": {
       "bytes": 9750,
@@ -1167,28 +1167,28 @@
       "sha256": "759f52d7efe28287d19b1389bfb1ebf70e7db99c44be0b5d4c14fef016a296d3"
     },
     "demo/props/cork.json": {
-      "bytes": 708,
-      "sha256": "06b51f6477101dfe8b94afab7b7d169960e57c433351ccbabb5f38c1a7e5985f"
+      "bytes": 802,
+      "sha256": "2f313f67016e85d9142a62f296c2989a48d5366f659d40b51d4531e32f5e53e6"
     },
     "demo/props/cork.json.br": {
-      "bytes": 262,
-      "sha256": "38de780bd31de667aef2ca7d05cd6e58c4181d72d76d832767794e94fbc2542a"
+      "bytes": 300,
+      "sha256": "fdee7671028fe3975b44b2d3cd9bfeb7d1289e23a448054c67b4ecac6d9ec7ab"
     },
     "demo/props/cork.json.gz": {
-      "bytes": 278,
-      "sha256": "80657d6b0250461588c3d9e7fbb211534c5c8a567aac6b0d640ac67b7ee64b6d"
+      "bytes": 322,
+      "sha256": "e1ed1d80fa077aaaaf525a8df82f7dbe864613e92d2066c30750fb969a49657b"
     },
     "demo/props/crate.json": {
-      "bytes": 3047,
-      "sha256": "d6a6d153ccdaa9cd3a09a28eb77d15aec8c63408e5f117d3aa3687b236b1fac9"
+      "bytes": 3399,
+      "sha256": "cfe760500d85c84efcce988a98671638da993400513e0ea731f599254e0938e7"
     },
     "demo/props/crate.json.br": {
-      "bytes": 482,
-      "sha256": "c94d8e30e33df1559684a1125276a17b18bfea281865a4223636f3e28585a263"
+      "bytes": 589,
+      "sha256": "c96010bf75a27e4ccb2e616277da4389f8cd71447468c89811439a2f7ff37666"
     },
     "demo/props/crate.json.gz": {
-      "bytes": 511,
-      "sha256": "c6449343677e3924d31ab14265de36216ad638da6571a2831651af35ed0c4c78"
+      "bytes": 616,
+      "sha256": "1733f0854bd11fbbb696825074dd01d37858adc6579bc21b0dbb1e94f2ee3337"
     },
     "demo/props/crown.json": {
       "bytes": 9541,
@@ -1227,8 +1227,8 @@
       "sha256": "8496ffbff44109882ae80c9a25ccc6e727f4eeef10934f16cac927025a73f9b5"
     },
     "demo/props/drop.json": {
-      "bytes": 417,
-      "sha256": "bb1d7ae62000f13bad153a7254fab5d15025d8ffdbd89c72c2cab2a52e34cc8f"
+      "bytes": 511,
+      "sha256": "680a260cc4caa84ce19db9f6dec43f1750d69026213c0f2308e496ede3eeb882"
     },
     "demo/props/gems.json": {
       "bytes": 14459,
@@ -1255,16 +1255,16 @@
       "sha256": "17846670da7bad94e36e5ba1b5ef7228c330ef52ac614c2f0a5b1b9ed54c2bb9"
     },
     "demo/props/heart.json": {
-      "bytes": 973,
-      "sha256": "c78ebb552371a44182e59243455a14182644c8a0c3487c6f2d116c959d21f851"
+      "bytes": 1066,
+      "sha256": "b7ed8128416f9c6217daa3b01d5b8d3a2a823849e34ad9cc9335d9ea5817ad1d"
     },
     "demo/props/heart.json.br": {
-      "bytes": 301,
-      "sha256": "01c042833cf22fd23f22a126846ae3fb04f6adc99cee979309e3a9b7250d3c68"
+      "bytes": 346,
+      "sha256": "a64a9e7754e146a5aa0b02eeea80d2580a30a0fc96e14fed0588c541e988d86f"
     },
     "demo/props/heart.json.gz": {
-      "bytes": 325,
-      "sha256": "4580ab83665db57c304aae5bdcf3a4578fea2baab5f992b36e2f5b7a59d03b8f"
+      "bytes": 369,
+      "sha256": "7326d086a3cc756558d9a8913c9f569037831bba70107d9c203a88acb696e8ae"
     },
     "demo/props/helmet.json": {
       "bytes": 2987,
@@ -1303,16 +1303,16 @@
       "sha256": "ec2510e29fa19f1d8f2a358a9d6587d51053b9803d441db65ae4bc2520f177ac"
     },
     "demo/props/potion.json": {
-      "bytes": 1811,
-      "sha256": "f945b7f8cc57e8d9071925f4dc88122cbcea1797a16ede68d50676d5776c3281"
+      "bytes": 2161,
+      "sha256": "3119bde4fdf3fb151f479f0c5d63c9db73142679d7d8033c2ee5da0b34a2950c"
     },
     "demo/props/potion.json.br": {
-      "bytes": 430,
-      "sha256": "c109342f7428c85487f566bf9d5396ef12eba93c99497ece84d8a09bfce9218d"
+      "bytes": 549,
+      "sha256": "b531a092530046fe6b793cd5a382b4c655a316130239bc4767be4b0d337feb56"
     },
     "demo/props/potion.json.gz": {
-      "bytes": 463,
-      "sha256": "04a79ab68428ed51925935c2bb9e962d23a84df0d889ea343d07f1cc13d41b82"
+      "bytes": 593,
+      "sha256": "09694178b85f297fe6103bc044978b73d789693a8d113c17457c25409722040d"
     },
     "demo/props/puddle.json": {
       "bytes": 4523,
@@ -1363,40 +1363,40 @@
       "sha256": "a77efe85e83b5b5c4303b7d602dd78ad50af3bf82ee6415d9407bb5c45ebe0b3"
     },
     "demo/props/shard.json": {
-      "bytes": 2561,
-      "sha256": "aa988fc574077c6e400855670fd065bfe3b38dd9b1fff903983ca99a2f41a297"
+      "bytes": 2656,
+      "sha256": "1393b143a38e0983909f761cbdd3726f975276b88c2009e34aa733a221986e75"
     },
     "demo/props/shard.json.br": {
-      "bytes": 465,
-      "sha256": "abce9e9d2bced3c991e240aab569d46e9f4d31107bf930ce43162be9e93d2cd3"
+      "bytes": 506,
+      "sha256": "b7e0621c35aed4540e3a47b3050a84ffa884078cad4cf9f23ac67dbda44663d6"
     },
     "demo/props/shard.json.gz": {
-      "bytes": 495,
-      "sha256": "92538bb0fd633201db04d07c3acf4ad68f618682ab586ce6e0e787c9d6fe0c2b"
+      "bytes": 542,
+      "sha256": "2f0c17a333bfaa9ae40b9b7311f20e7cb5f30cbfcf8fec7e61b53daee4b8dde5"
     },
     "demo/props/shard2.json": {
-      "bytes": 2565,
-      "sha256": "13ed6d469cd35e70f2eac0bb3637960afce1852c0a847f9dcf20bf27b7419b3c"
+      "bytes": 2660,
+      "sha256": "1d388dd142635e6723203a3a57f844e7be05d61e436e3f89d8921989dc281464"
     },
     "demo/props/shard2.json.br": {
-      "bytes": 471,
-      "sha256": "f65940f5161c884dedd3aa5bde562ceae12d32c0e139324a59e669184685e027"
+      "bytes": 518,
+      "sha256": "93725103ad42e32a3fcac229c704f1838b4d6f0409d526e48b9972ec8de7c45f"
     },
     "demo/props/shard2.json.gz": {
-      "bytes": 500,
-      "sha256": "218621c8938c7a6407512d22ca78070aacd2fb6e662e5272ea69fb9ad5e05ac0"
+      "bytes": 546,
+      "sha256": "e9ffee1763ef9e2b51b2cdec4a20de45ef558a66997c396d013aab1570d73509"
     },
     "demo/props/shard3.json": {
-      "bytes": 2555,
-      "sha256": "94a10de1ff06aeb53d1d17357477f167b12db436bb7b2a64f2e1943e6e13a9de"
+      "bytes": 2650,
+      "sha256": "ab697f4f36fe9354989d90d0f6745c03015d8fed20f41755afb809962e22f6cb"
     },
     "demo/props/shard3.json.br": {
-      "bytes": 463,
-      "sha256": "4e9af397f6c510f5919d1fd02dfbe428f65c680f97f4f364a0724f72b51cbeef"
+      "bytes": 508,
+      "sha256": "cc32a6fd18f9e0c3b67f4eedc792e039d2e30b535d2b687ab1027192c514ba0e"
     },
     "demo/props/shard3.json.gz": {
-      "bytes": 495,
-      "sha256": "f5a0ec6239f47b91eb8b076fb4987087dc96da561e7ca138c796ac0b1b569200"
+      "bytes": 544,
+      "sha256": "3c5d7a871fbca0374f059e9a013384325d15365963558859b91d813a3ba05188"
     },
     "demo/props/shield.json": {
       "bytes": 2060,
@@ -1470,17 +1470,29 @@
       "bytes": 657,
       "sha256": "680958555d217c85a5138f62463a450289ffaa0b88a891bb73e3cdbd10ba4566"
     },
+    "demo/recipes/forest_glow_trail.recipe.json": {
+      "bytes": 34261,
+      "sha256": "66be0c5841a194acd51b30fd821008a5971c765a4acff5f6888043e2a631a15b"
+    },
+    "demo/recipes/forest_glow_trail.recipe.json.br": {
+      "bytes": 5769,
+      "sha256": "7d58437a0cc7138fb3dbaa019bddecf777719a0acf1ed25dce47168909310d79"
+    },
+    "demo/recipes/forest_glow_trail.recipe.json.gz": {
+      "bytes": 5992,
+      "sha256": "2c9806f51fe40935a58e79d67ef5ea5e22ad4f6bd5878d4581f81519e111adce"
+    },
     "docs/index.html": {
-      "bytes": 91568,
-      "sha256": "8e61f483c09ad55ed1ad33d3c6748e214abbbfae29f8a3b7a1bda23a4109ab89"
+      "bytes": 85869,
+      "sha256": "8cc840b23400f0d143a84853452caa5c770050827b72cd92b3942699962f1d5c"
     },
     "docs/index.html.br": {
-      "bytes": 19305,
-      "sha256": "e7817a5ba986cd0e7fa4ea63104cc121f777ec831db43887202eac7034bd01c0"
+      "bytes": 17203,
+      "sha256": "896a4a7a78b8a35ea1d61e5090778bec223dc70fd60afec977046e2ac8ad4fd5"
     },
     "docs/index.html.gz": {
-      "bytes": 20512,
-      "sha256": "6bbedd119523df427d93b4b7f38470fd54bd0ca866bbe1fde1be9119f95b6b31"
+      "bytes": 18306,
+      "sha256": "33e17acf83be8345836026d41fbaaa3db3531b2c29c58edfdba75a17435fc746"
     },
     "docs/mcp/index.html": {
       "bytes": 24036,
@@ -1507,16 +1519,16 @@
       "sha256": "622c6667afdb9ea6883abd5bc0d58b605af41bac7a1c0c3f4d38a7e6ca8300ed"
     },
     "docs/recipes/clearance-japanese-garden/index.html": {
-      "bytes": 13439,
-      "sha256": "aaa2f3baa700fc24ee113c20abb2a17e360afc6a35815bf857611d6e87c9f55a"
+      "bytes": 13359,
+      "sha256": "9eb7e75be58237a8db0e213afce98ffc2353a8caae7d361a2c3992fa0c97c2fb"
     },
     "docs/recipes/clearance-japanese-garden/index.html.br": {
-      "bytes": 3978,
-      "sha256": "4c20ab226d1ca34ea4656e47e2abc8981fad9f13b76039cf90e6821c0669e048"
+      "bytes": 4026,
+      "sha256": "ffa09bc1ec9ef82292f9ea9c4926db5e2aff02b5ed2f93bae007566f07cbda26"
     },
     "docs/recipes/clearance-japanese-garden/index.html.gz": {
-      "bytes": 4272,
-      "sha256": "58c6b324d5291f0057e149a37d1f32f7413bb3844a1f36310098e7926aa73832"
+      "bytes": 4329,
+      "sha256": "48dfef9e6faf491896168086ce9b50f8b9915263867174f4e4b767cdba8cc295"
     },
     "docs/recipes/collections/architecture-handles/v1/courtyard.json": {
       "bytes": 1320,
@@ -2403,16 +2415,16 @@
       "sha256": "c2b59a48a8416c0b37c24abba535848cb8af2280d11b2c59cbe5015568356660"
     },
     "docs/recipes/data/clearance-japanese-garden/v1.json": {
-      "bytes": 5590,
-      "sha256": "9eb11b76da251d8075e9615b2fcaa640e586a6e3e407c1dc93518e9d7d57e18c"
+      "bytes": 5833,
+      "sha256": "10b5f2ef03285e2302d794e0db78d68637929111d75cdef9170788929b5acefa"
     },
     "docs/recipes/data/clearance-japanese-garden/v1.json.br": {
-      "bytes": 2074,
-      "sha256": "272948e171e2870ad30a511bc0d180d033255d1f657d305a07bd79c2037edd13"
+      "bytes": 2138,
+      "sha256": "95fcc876b6eab5c032620abbff242060ee8965e91607f50d92a072b9c446fb9b"
     },
     "docs/recipes/data/clearance-japanese-garden/v1.json.gz": {
-      "bytes": 2206,
-      "sha256": "4e7a6473056b4ba7f00a2c08c894b8d54c4475c5404c6851d698d2fed442a8df"
+      "bytes": 2274,
+      "sha256": "24745306255f6db7561fbaf96655df1e3ee2f9e2a2650f4abe0e436c346847cc"
     },
     "docs/recipes/data/clearance-japanese-garden/v1.md": {
       "bytes": 4748,
@@ -2443,16 +2455,16 @@
       "sha256": "ec1b55809231147341a8ccd263454d80618f64bd477da9c9fcecedcef3778080"
     },
     "docs/recipes/data/entry-roof-workshop/v1.json": {
-      "bytes": 5977,
-      "sha256": "17372e9b27c75234bd0fcbce61558c679d09cd28e9eb9dfbecde20f5c92e5c05"
+      "bytes": 6222,
+      "sha256": "a53568d815cffd953488217457d6b78362a8e90ba3a7403956a1f5c98234816e"
     },
     "docs/recipes/data/entry-roof-workshop/v1.json.br": {
-      "bytes": 2145,
-      "sha256": "59d4d31cb007eea37348459b907157dc42c01b946c51a5807b2852199dde1084"
+      "bytes": 2207,
+      "sha256": "17796c3a9ba03b8589c881694608211235ec26ad9f14b389bfde80fef2cec772"
     },
     "docs/recipes/data/entry-roof-workshop/v1.json.gz": {
-      "bytes": 2279,
-      "sha256": "5e4fbeafedeca8486ccbf19f392f5e4907b6a462ae6659c4b85a5e8a43f3ba82"
+      "bytes": 2340,
+      "sha256": "0bb3ae01339b8b88989e10f432d536f822a431bb9d704ffdc3f3dea42d880a2d"
     },
     "docs/recipes/data/entry-roof-workshop/v1.md": {
       "bytes": 5111,
@@ -2483,16 +2495,16 @@
       "sha256": "33c7d96892fa54b0581183074e744aab1481a40193023380856d04502ea7dee0"
     },
     "docs/recipes/data/entry-temple-gallery/v1.json": {
-      "bytes": 6013,
-      "sha256": "70999833f7c31e234f19b70cd485cf4da5b4579bd36ce651f13bd9b9bf07ee91"
+      "bytes": 6258,
+      "sha256": "9df54f0d2e9a5dcd17689b1d39383ca74ea202ce0d283434cc093d4de01dee5d"
     },
     "docs/recipes/data/entry-temple-gallery/v1.json.br": {
-      "bytes": 2156,
-      "sha256": "bbebcba82b0bbfd14c9e456f8508ea5ae6e5aa5a65cd00781fbb18e83d468f5c"
+      "bytes": 2236,
+      "sha256": "19c8a305dbe54da3fc5f928b8210f893ad5d6410a22dcd5e6db7a72d2366758d"
     },
     "docs/recipes/data/entry-temple-gallery/v1.json.gz": {
-      "bytes": 2288,
-      "sha256": "0a88602708b3cc037872b1f6ab4707a48383060a3917ee71dc737a7c33526724"
+      "bytes": 2364,
+      "sha256": "3ded615cb489836c60fc2ab45afc30e9fa5161fd23496752704b6184af1e2afe"
     },
     "docs/recipes/data/entry-temple-gallery/v1.md": {
       "bytes": 5129,
@@ -2523,16 +2535,16 @@
       "sha256": "7ab168dfda2fb6be8f6eb9f6c86a12d3b8059be394290ebaa4e1f174572806b4"
     },
     "docs/recipes/data/entry-temple-garden/v1.json": {
-      "bytes": 6117,
-      "sha256": "2e7cd617c265e201d11cfbab36b056981c86bd4db4260c6d0092bd4c4c56cbab"
+      "bytes": 6363,
+      "sha256": "1fa0157f7e34d7424a339c29493e14e2a329c67d2adfbdc45fbd6a7cdbec47e1"
     },
     "docs/recipes/data/entry-temple-garden/v1.json.br": {
-      "bytes": 2201,
-      "sha256": "3720813a3ccb03f20c7623ded2a05e93708c7912eeb9fe5333496862ac6e1269"
+      "bytes": 2263,
+      "sha256": "a4de447a149c2abc25964a7099a03781b2032777b05be4d506bb93fb2e04ae67"
     },
     "docs/recipes/data/entry-temple-garden/v1.json.gz": {
-      "bytes": 2340,
-      "sha256": "e62bf6a548b6c42d67125f793de27ce2389eb19aea72a87f94f724ba3fe608fb"
+      "bytes": 2398,
+      "sha256": "c7deb1a8ed630fc35089ba5a5664ec0c36159ce732fab1cd6a8800f8fdd05137"
     },
     "docs/recipes/data/entry-temple-garden/v1.md": {
       "bytes": 5149,
@@ -2555,16 +2567,16 @@
       "sha256": "2be04f3821b60ec824d074952ada3eef0075f636ba27fe2bd5316a83e5c2d96c"
     },
     "docs/recipes/data/flowers-in-motion/v1.json": {
-      "bytes": 2906,
-      "sha256": "a3715b5073db3dea729ed1ad9227612b1bc0db01a6dd0547b6952a9058e9ae50"
+      "bytes": 3151,
+      "sha256": "e5f80ea0d983cf306eea937e5dd145f30ed1475ce5808502c2a2e5a4599a4a92"
     },
     "docs/recipes/data/flowers-in-motion/v1.json.br": {
-      "bytes": 1157,
-      "sha256": "31d112934a38fb98ce785b0d6240d35ad9fe188ec61ca503d72f7eedce7332c2"
+      "bytes": 1238,
+      "sha256": "c3bd4b362777336b5cd76de8c26a78b7dc775103bf8eea8e157f702d2d27c06a"
     },
     "docs/recipes/data/flowers-in-motion/v1.json.gz": {
-      "bytes": 1236,
-      "sha256": "f28ec0df425aff02b0810bcc3fc9aaf2b7f1782059889603024d923ebb6062c5"
+      "bytes": 1314,
+      "sha256": "1041985ea52e6a95da03664a573e9db61f903ad39bb266c7ab15ab2307464d5f"
     },
     "docs/recipes/data/flowers-in-motion/v1.md": {
       "bytes": 2807,
@@ -2595,16 +2607,16 @@
       "sha256": "c51ab13dbff9411cc5ea889f142468ad0981bd51eb3a1e885ccd0d631391f249"
     },
     "docs/recipes/data/footprint-placement/v1.json": {
-      "bytes": 5127,
-      "sha256": "075cea04b9eba64c00a894ac78f4cec280cb0640c8590f81976b002e69d55fa7"
+      "bytes": 5366,
+      "sha256": "9f6355218e7288e9cb0ffecc5f36dc33242018077e050de4c07bf17ef9205edb"
     },
     "docs/recipes/data/footprint-placement/v1.json.br": {
-      "bytes": 1892,
-      "sha256": "65f71516ad935fe1374b33e57fc099384bc1589e1f600bd289fec6c347a0320e"
+      "bytes": 1955,
+      "sha256": "196b64f7375eecdc709df85dfd330c10b9fa63716f24d418fbbcf0861c5999f3"
     },
     "docs/recipes/data/footprint-placement/v1.json.gz": {
-      "bytes": 2047,
-      "sha256": "04f7a41c3ceef067afdcabf74041c1e252e0b92d2d05d4e6adba1041cbc11c47"
+      "bytes": 2106,
+      "sha256": "9bb9c2ccb117b91a6fb390ba797b0fc70986a36a478295ac7af39ded41a61bd4"
     },
     "docs/recipes/data/footprint-placement/v1.md": {
       "bytes": 4611,
@@ -2635,16 +2647,16 @@
       "sha256": "671230975a9f72b9b5c177226f1bcf7790a8372c8ab6597259ef5ae9a0540616"
     },
     "docs/recipes/data/handle-temple-garden/v1.json": {
-      "bytes": 6618,
-      "sha256": "45df652b776021a6938a05335f707f2b68bf567de1fa88952bd22488f3f6e673"
+      "bytes": 6851,
+      "sha256": "8e8d9401331a40d52134e6d3a8b52bb5210151220af28446b93656d7cefc0059"
     },
     "docs/recipes/data/handle-temple-garden/v1.json.br": {
-      "bytes": 2406,
-      "sha256": "e5af2cd275f5df1dc4a4dde378afc69024171fa558e80410612bbb68c02bcd91"
+      "bytes": 2464,
+      "sha256": "aef155609af0fefac34bdda52f7f78a3fc59f380efd0b62256b42789ab0940c5"
     },
     "docs/recipes/data/handle-temple-garden/v1.json.gz": {
-      "bytes": 2575,
-      "sha256": "77b9a1010356341d74ab5a3930f2f554c46244d1587723465288df9ad8ca6d7f"
+      "bytes": 2631,
+      "sha256": "fe4f0396c6fd8587b0c4b27e6171bd08f67cc29e258de8e67581090b1656257d"
     },
     "docs/recipes/data/handle-temple-garden/v1.md": {
       "bytes": 5654,
@@ -2675,16 +2687,16 @@
       "sha256": "25e42bcb745a3fa437515cbe80d212710903cfb6f4e92d3420dd1a8c2e58bd6f"
     },
     "docs/recipes/data/japanese-bridge/v1.json": {
-      "bytes": 3924,
-      "sha256": "d083678569ba4f92b9f64e68ff97129b790cf01d4af8133e75a941d39bc8d430"
+      "bytes": 4170,
+      "sha256": "46c66533a59f6516e52fe8dae68b6239fa1a9f4d2551204b8f6302a62ee54106"
     },
     "docs/recipes/data/japanese-bridge/v1.json.br": {
-      "bytes": 1411,
-      "sha256": "e9a71dfa65768e35a6bc4f2e3fa7711e1db7808085aa036288aa1055763cf875"
+      "bytes": 1449,
+      "sha256": "36fed5ee3855b3f7a03d7bf450d69b146d7a231ce43f58ed9f43c1547e9d52ae"
     },
     "docs/recipes/data/japanese-bridge/v1.json.gz": {
-      "bytes": 1523,
-      "sha256": "e4519c4d27a46e9bc88a259a323ed1342f75e87bc40a5db1560ccf46c2c0aff4"
+      "bytes": 1591,
+      "sha256": "50a764011e6619354e144b44586f03fb370388cb1fa61d915a8ad1216be25fd6"
     },
     "docs/recipes/data/japanese-bridge/v1.md": {
       "bytes": 3472,
@@ -2755,16 +2767,16 @@
       "sha256": "d71ded7a978aec1f680465df032c9c30cbac70ac0b487d90e3e6fce337da228d"
     },
     "docs/recipes/data/japanese-garden/v2.json": {
-      "bytes": 6749,
-      "sha256": "460ba85d39761516fc28698142532e212b8aa01527ab3f6daaea31dd9b49de01"
+      "bytes": 6993,
+      "sha256": "19ffb7984c7c2c2c392e87bad901da062cbba5f2bd48258b6b13c8fbe6f5c55a"
     },
     "docs/recipes/data/japanese-garden/v2.json.br": {
-      "bytes": 1922,
-      "sha256": "67d7e90d979627f7b086cb838138dfbdf7e8d76cf6906e8edc2c56d3e115a040"
+      "bytes": 1978,
+      "sha256": "b104d36c7f658ef5dfe91900287da306f49ca8a77c40f05208f3e89d2e932c87"
     },
     "docs/recipes/data/japanese-garden/v2.json.gz": {
-      "bytes": 2059,
-      "sha256": "a7f1bb9c11a12b722b5d4ffe778e0e87dbab22ece1b9a908b68e77718f7377b9"
+      "bytes": 2116,
+      "sha256": "3d3676cb1b2e044f01d2cb41372fd81fce923e143a4df87961e30ccfa398525a"
     },
     "docs/recipes/data/japanese-garden/v2.md": {
       "bytes": 5656,
@@ -2795,16 +2807,16 @@
       "sha256": "cc79679a83b3e58441d48bb615ce9ce6bcf3ab196837bf8f38ea427d863c46c6"
     },
     "docs/recipes/data/japanese-lotus/v1.json": {
-      "bytes": 3875,
-      "sha256": "0889334ec903770f00e53dc8fd0ac736fbf589e8fd082062f4771c3d62b81fde"
+      "bytes": 4113,
+      "sha256": "a4521071de29237d801e62bfb1570fdfabad9fa443069fdee4ffe2df9b2e521c"
     },
     "docs/recipes/data/japanese-lotus/v1.json.br": {
-      "bytes": 1417,
-      "sha256": "31db225e61428dfe6e72be7167d325108c013a6e9f688b08781cc393c1424f93"
+      "bytes": 1490,
+      "sha256": "2f6e3fcb422becc76b9307527a90d21b2fd3b9502ae09acd29e69c806b68033f"
     },
     "docs/recipes/data/japanese-lotus/v1.json.gz": {
-      "bytes": 1531,
-      "sha256": "8e7c1fd76ad2ec9b81bc43f078ef8a9e91a027ca8bfc151fd156a64a416b9cb5"
+      "bytes": 1598,
+      "sha256": "a0087bbd7ab8a4749f1b402216362704b4ad8a13a37158d50820f987708cad90"
     },
     "docs/recipes/data/japanese-lotus/v1.md": {
       "bytes": 3418,
@@ -2835,16 +2847,16 @@
       "sha256": "3c47da07606275a93b23cb40af717d3268db63fb3a1adce70a8628dc62273f78"
     },
     "docs/recipes/data/japanese-passage/v1.json": {
-      "bytes": 3920,
-      "sha256": "ff8159de15801ceac54c5f0b10626c8549d1ae8e76601187ffe6a5b5cfb8a955"
+      "bytes": 4159,
+      "sha256": "97253ed3829a7fd27193a569a43e63349d6bd72b878517c99395b6babb1f7b14"
     },
     "docs/recipes/data/japanese-passage/v1.json.br": {
-      "bytes": 1401,
-      "sha256": "0d0e67553275e9b49e4c5d423bc7d522d21abfd050b3de40594a924a0cabc9ca"
+      "bytes": 1475,
+      "sha256": "66b42d3c82bb9d354ad71e5eb26c316b946a82fe927511e77cc60d0f266451b1"
     },
     "docs/recipes/data/japanese-passage/v1.json.gz": {
-      "bytes": 1517,
-      "sha256": "af13e4c7c8c7c90accda3900455f6640df91b50e680040eb6360f2d28398f3b2"
+      "bytes": 1580,
+      "sha256": "caa5e335f76964204e0ddbd54ceb473c6e3d339b7c599246668e518d3db0a25d"
     },
     "docs/recipes/data/japanese-passage/v1.md": {
       "bytes": 3457,
@@ -2875,16 +2887,16 @@
       "sha256": "418dee1ee97125a28a03f8cb543c20db6808f346a7da08c0c4446120a8c307ce"
     },
     "docs/recipes/data/japanese-pavilion/v1.json": {
-      "bytes": 3992,
-      "sha256": "309792bc78130f2a82567efb967f36d8ffa3f747dd6eaac94170c1dccb3829a8"
+      "bytes": 4232,
+      "sha256": "77999f93f6496985acf24edea374fc5e1b93191eedc436c882530ba5b9a0939a"
     },
     "docs/recipes/data/japanese-pavilion/v1.json.br": {
-      "bytes": 1429,
-      "sha256": "db9047cb0dae931e531f82e4a83e86f7dae75a215f907af95c91a6ac7ec993c4"
+      "bytes": 1505,
+      "sha256": "b68aa2d688697466cc38fb5f7c696d87e095aa14f0c5a622ad751fa54d868e1a"
     },
     "docs/recipes/data/japanese-pavilion/v1.json.gz": {
-      "bytes": 1542,
-      "sha256": "3fd393e582583ba4f11754968a874d52d820ffb0d0d1c5d55fe45715455c5925"
+      "bytes": 1610,
+      "sha256": "0fb7e0ac4e1c15c69211805904d4cf843ec6bc9d74494a26efb297628512c0bc"
     },
     "docs/recipes/data/japanese-pavilion/v1.md": {
       "bytes": 3510,
@@ -2915,16 +2927,16 @@
       "sha256": "f5c474358db105f22da7d628e3e6cae3bd0e9bd55768b8be655f6f069b1d1d88"
     },
     "docs/recipes/data/joined-roof-workshop/v1.json": {
-      "bytes": 5055,
-      "sha256": "639c584322da6fd65e167486c116889081794e3180d2eac391e6be539a7741c0"
+      "bytes": 5301,
+      "sha256": "4ef5e8750730e32674598ac3bc326d648d4c10485d84e8da68e9541bdc9a992e"
     },
     "docs/recipes/data/joined-roof-workshop/v1.json.br": {
-      "bytes": 1807,
-      "sha256": "1f3b308aab19aecfd9e90968cfb51f9bd4287cead7f4b29982803addfa7b5613"
+      "bytes": 1896,
+      "sha256": "8d319ae2882d3a1f0d19e838f9b399bb7a0601c0588c41a52f2471e2c57a7eed"
     },
     "docs/recipes/data/joined-roof-workshop/v1.json.gz": {
-      "bytes": 1958,
-      "sha256": "3a6e6d6e8b8f6ac859aa83e6b76a00e79dd504656f2e1f0e2192b1f294287aa7"
+      "bytes": 2032,
+      "sha256": "b99f41c13b8b925cef17e43db28419f4df02f09148f7e6e22ecf30428a1eea6a"
     },
     "docs/recipes/data/joined-roof-workshop/v1.md": {
       "bytes": 4280,
@@ -2955,16 +2967,16 @@
       "sha256": "8d474373110aa0ef7ef9fdcb1add58f84249d50652aeb287eba1cd5096216fa2"
     },
     "docs/recipes/data/joined-temple-garden/v1.json": {
-      "bytes": 5391,
-      "sha256": "d2d56be68b57c4f11b1063028407011607ba61d7aa31d728a14c456f461e94df"
+      "bytes": 5638,
+      "sha256": "409c891d97d1462f7a95e051d7bb72cb60151b1f0a9013c2f545a527af96b074"
     },
     "docs/recipes/data/joined-temple-garden/v1.json.br": {
-      "bytes": 1955,
-      "sha256": "7d4715a80e15903ec749ac15126a6b02ff5a9a1c7ac8ab581ac7ed48e3f93c8e"
+      "bytes": 2027,
+      "sha256": "74ac2457c5ad8dd3665080b0316c8ebb709598da55e408912753233701a68fb7"
     },
     "docs/recipes/data/joined-temple-garden/v1.json.gz": {
-      "bytes": 2084,
-      "sha256": "9226d3bf4a7ad28d74f707221df75561a690abcb50021421db114e3e03c2c539"
+      "bytes": 2156,
+      "sha256": "8b3a5f9c545c1b8277d34720ef15dfddec1cab41ed4e6445ae943bdcbcbc8ac8"
     },
     "docs/recipes/data/joined-temple-garden/v1.md": {
       "bytes": 4435,
@@ -2995,16 +3007,16 @@
       "sha256": "91295c3811798fc3516960d57434120f779e8afe552714e27303e96c3e1c14c8"
     },
     "docs/recipes/data/joined-temple-hall/v1.json": {
-      "bytes": 5175,
-      "sha256": "5cbb52a1b57ae9ba35115e44e348feb2fd74b6cca5bc70ee3071f808724ff8bf"
+      "bytes": 5421,
+      "sha256": "1016ffe138e9ffbfe1d6366307783036180bacb11247742ecf22413f25047fa0"
     },
     "docs/recipes/data/joined-temple-hall/v1.json.br": {
-      "bytes": 1868,
-      "sha256": "b70d433b01b14a09ed3f50c821b11dbf81df42c45271e8be3eec7b5501b4268d"
+      "bytes": 1931,
+      "sha256": "9f2e2b506ffa27cc7d1e284498dcb1e0a75ac485d1bed51ab19a2650d0919879"
     },
     "docs/recipes/data/joined-temple-hall/v1.json.gz": {
-      "bytes": 2013,
-      "sha256": "c4d5b1937cb6e68c76c975bbcaef997871270fc85441849751a16c52d5a6180e"
+      "bytes": 2065,
+      "sha256": "7413fc0a933607a4e31b8b5f78b6b484129fc5b6890353e34fbeb444ee4d4e7c"
     },
     "docs/recipes/data/joined-temple-hall/v1.md": {
       "bytes": 4368,
@@ -3035,16 +3047,16 @@
       "sha256": "3b0ca1adeb384ab66c16331f82fae9eb8735a82af91cbbdbcc88e469811f7f42"
     },
     "docs/recipes/data/linked-roof-workshop/v1.json": {
-      "bytes": 5217,
-      "sha256": "4201a2822857d78ec65ed7d2ccd360b08295dd1a3c1858b45edd360f849c76a9"
+      "bytes": 5459,
+      "sha256": "806398481e1fe2cfb18db82bd1d5ebb4f2769d2ffdd60f191ceb008755370dc8"
     },
     "docs/recipes/data/linked-roof-workshop/v1.json.br": {
-      "bytes": 1905,
-      "sha256": "52823bc636c5735adaa64e52335197764f1a7af48f092056e2ae248d0d2811b6"
+      "bytes": 1976,
+      "sha256": "98911bf67d88399895cd93c3df8565d6e6aad1c7a130d61916eee268536e9e98"
     },
     "docs/recipes/data/linked-roof-workshop/v1.json.gz": {
-      "bytes": 2043,
-      "sha256": "f071615333164371fdf7356bd59decc51e01147636ab39335752a95a0aecadef"
+      "bytes": 2111,
+      "sha256": "ec484897e2a0a0d59b378760950bce35b7264a1cee9b2db152b452d19b46223d"
     },
     "docs/recipes/data/linked-roof-workshop/v1.md": {
       "bytes": 4360,
@@ -3075,16 +3087,16 @@
       "sha256": "c1262861fd48aef6dae5f12b235e169b9aa012b15f8fb88fb13310ce2c877b84"
     },
     "docs/recipes/data/linked-temple-gallery/v1.json": {
-      "bytes": 5259,
-      "sha256": "494406ee4157b0ee8ee9022458e2a8980d3e463a082eabdeca46dca2899a6691"
+      "bytes": 5505,
+      "sha256": "cdb00aefbc0641fdbe49cf748ae8691f79a5e2c45221561f324ad280c9340fd5"
     },
     "docs/recipes/data/linked-temple-gallery/v1.json.br": {
-      "bytes": 1908,
-      "sha256": "1e70e18acddde9fe2fa28d0f52769fa22a1335f4f027bf4eb9a72709e28f7852"
+      "bytes": 1968,
+      "sha256": "f3a82bd9438e442dbdf0c23188c771ed5dc7a8659e1b80db13fc07b518b63f04"
     },
     "docs/recipes/data/linked-temple-gallery/v1.json.gz": {
-      "bytes": 2036,
-      "sha256": "fdfe657b5b03aa678f49deb3f92bbb84d9ca227c7518dec45ff19e1cabf099db"
+      "bytes": 2086,
+      "sha256": "d040be38aa81c38bf01e8ab82377ee9f396a027343e06a2e8b6f08ecc0588ee9"
     },
     "docs/recipes/data/linked-temple-gallery/v1.md": {
       "bytes": 4384,
@@ -3115,16 +3127,16 @@
       "sha256": "30df5fd076f61cf161587581fb5dc05a80b642e2f0f4675ef7b5001ea86f9636"
     },
     "docs/recipes/data/linked-temple-garden/v1.json": {
-      "bytes": 5394,
-      "sha256": "dd4bd2b45665c17051a857fab3e0b42aee244aecf19b1225042048fcb9a7d56b"
+      "bytes": 5641,
+      "sha256": "ee1444efd74cf5fd29a21c95c32a491fc3a7b57b25680b212940dede5711d667"
     },
     "docs/recipes/data/linked-temple-garden/v1.json.br": {
-      "bytes": 1960,
-      "sha256": "c0e011c9e0cb25edcb37f29cdc4ed08d7f3b4b0fbf918245d5a17fa1c10f5bc2"
+      "bytes": 2044,
+      "sha256": "614a13b68e0afda7d50df1949ca29e7b1291053d9097d98b25bde0e99d9fe971"
     },
     "docs/recipes/data/linked-temple-garden/v1.json.gz": {
-      "bytes": 2099,
-      "sha256": "61d6e59dce60fd08c6c7d56112e31398dd5ca33cce5663e28fd23f22dd35aa1a"
+      "bytes": 2167,
+      "sha256": "b8006608894a7af14ca98d4f9219b5e18242d14fac88dbd110710d80fdae5784"
     },
     "docs/recipes/data/linked-temple-garden/v1.md": {
       "bytes": 4406,
@@ -3155,16 +3167,16 @@
       "sha256": "2133e2fdf7f3158070fdf83533b55351b34ee789d40a4db2dbaa4d8aafc66867"
     },
     "docs/recipes/data/modular-facade/v1.json": {
-      "bytes": 4537,
-      "sha256": "41d87568c65095f61d1a1ba6dab62cc5ad862bd63a14464185f7993b71b2703b"
+      "bytes": 4780,
+      "sha256": "c60edc422ddd2896897db66bdf17822dba6cf8e70343ef6a1f14c470e9d0ab33"
     },
     "docs/recipes/data/modular-facade/v1.json.br": {
-      "bytes": 1611,
-      "sha256": "b66ee00de7d16a32138f8972cb23301b68ce25df5c36818b226d2adca0d4ca57"
+      "bytes": 1663,
+      "sha256": "a02ec4f40e3a91f94ca2502307ee54f17d390633b1d3922e8ca1fb3a723cb580"
     },
     "docs/recipes/data/modular-facade/v1.json.gz": {
-      "bytes": 1762,
-      "sha256": "051a5b0b26576d05b66cbaceda7e7bea69900b99d28fc2792b264c5fe372b6ab"
+      "bytes": 1816,
+      "sha256": "4b8514f12b6ded407d8eb221c3c38ff2776532fe132ee4be9504ca1795006d84"
     },
     "docs/recipes/data/modular-facade/v1.md": {
       "bytes": 3848,
@@ -3195,16 +3207,16 @@
       "sha256": "b544c9555695fcb67b23360465b35c5d0da526f0633572f29a3a5e510dd5f43b"
     },
     "docs/recipes/data/nested-temple/v1.json": {
-      "bytes": 4488,
-      "sha256": "613f670a7b200a76e5f5d144ec93bede7f338b9d8cde66c55f104c8310538370"
+      "bytes": 4728,
+      "sha256": "28db6fc32c17c2370e3760726c7aa1acf70152c707a956ee40596730c4b5c2b5"
     },
     "docs/recipes/data/nested-temple/v1.json.br": {
-      "bytes": 1639,
-      "sha256": "241ca5adbd3373f6b5dbc2953fc5235f998930fda67d6d73730548d20c270c39"
+      "bytes": 1736,
+      "sha256": "368f1f887d2f9cd394fda233ecadb16e5b28253c2a9ac144f13dcefb6b4aff2d"
     },
     "docs/recipes/data/nested-temple/v1.json.gz": {
-      "bytes": 1796,
-      "sha256": "6a4f4c108e6328a4e1b562528770012f904ba86fd3776fcdf4375c83a6c31b2f"
+      "bytes": 1865,
+      "sha256": "70374f640012dd61fbe81acd90550b29b5337a429f9f2a2514fa6286fc14bd67"
     },
     "docs/recipes/data/nested-temple/v1.md": {
       "bytes": 4080,
@@ -3227,16 +3239,16 @@
       "sha256": "3717549f1ab5130c1f71c7ccd18537efd48082f99618f250ee645180ff883065"
     },
     "docs/recipes/data/path-clearance/v1.json": {
-      "bytes": 3060,
-      "sha256": "33e84f75c093f0e88b24bcf3807c627c4d0c7ad0fefa33a7d112d1f3d45f811b"
+      "bytes": 3295,
+      "sha256": "3c568575ebd754f8b71bed9286065fe30ba2edb35c648e77fb8803fa9d1496c4"
     },
     "docs/recipes/data/path-clearance/v1.json.br": {
-      "bytes": 1240,
-      "sha256": "290853e0f70bfa8595f03b54864e2fde44a03a0eba1474a70e9cc964ce844e4a"
+      "bytes": 1320,
+      "sha256": "4fa828f21257fd24eeb48230008e50e4adf831cdcd0fadcbbbb2e3b69e5e7101"
     },
     "docs/recipes/data/path-clearance/v1.json.gz": {
-      "bytes": 1322,
-      "sha256": "655a28c4e61c5c495db7a034ff8f4b761d537992585b5fc9f58517af9c3b6749"
+      "bytes": 1406,
+      "sha256": "2ae36da0cfecbbc6fd78ac582447e88ab387b6c8a9954496929056b256f2d775"
     },
     "docs/recipes/data/path-clearance/v1.md": {
       "bytes": 2982,
@@ -3267,16 +3279,16 @@
       "sha256": "e7f2fd85a324009a107c0e70edee67e26e4bea22c3f5d86fbd175fba0f7160c9"
     },
     "docs/recipes/data/profile-studio/v1.json": {
-      "bytes": 4512,
-      "sha256": "5cad3801907934410a66cac68c8b70935a4a0bf1de6c50692b3325e77abb5d3b"
+      "bytes": 4754,
+      "sha256": "5609dbbefe352193fe15aac14f5004fba7df1ff35085ba9cb069d92cc69dbb30"
     },
     "docs/recipes/data/profile-studio/v1.json.br": {
-      "bytes": 1634,
-      "sha256": "86a289e22a8bd1dc8da283951d0a01324ab6aa17006633a813e2aee404054736"
+      "bytes": 1690,
+      "sha256": "de61f82a747339c1e7575081991f4446739c4608296c3217c1de3efc37bbb938"
     },
     "docs/recipes/data/profile-studio/v1.json.gz": {
-      "bytes": 1776,
-      "sha256": "1ccae0b90704f4cf4d4fc7dc723fc710ea6fedb5c50837433dcf05caf06c6a99"
+      "bytes": 1853,
+      "sha256": "adc0b7ac41cf95636c0a0d4d69196da1c1ef3da95aab84d0a1989f32d65b9aa2"
     },
     "docs/recipes/data/profile-studio/v1.md": {
       "bytes": 3827,
@@ -3307,16 +3319,16 @@
       "sha256": "813720f1100ae1cb99e901064f2d5efe7a3ccc43b6e0e8f3730351699a209cc8"
     },
     "docs/recipes/data/swept-arcade/v1.json": {
-      "bytes": 4500,
-      "sha256": "43869edcbd0cc6e2f1e57cf8cd8a3b2f98a124af65f29162e3c17306c176cc78"
+      "bytes": 4744,
+      "sha256": "af96ec57e84e95661f88c44cb47bd0418ec36a4d36da48affef3f10c1a14f9c7"
     },
     "docs/recipes/data/swept-arcade/v1.json.br": {
-      "bytes": 1627,
-      "sha256": "35a0c6386bcb737297bc39cdf3a3648df8615cac791372f2d8cc797b484681b3"
+      "bytes": 1702,
+      "sha256": "a305caa8f7c8c8204ade81ca3bdde910d27abb3a8d7fc6e6414bc61225e12ebf"
     },
     "docs/recipes/data/swept-arcade/v1.json.gz": {
-      "bytes": 1788,
-      "sha256": "f76c1f0a012355d60ffead01b0fb091a09513d705ed95554d6f70eec76b28985"
+      "bytes": 1851,
+      "sha256": "867a2061b8ee624bb1a8bbeceb12595e2cd3b9a6c47b287f16c203dd4b634bdf"
     },
     "docs/recipes/data/swept-arcade/v1.md": {
       "bytes": 3814,
@@ -3343,16 +3355,16 @@
       "sha256": "95052da41ae321aa1ca9fe350e719a56a80196a823bf7ae22a3581874980bdfa"
     },
     "docs/recipes/data/terrain-aware-pavilion/v1.json": {
-      "bytes": 4159,
-      "sha256": "c22fab3a58aafac44b4fc7d3e6f83827f23773866efb2d143ccb6ef7e908a263"
+      "bytes": 4406,
+      "sha256": "8b1bec7e046fe223acdddea5b77d43104dab8066bdd79a9acc6f67ade20384a0"
     },
     "docs/recipes/data/terrain-aware-pavilion/v1.json.br": {
-      "bytes": 1595,
-      "sha256": "442ad78f9269f97f05c6b7b266f50671606f3886ea61a40c8f57df57fd8a208c"
+      "bytes": 1652,
+      "sha256": "0661c5f5851ecb6377817bd95f84e9b7c780829643960b5f45b3459fd36d3366"
     },
     "docs/recipes/data/terrain-aware-pavilion/v1.json.gz": {
-      "bytes": 1705,
-      "sha256": "41eae90a5b97d8fe63eadd1a3737e77ee2ee20ff11835d45d5839b4f75e31a3a"
+      "bytes": 1759,
+      "sha256": "1ad20e8b139eb496096036a7fa0c54bc1ae0fa1db8afc7d2a2f11a732edb0c8a"
     },
     "docs/recipes/data/terrain-aware-pavilion/v1.md": {
       "bytes": 3737,
@@ -3383,16 +3395,16 @@
       "sha256": "dc569c86737b66f6af3c017365d2af604ad6cfcc6a3471bc769d567e4f61cca6"
     },
     "docs/recipes/data/terrain-linked-bridge/v1.json": {
-      "bytes": 4929,
-      "sha256": "d078411b0f63e34521845ccbce905b9e2f6a99089e767437a3d757cd9271ae0b"
+      "bytes": 5175,
+      "sha256": "095ca5a40ebf754afac5a87ab7af6565a03b715c44fcbe20554a0d25efd1511a"
     },
     "docs/recipes/data/terrain-linked-bridge/v1.json.br": {
-      "bytes": 1860,
-      "sha256": "3f09e97634f6f039b75eafaf8f9a7c6e40661fbaf5d5b7548e61ce2c4ad5a381"
+      "bytes": 1934,
+      "sha256": "ab28475c5daa8c26974d28394549332b410c3d1e12af5fe2461624892b82ddc6"
     },
     "docs/recipes/data/terrain-linked-bridge/v1.json.gz": {
-      "bytes": 1977,
-      "sha256": "fcd436d594841342d9419af95a827ba22d813d8a74514393554efd15cf81fa0c"
+      "bytes": 2048,
+      "sha256": "03c16613ef33afdf07f48ea3cbef2107d49be68fa899c0c473d13e3032253b13"
     },
     "docs/recipes/data/terrain-linked-bridge/v1.md": {
       "bytes": 4393,
@@ -3423,16 +3435,16 @@
       "sha256": "935f4f425bd0bd8d3138b7f758fd80bb009576516462027d6e4043587a771d78"
     },
     "docs/recipes/data/terrain-linked-garden/v1.json": {
-      "bytes": 5528,
-      "sha256": "ee7eab021a07aed4564e00b174de5a017cfb18226b844e31485f9428570067af"
+      "bytes": 5771,
+      "sha256": "ccbd0c3cf5b6ab547f2f22f98650959be6b8b3ca3136b2ac456755386eaf1b29"
     },
     "docs/recipes/data/terrain-linked-garden/v1.json.br": {
-      "bytes": 1963,
-      "sha256": "b073ba3d7701e72dae0399228b23363ac4f8dd4d186a2eb6554d8db0f9722e22"
+      "bytes": 2013,
+      "sha256": "319a61cba8cb2d32ee0efb90d3c8cb6d90ba7f7afca7aebf874550ef76021552"
     },
     "docs/recipes/data/terrain-linked-garden/v1.json.gz": {
-      "bytes": 2071,
-      "sha256": "bcda94d7784ac22f56e00576f9104d0f9b2decceca08cd9760ffe478b1022614"
+      "bytes": 2118,
+      "sha256": "882d1063346137424f1589bf2b5c72d3df906e1f75b97aafdb53ec16615be1f8"
     },
     "docs/recipes/data/terrain-linked-garden/v1.md": {
       "bytes": 4758,
@@ -3463,16 +3475,16 @@
       "sha256": "04bfc060d27f823b452923f6815385ee52b3026257ad9f5267b86dff01bf2213"
     },
     "docs/recipes/data/terrain-linked-path/v1.json": {
-      "bytes": 4876,
-      "sha256": "044ac0db8ae2ea480509ec7270a5763e51ae059137d717b0a5dc0aea32d42609"
+      "bytes": 5114,
+      "sha256": "2eb88b41e62822a1d47b45942c522af183bde29690c4699ec1d4d24c45f944e7"
     },
     "docs/recipes/data/terrain-linked-path/v1.json.br": {
-      "bytes": 1850,
-      "sha256": "4dbcde27c2f2380a0cbc0db59762b80ca8706ab15782e9f33e92e5025a516925"
+      "bytes": 1886,
+      "sha256": "e07bab88b8bf681274dc9b6f5220819a52d7d0b91a51eb82cfab8f8096cb4e38"
     },
     "docs/recipes/data/terrain-linked-path/v1.json.gz": {
-      "bytes": 1971,
-      "sha256": "40b7b23855f970fd4b87f807f0e7b81ab4f3d51d53507d5c393f29d44e6c5096"
+      "bytes": 2017,
+      "sha256": "eea29ea678341a8cb58ccac09123ede522eea7b03eb256971e410e5432308e39"
     },
     "docs/recipes/data/terrain-linked-path/v1.md": {
       "bytes": 4354,
@@ -3495,16 +3507,16 @@
       "sha256": "04718775f5d44ce173aeea488f0d92b0b062ab4700e39c84eaacd8f4ab82b96d"
     },
     "docs/recipes/data/terrain-pavilion/v1.json": {
-      "bytes": 3121,
-      "sha256": "4bab91d7c450f65000d0bed109336a176e1ee59754f92e7196a8144cc1cadd89"
+      "bytes": 3369,
+      "sha256": "3c99f345898948a90219d502f78280cfe5d984b52d22cc30c9570ac61248741c"
     },
     "docs/recipes/data/terrain-pavilion/v1.json.br": {
-      "bytes": 1228,
-      "sha256": "a36aaa71dde2355d80f3b221ba57c2f61664b0c9df5020b1a791243d5f42a648"
+      "bytes": 1307,
+      "sha256": "71e6ebb52a120d17d0a60a316812025bb140db9ea6b73d308f6ad3db75a1ed93"
     },
     "docs/recipes/data/terrain-pavilion/v1.json.gz": {
-      "bytes": 1326,
-      "sha256": "37f331be97514cb203f0183a5737b54d62113c441b0d4781dcd15ee4078f73b4"
+      "bytes": 1402,
+      "sha256": "0742e151228358f93482ac60873d2541bb5509a7bd30ef519f58f2de3cd7ddeb"
     },
     "docs/recipes/data/terrain-pavilion/v1.md": {
       "bytes": 3026,
@@ -3527,220 +3539,220 @@
       "sha256": "f0b768288e21a3918d0b9255db523a79c616382a80f29ed9128b14fcf21752f5"
     },
     "docs/recipes/entry-roof-workshop/index.html": {
-      "bytes": 14081,
-      "sha256": "d7f517ebb51f157c55b932fa79622115e416cd92350e0f9efdc055780294518f"
+      "bytes": 14217,
+      "sha256": "3e5405e28e45d9133acc0e6b15ddde67804f2724abe3d3ffe916d4ef2454a0c9"
     },
     "docs/recipes/entry-roof-workshop/index.html.br": {
-      "bytes": 4040,
-      "sha256": "ff244ea5d6c44f164a111fcb3882b402476cd3ce1acc2883f2194a6a19f667a5"
+      "bytes": 4071,
+      "sha256": "314d6243d251e0927d800609dd3b65ab937f0cdae893e0224ea1c2fbf761eab1"
     },
     "docs/recipes/entry-roof-workshop/index.html.gz": {
-      "bytes": 4333,
-      "sha256": "e63d9f9d2ea4b75805cb2aaab787bc282b2c1b6d8e50f7226f0a3e75c8fb3fcc"
+      "bytes": 4380,
+      "sha256": "0f7e17c90c2952a150878df3df1c10c1fff3cae8e358e37b9b73c9165614cf57"
     },
     "docs/recipes/entry-temple-gallery/index.html": {
-      "bytes": 14243,
-      "sha256": "da57b212375788a8429aaffada4f838b1b8f9e8d672f81a2f8138cf13ff00fe7"
+      "bytes": 14399,
+      "sha256": "a8b10445f50c70223c03bde51b940e0f30da5e5deb2ad6399c13fae40e1197fb"
     },
     "docs/recipes/entry-temple-gallery/index.html.br": {
-      "bytes": 4063,
-      "sha256": "6338b09f5f442486c088629db873990ec209949e46f73f40211c49aeaa19089a"
+      "bytes": 4122,
+      "sha256": "e54666879a20f59af7fde3d48b2802d6dec138903337274efef223c358100cfe"
     },
     "docs/recipes/entry-temple-gallery/index.html.gz": {
-      "bytes": 4350,
-      "sha256": "544b9d14af9ebe33dacdd0709dfc21e9b53009e02e10c9cde824d9594ff8fe04"
+      "bytes": 4422,
+      "sha256": "9fd3583cdf930ecc4a4efb3461a8603470a91a7d86b13226c553d081d7b742ee"
     },
     "docs/recipes/entry-temple-garden/index.html": {
-      "bytes": 14482,
-      "sha256": "d33abbfbf3c3b7b532d7e208246cc2c0c6196f3e66599f4265439c56c79ca61c"
+      "bytes": 14578,
+      "sha256": "37bf9077e761a2a19adc7469c8ed5619c9096b6c54a81b5d2b396b0a60f02ab7"
     },
     "docs/recipes/entry-temple-garden/index.html.br": {
-      "bytes": 4088,
-      "sha256": "97131ed6624c33ba1c0d78f5c3544266d1c5ce6c235661e0858c873b95f06d4e"
+      "bytes": 4126,
+      "sha256": "849567704656d6f7477f13268959e5202cacb7a1975792b851012fcb70581e39"
     },
     "docs/recipes/entry-temple-garden/index.html.gz": {
-      "bytes": 4386,
-      "sha256": "c4f767cefdb47ffebe9c5b9da23b080b64a6e831caf07cab9fad31735541506b"
+      "bytes": 4425,
+      "sha256": "7cafafb76b77e44396725392173f224c3bd3852d4e639725af32ab5c0f15b64e"
     },
     "docs/recipes/flowers-in-motion/index.html": {
-      "bytes": 11346,
-      "sha256": "0d5c9f788c18725ef59cc5861c9782dc9d62543aef9d2907127de66c24035fd7"
+      "bytes": 11686,
+      "sha256": "2da4cf9272dcdf036b9daa69d758c0d086c09879b96dfdb1c474502152f1db3c"
     },
     "docs/recipes/flowers-in-motion/index.html.br": {
-      "bytes": 3367,
-      "sha256": "0c48c9cdfb088b6d61904771fbe79b9b7d665d72a30e973bbbb9c4d15627be8b"
+      "bytes": 3423,
+      "sha256": "0322e4f9f283696c5bda1b02129506b4d61685a96e5a5f52f155e8ecb09d7371"
     },
     "docs/recipes/flowers-in-motion/index.html.gz": {
-      "bytes": 3661,
-      "sha256": "b2f6cfadd107cc1fe87e60445cebe149e9ee148fb167f5c036bee9906d382e8d"
+      "bytes": 3722,
+      "sha256": "c6356fe7cb122b8a8d61224a0d3c8c56e7a28ab8f8b6a4bfedd893ad87be85c8"
     },
     "docs/recipes/footprint-placement/index.html": {
-      "bytes": 13144,
-      "sha256": "d004de9314694d8a263e3a3745a2722fed5126ae9fdc4da2836bad1edb3e3a0a"
+      "bytes": 13160,
+      "sha256": "96d6321889c387d52197a7519474b7f092f904f76e23fd50940a1637d3b8b218"
     },
     "docs/recipes/footprint-placement/index.html.br": {
-      "bytes": 3900,
-      "sha256": "b9e058d7581aa07c4dc02a0fff589c07ed3f6c236c136b133a84dbbb3c65fbfb"
+      "bytes": 3931,
+      "sha256": "28f2709f542f71f8439d2502a50d6fdccb9994380fb01e96d9784ac6fa63b04a"
     },
     "docs/recipes/footprint-placement/index.html.gz": {
-      "bytes": 4217,
-      "sha256": "3f7c97a3e2ca03012c4520d590702e2a1fd83f398687460c5992e6de9ee5c5f7"
+      "bytes": 4253,
+      "sha256": "610e6ac757e2236057f132213f34a0db7f0a798656757ddd69edaf33a9e8a056"
     },
     "docs/recipes/handle-temple-garden/index.html": {
-      "bytes": 14953,
-      "sha256": "edd6958223fc0b7634dbba09e22adc42e5cc3e6c31cb11dac2260ed8abcab516"
+      "bytes": 15037,
+      "sha256": "7b11a6033a4a9078b6c47f08c82012bbc355af999fa2afd4170baf1462f509b7"
     },
     "docs/recipes/handle-temple-garden/index.html.br": {
-      "bytes": 4311,
-      "sha256": "c91dec0f48e25d2cb998f5b3c73e4d0d0f7438a7cd2e9d178e70d2867c1eae02"
+      "bytes": 4343,
+      "sha256": "97d928c27058587318ee8e206e0e2dd29956f65fd6a1f207d62ce367812b0d2b"
     },
     "docs/recipes/handle-temple-garden/index.html.gz": {
-      "bytes": 4624,
-      "sha256": "15ed7f31d14720cfaa6637f1a389b6befb5af2e21d42041cc0120b8b2dae2c68"
+      "bytes": 4662,
+      "sha256": "ee0894c928fab18ec494421357a0620cc12f0d6ed1c561d95cc439be74c8c14c"
     },
     "docs/recipes/index.html": {
-      "bytes": 90754,
-      "sha256": "1f50d4134b74c47e81745464ea56ab769f38b11fe8d62cc4dec5170236769112"
+      "bytes": 91014,
+      "sha256": "9a2a1c97a945322162cd426e48728fe1c2ac3ca6c808d82c4a7a995c5e7be541"
     },
     "docs/recipes/index.html.br": {
-      "bytes": 10392,
-      "sha256": "0b6b2b8fa1ac28ff9761b2f1d638ea8e1746af4c905d9609d37adb74deae6ce7"
+      "bytes": 10411,
+      "sha256": "57f6f4a8f89c057cd9693a7d7f12856b131078aa0cd9f1ad143c6a8c95bf2d4c"
     },
     "docs/recipes/index.html.gz": {
-      "bytes": 11358,
-      "sha256": "8770af32426b37a9e93d26330db4f1ec79abe4987f57ed84c2fc120079330ade"
+      "bytes": 11374,
+      "sha256": "62cd038192c62dd0783b7069e5330ee7e10fb3048d5e6253ca5f92f97de76ed3"
     },
     "docs/recipes/japanese-bridge/index.html": {
-      "bytes": 11854,
-      "sha256": "e2ec3912c27ba32be95c812cdaf521eb369c0afaf558ba7dfe24b925807f6c7d"
+      "bytes": 12246,
+      "sha256": "01c0aedd9d396c09c7d26f1bfc55db726d5151213ebe1d98189999dd465a5b59"
     },
     "docs/recipes/japanese-bridge/index.html.br": {
-      "bytes": 3483,
-      "sha256": "b1cdf255bc72b09bb4b53afc9766d191c21cd3d23a0ed77b8b0b23eca3ae655f"
+      "bytes": 3529,
+      "sha256": "6923ba39b96aae768c68edb1b6a46a0bc2be776bdfc4db82c86b1816d71fd778"
     },
     "docs/recipes/japanese-bridge/index.html.gz": {
-      "bytes": 3781,
-      "sha256": "ca48314444dc55f5944e5559632d91f53a3f6902c053a7af2cc4a8aa8430cc4e"
+      "bytes": 3827,
+      "sha256": "5f2aa80dd3bad241dd2777f7249a934282103fc13d2ad7fe9c0e08af8bf8b21b"
     },
     "docs/recipes/japanese-garden/index.html": {
-      "bytes": 12647,
-      "sha256": "51c96e6433119dca78346462ac0ae15ef3be6d8416794df9e417231fc15c61cb"
+      "bytes": 12927,
+      "sha256": "0e0c2919a9198e93e1ebbe39dd0ae65285f8505df748805ec771fac7e172f528"
     },
     "docs/recipes/japanese-garden/index.html.br": {
-      "bytes": 3621,
-      "sha256": "d73c48b77ce7edb38b05a7715479866926a405fe661f67dbb6ee372cfc3ba833"
+      "bytes": 3670,
+      "sha256": "72f953ed7c828478ed8b3a208a5878e46140baf69987c4efacbbc01d5979ae78"
     },
     "docs/recipes/japanese-garden/index.html.gz": {
-      "bytes": 3948,
-      "sha256": "0ae2fec472bd6771d7a8b617bc734a761f2669249ac88019e622e3b8f2e6ab36"
+      "bytes": 3991,
+      "sha256": "7bed628cb09850150920f466fb84a6aca9e15d709c5e00858fedc41e8193a5b7"
     },
     "docs/recipes/japanese-lotus/index.html": {
-      "bytes": 11743,
-      "sha256": "bd1e0d4cc7f381be3fb595500a10748e67ce6a7252ee2dbd49f3d982e22ea6a7"
+      "bytes": 12175,
+      "sha256": "848369d75797eb49c2f5f05a55d2f379d36a212b8b5d4d6e726eaac194d1a466"
     },
     "docs/recipes/japanese-lotus/index.html.br": {
-      "bytes": 3473,
-      "sha256": "4b08a6616b61dee0ddb02ac084a0e9c0a98d2eea31fad398979ff81321540dcb"
+      "bytes": 3524,
+      "sha256": "a384ec882328d8574eaf377cbde7c8ac6ac8609acfc3d816188f54a100a9d8dd"
     },
     "docs/recipes/japanese-lotus/index.html.gz": {
-      "bytes": 3771,
-      "sha256": "1fac820d2643bdd7f560eccfe4094b96e7b6bc32711cff67ef17dc2d055a64b2"
+      "bytes": 3829,
+      "sha256": "e1aacad06e79d7e72e58f402147c2ab770df94920f3ec9ed5f5f25f710b6ea21"
     },
     "docs/recipes/japanese-passage/index.html": {
-      "bytes": 11740,
-      "sha256": "321ecb6798f56c0bf0eff09e649a1daf6caaf283d0ad45116cc2f0fd12a7c471"
+      "bytes": 12196,
+      "sha256": "38538e926305f649c830a49c3ee9d1675ddcb523af4ec5d94aa6e566e340819b"
     },
     "docs/recipes/japanese-passage/index.html.br": {
-      "bytes": 3460,
-      "sha256": "8246cdbcddc46ae589a33118fe322411b0860b1fcd6c0c9a7d400e8286d47f33"
+      "bytes": 3513,
+      "sha256": "e8e0911d7c439004837730a96b20f85d8a0b0aa96122507e25605f4de24758f5"
     },
     "docs/recipes/japanese-passage/index.html.gz": {
-      "bytes": 3753,
-      "sha256": "fcb5a58bf98b374360ca24596e417e2c3f7d1db0cd34f8c0b5fbe1b1af244ccc"
+      "bytes": 3807,
+      "sha256": "6238d9cb558c84e44c9eeb4ef34ff4e9a484276adf53d2506a86ea19ccb0cf71"
     },
     "docs/recipes/japanese-pavilion/index.html": {
-      "bytes": 11982,
-      "sha256": "c7b87d15a874bfe8b2e5c96c6d9cdb5d7165e32e187956b7142d6cf7af39ba5a"
+      "bytes": 12334,
+      "sha256": "b2ace44b0e444e8acee4719823d9d9235a8aea13bd95e1b567895113e93743f7"
     },
     "docs/recipes/japanese-pavilion/index.html.br": {
-      "bytes": 3497,
-      "sha256": "d4e2489d374f24530eff67c77edf4b226d4bb6d0db0d09da6f797adcd44898c0"
+      "bytes": 3552,
+      "sha256": "2da32f1eeaa9c91a9c636d98e801ad239fa9b84aed4d433dbc5352306633a52c"
     },
     "docs/recipes/japanese-pavilion/index.html.gz": {
-      "bytes": 3788,
-      "sha256": "90f8b5b2f25507607e308ef17af2e5730fea0cb9d806a12d4cc2caa03f1d37da"
+      "bytes": 3843,
+      "sha256": "955287c50b51d8bffe3a1c3a1ea37b6ba818d19f8e9a0b28d2b56a2f5c52be47"
     },
     "docs/recipes/joined-roof-workshop/index.html": {
-      "bytes": 12503,
-      "sha256": "a7c581c53365c26d3fd3cc5e9f3b48fa7011059c72898fc123aef72e1b23d894"
+      "bytes": 12675,
+      "sha256": "50d75f63b298f485c4d31e4fce5a72dfc02ee182dbd6a9424ae373f5d912d477"
     },
     "docs/recipes/joined-roof-workshop/index.html.br": {
-      "bytes": 3685,
-      "sha256": "dd59fce5ec9cb7edaf03213feafdd3a5e165f0eb923d48553574844e43dc2ecf"
+      "bytes": 3730,
+      "sha256": "980a15b30a2f85062cc5896913e4799a37cbe652e74fec001cca0006fc330663"
     },
     "docs/recipes/joined-roof-workshop/index.html.gz": {
-      "bytes": 4000,
-      "sha256": "265b7d62713a449afc890d9c667d0b71684425278a8c8cc00afdc7c1bf6a7443"
+      "bytes": 4044,
+      "sha256": "ab4f47922addbf491a0474777723b3f623ddde6ced85fb3d8d451efdf6a9d177"
     },
     "docs/recipes/joined-temple-garden/index.html": {
-      "bytes": 13694,
-      "sha256": "c3a664f255e49cca585af74a2faaa0caf8d3cd8c4cdf2914ddc9e536ecba453c"
+      "bytes": 13742,
+      "sha256": "3dfd4fb53d7efdab4ff912d62b2998bfd96a76b6379e12ae37216d9a9f4f54eb"
     },
     "docs/recipes/joined-temple-garden/index.html.br": {
-      "bytes": 3844,
-      "sha256": "e9f71a4a308a1988b545e5f78a89ddba6097ee28962871d277e03f969091963f"
+      "bytes": 3894,
+      "sha256": "b02062946f7f750e655ff52ff7a65ec023b8bbaa549a1689e1bb07a06b62c037"
     },
     "docs/recipes/joined-temple-garden/index.html.gz": {
-      "bytes": 4141,
-      "sha256": "46646ac07ddb3ad9010b16882cf9bacd645952155fff3ccab886f73c7a1f6d00"
+      "bytes": 4192,
+      "sha256": "2df01d708b6eb9823090806ac8df2195000e9a2b21870b08f57b5e0980bcef0e"
     },
     "docs/recipes/joined-temple-hall/index.html": {
-      "bytes": 13240,
-      "sha256": "eb50c0c6641d76a9ba6b7c93931067ad2edcf10211ab5f01fb860db81e6fa87b"
+      "bytes": 13320,
+      "sha256": "dafaafab51caa91d5688d023859b79a89814235c3846debde263f30b87b1d181"
     },
     "docs/recipes/joined-temple-hall/index.html.br": {
-      "bytes": 3785,
-      "sha256": "07e8d223a764f68ac3844d32786242fda89a7b5bdcb33a7234d94c0f56836bef"
+      "bytes": 3810,
+      "sha256": "6b25e12d1c924c2a6bcc759814f136907c04add1ba0394d8124a11417984c2ee"
     },
     "docs/recipes/joined-temple-hall/index.html.gz": {
-      "bytes": 4079,
-      "sha256": "1240fbded1bdf1b85a6e39a32ac0100dd27bca0f304c321de395e989eb065cd6"
+      "bytes": 4104,
+      "sha256": "a8f9d2bfe6642c168aa3a7920a590bd65beb479b096a7da9ec5a5b8b6b624111"
     },
     "docs/recipes/linked-roof-workshop/index.html": {
-      "bytes": 13411,
-      "sha256": "1f5c6cd82041577b073236f5103024160ad8114d3be6bb030c73f144172de8ef"
+      "bytes": 13603,
+      "sha256": "e293e53ef5ab8c5fbb8c81325d090c638aa1e97e0bb84c2d664435fbab494fd5"
     },
     "docs/recipes/linked-roof-workshop/index.html.br": {
-      "bytes": 3831,
-      "sha256": "c2b750d2757df3ab0083cff8fde3ad77bd61d1379bde437dbef6b2581bcf5be1"
+      "bytes": 3871,
+      "sha256": "975f15b595f6676aa784ea5e5350ffcc86b7964c07a2e5f7c3efa3f63e24ff07"
     },
     "docs/recipes/linked-roof-workshop/index.html.gz": {
-      "bytes": 4122,
-      "sha256": "2f57f1cbf9f1362f173281e473215e3d2fc3890fa87d283da22d9ff981e4cf71"
+      "bytes": 4165,
+      "sha256": "f9f2e31170fe2842685e0b3191ec2fa16d733f83400128e5ad6e43827e165051"
     },
     "docs/recipes/linked-temple-gallery/index.html": {
-      "bytes": 13601,
-      "sha256": "63368f8a920452114a656ec91a0dd65ce902943673639b634bc48efff95528cf"
+      "bytes": 13805,
+      "sha256": "1f2a9244422ec98efadad94029fa67d965ca07827fd6852ffdc6e509385a29b9"
     },
     "docs/recipes/linked-temple-gallery/index.html.br": {
-      "bytes": 3868,
-      "sha256": "c68cbe6e5c56214198d955d0a6ac7c76ee1c5aa10df3660d4ea60c917ab249ec"
+      "bytes": 3906,
+      "sha256": "8052f7d0e91c9bc9b97a9573c1f0e5b0a7c49c2e4bc0c65a060753191179a502"
     },
     "docs/recipes/linked-temple-gallery/index.html.gz": {
-      "bytes": 4147,
-      "sha256": "881ba1a6e06c6c9e050f36f166e8e9bd55284538e7a825f039e997fdc65487b9"
+      "bytes": 4178,
+      "sha256": "92997d4a548af6e5c00fcc793f8a621773c77e7164f7fe0ec669800e4dc06853"
     },
     "docs/recipes/linked-temple-garden/index.html": {
-      "bytes": 13843,
-      "sha256": "7cf37e761adbb5d6e2217113e08e18ebf5488104347694f5b3bc372563f4b85e"
+      "bytes": 13991,
+      "sha256": "505a20cdec0d9ff43b783e443950354485a99eb9be94d50f56e1c109d7e76607"
     },
     "docs/recipes/linked-temple-garden/index.html.br": {
-      "bytes": 3890,
-      "sha256": "fb8c7a17a722026a2dc7c024724003f4055639b141f31022aae8e318235368c2"
+      "bytes": 3939,
+      "sha256": "ab63e572d0e8611b2b5ca09c6e0caf62ed2ab185025567171ef207783d3fd219"
     },
     "docs/recipes/linked-temple-garden/index.html.gz": {
-      "bytes": 4179,
-      "sha256": "61304704da0ddc61dcfb1c950807538bae5170b188915aacd78fcd269372dfcf"
+      "bytes": 4223,
+      "sha256": "893c40904097bf090b743d6d0f9b4b01cf11fbcee44449b57c8d58b346b11ccc"
     },
     "docs/recipes/llms.txt": {
       "bytes": 7832,
@@ -4171,28 +4183,28 @@
       "sha256": "945ed3d427e66ffc08c6af4298247700ccd66fb4bc7c0bb9c0ba66693a5a8651"
     },
     "docs/recipes/modular-facade/index.html": {
-      "bytes": 12140,
-      "sha256": "c7d18d93a347740d896a6c8083f6a8b8f9272988cae3b8cd60a135ff679dd33f"
+      "bytes": 12412,
+      "sha256": "fc3239d32bbff980fe7b2c70e14f39ed2e8775971650bbe402ef051b9cb70861"
     },
     "docs/recipes/modular-facade/index.html.br": {
-      "bytes": 3577,
-      "sha256": "bf7d9acae2c1076f39191b8bd7ce113597487ec06a53d71804d44736a8734e14"
+      "bytes": 3606,
+      "sha256": "7b8d6bb4cf1d4b11e46ac0187598d4ffc18652bb00c678a6b89163674f41b37a"
     },
     "docs/recipes/modular-facade/index.html.gz": {
-      "bytes": 3884,
-      "sha256": "0bf8f106d53e1df9b72c194cefceca5e21547e1ad42de5ca844d8192e44f118a"
+      "bytes": 3919,
+      "sha256": "c3eac0c8127d475b98de5ef6f0b883f81cc8ca8c57dfd1708dc6b759091bfdcd"
     },
     "docs/recipes/nested-temple/index.html": {
-      "bytes": 13304,
-      "sha256": "c9b474e164dd7b703e48ca349950d13d462333456e217ccf67c5198238254bc1"
+      "bytes": 13200,
+      "sha256": "14adcf50ab1c9010e208e28b5f43396d18d3dada183fd89a0426471d8728daa0"
     },
     "docs/recipes/nested-temple/index.html.br": {
-      "bytes": 3789,
-      "sha256": "3e84c538b72e4407c54939b34b2c758938d1c0b3c86635f8906eda48889d2691"
+      "bytes": 3841,
+      "sha256": "ee4207b4cc8ca20726628c886b349d3e12ea2b28fbece5234fe0ea341d405814"
     },
     "docs/recipes/nested-temple/index.html.gz": {
-      "bytes": 4107,
-      "sha256": "f5212b62cec4d5d344b57aacb2261c5c43cb960ec69d0c3ad2913cc3ae5c7350"
+      "bytes": 4158,
+      "sha256": "428b48f79fabb4a96b6d68bfbd96f6c13d8a50989d31f289d2d71947f1583428"
     },
     "docs/recipes/operators.json": {
       "bytes": 13259,
@@ -4207,100 +4219,100 @@
       "sha256": "85503eb0ef5981c5d5befb0b4175ce2ded9c21d25dc613a9893e92ad9f087153"
     },
     "docs/recipes/path-clearance/index.html": {
-      "bytes": 11589,
-      "sha256": "3791c64258337b26cee173dc40d72db73de00aa42c20c69ecdd08c2586ab4c0c"
+      "bytes": 11957,
+      "sha256": "5dca9c886dcc58185a66b1eb1eef4bfc1e1ae5cae520c26de11b3451d5f8885f"
     },
     "docs/recipes/path-clearance/index.html.br": {
-      "bytes": 3489,
-      "sha256": "0942104e5a8400c2cb7a458656570ceb62372abdee572b7ac234daafbf0fda00"
+      "bytes": 3547,
+      "sha256": "66758709c5882f757208c9505545e84c3fef121f0163af9187b01062065cfdb8"
     },
     "docs/recipes/path-clearance/index.html.gz": {
-      "bytes": 3777,
-      "sha256": "8514687323e1c7a52f21f3eb48cc9af1b3943b41a9e589dee05b492444d56e5d"
+      "bytes": 3838,
+      "sha256": "6d8a6eb967b533888308ac79c3ade8fa2406168c0fb2e1e6fdaabf1ba7149a4f"
     },
     "docs/recipes/profile-studio/index.html": {
-      "bytes": 12051,
-      "sha256": "e47413b70d7ba5399a976f47e8d705b7b93c22104676f82c4f671068487c1cd2"
+      "bytes": 12379,
+      "sha256": "dafdac811f7a01ce92770c8b1b75222ee57e99b5bd506856d7362303e2967c01"
     },
     "docs/recipes/profile-studio/index.html.br": {
-      "bytes": 3564,
-      "sha256": "0e72fa6bc5a7ec9ef9cf927dcdf9f787e8ff78a6c0c54dc3bc7927f676341a3f"
+      "bytes": 3635,
+      "sha256": "9ce6c9526f5835d848e34c0119af75d038cc6fbd0514d60d93cfab8b6e2f80b0"
     },
     "docs/recipes/profile-studio/index.html.gz": {
-      "bytes": 3880,
-      "sha256": "d1684af0988093c0ddb9a5377cb02a87d99067d6e1bcba56176512d58fa5d77f"
+      "bytes": 3945,
+      "sha256": "efd0898e521641f802af3276d25d3e4de21112951ba250ac43b503d313cbd885"
     },
     "docs/recipes/swept-arcade/index.html": {
-      "bytes": 12231,
-      "sha256": "6aa6cc46f9cc82f5381bdc1ebea7da0c775e9c7fa4c11e89d0fd5d2ad8df5a93"
+      "bytes": 12575,
+      "sha256": "7f8aba9c5a3f3ec02560cbf7d9d8b644e0f82c21d130e143d3cef6c4f8a19d51"
     },
     "docs/recipes/swept-arcade/index.html.br": {
-      "bytes": 3600,
-      "sha256": "c76d2e6d9158f06516be0e0af26fb59789771d3ef11301a95b9b955edec6f293"
+      "bytes": 3645,
+      "sha256": "eb5e16b838831d3f4f00c15d7f4cc458e1a3707d9e2825836ad831e964082ca5"
     },
     "docs/recipes/swept-arcade/index.html.gz": {
-      "bytes": 3908,
-      "sha256": "01d0b74edcef930c4e6cebdc5a245249e9f5458cf9a0ff36d1507841c53a8991"
+      "bytes": 3945,
+      "sha256": "cbb9b8fa11452cbb58696e8379810d8466f9b2ffabfcc8081d081d02c519b7e0"
     },
     "docs/recipes/terrain-aware-pavilion/index.html": {
-      "bytes": 12593,
-      "sha256": "ade0b18fb4989f96e310d1b8c8539ffc564a2687b00f627018c3dac228907b67"
+      "bytes": 12629,
+      "sha256": "71311b937a7ef9934fc303325f87feb74bfb4348d9198e575ad2243e34542e97"
     },
     "docs/recipes/terrain-aware-pavilion/index.html.br": {
-      "bytes": 3673,
-      "sha256": "8baf10464b733c7e718183e59a1b54d50fdc398c23ace8d76880bd3a742d033b"
+      "bytes": 3705,
+      "sha256": "bff2fb44748e22bc5345af73f5870d65007d4a5f5eb8bfaa278c0368ae9d86f5"
     },
     "docs/recipes/terrain-aware-pavilion/index.html.gz": {
-      "bytes": 3980,
-      "sha256": "d6420aeea60e99e81e7fc27a60913ed4cbb711c4ab2b54db559ab59c6462b6bc"
+      "bytes": 4010,
+      "sha256": "2fabdd644df8c2d4611e862b7846fb2a46cefd7e727b85c18c372d24e66a3ef5"
     },
     "docs/recipes/terrain-linked-bridge/index.html": {
-      "bytes": 13109,
-      "sha256": "d12a1abba4019525c13f592bc32fd7f0870ecc3811d81af15558036ccda12ef0"
+      "bytes": 13081,
+      "sha256": "3b1a6fc923e56c86c7b1f4a892d916514d270ce726a5b532e3963c952d9ebcbf"
     },
     "docs/recipes/terrain-linked-bridge/index.html.br": {
-      "bytes": 3861,
-      "sha256": "24e5acd50ee97176aa4bcf47ad160cc6612468f4684b02e5aeeffc1a11c747d6"
+      "bytes": 3895,
+      "sha256": "d1fc11a4df1d1bc5272e079946d1f3971bcaa6295acab6f1d92a991a9f7b4b92"
     },
     "docs/recipes/terrain-linked-bridge/index.html.gz": {
-      "bytes": 4155,
-      "sha256": "1a8b49d233bd4f0ff9572ad871d54ce12a6b34413df36b07d690a8d26794f1e2"
+      "bytes": 4193,
+      "sha256": "be28a1bfdc197d3c8b7bfc5e791d09597b05fe2cf5d9cf4d0f92b20c4219383c"
     },
     "docs/recipes/terrain-linked-garden/index.html": {
-      "bytes": 13359,
-      "sha256": "8015d457352d2c39ea3a575f121e8b20602f71189203294ac7888985b0fb1bbb"
+      "bytes": 13271,
+      "sha256": "ea5a5b98d677a9b49ceb834f3a98c5fd10fc548ecd22a4bb59de4a83e88a8f45"
     },
     "docs/recipes/terrain-linked-garden/index.html.br": {
-      "bytes": 3891,
-      "sha256": "a38e5526875fded5f5f995fe33e432b8ccbfff051d7e8795f5a94e665726f7e1"
+      "bytes": 3907,
+      "sha256": "7dc4be5ab5130261d1ef1465a4fb8c41b9f203db896dc55d07f9fff49934e903"
     },
     "docs/recipes/terrain-linked-garden/index.html.gz": {
-      "bytes": 4181,
-      "sha256": "6cc71c216ad790085f71d17565c860a02b1416cf12d6f516ee18e9c43c0da5b0"
+      "bytes": 4209,
+      "sha256": "97745cccef5b1fca21038658793e1ae99ca6ca6021a1097e26e728bc58bb9b08"
     },
     "docs/recipes/terrain-linked-path/index.html": {
-      "bytes": 12989,
-      "sha256": "34e4caacfa0a98fa37f924bf2b70b948b567301df0cc929cc114652cb4a8b165"
+      "bytes": 12997,
+      "sha256": "742c9e9e0eaee1538cc85288449e0708ee8a9bf547d79f3cff13245b39904542"
     },
     "docs/recipes/terrain-linked-path/index.html.br": {
-      "bytes": 3847,
-      "sha256": "2457603cd1ab59f7667b856661709fbfe4fe8fe1b81dab3dfd1d39083e680353"
+      "bytes": 3869,
+      "sha256": "2cf9af0665f66f81ee184f037601c63088f46315152ba5d580069611736f908a"
     },
     "docs/recipes/terrain-linked-path/index.html.gz": {
-      "bytes": 4151,
-      "sha256": "fd1e1f98215ef52a18ab16cce033901402f52e1c056b575a3c6373a4c51dc118"
+      "bytes": 4181,
+      "sha256": "cd9ef39b020e1dcdaef1625bb2f516f7e03788b8c7090e4a1c2c097c9ecf43d5"
     },
     "docs/recipes/terrain-pavilion/index.html": {
-      "bytes": 11676,
-      "sha256": "ed6d18b02fc30d519e2b0117d7ac32f939e7cad8eeec4377431012877147a307"
+      "bytes": 12056,
+      "sha256": "0655944fb2da90a0d9495fbc736382daec05667bbba301c22878e48e520b49b4"
     },
     "docs/recipes/terrain-pavilion/index.html.br": {
-      "bytes": 3441,
-      "sha256": "b83d9b5434e451195fd28bd962e9bb305f59cf1ea90c21f2277b74ea0571f787"
+      "bytes": 3489,
+      "sha256": "5bf07b81eec7e71fd4ab644db007478b90d3aa603bf8db7726527bcbb762d231"
     },
     "docs/recipes/terrain-pavilion/index.html.gz": {
-      "bytes": 3759,
-      "sha256": "1b21f846b58643e2f356c509c433f712ebe9f029dd21330c10c05fefd61addbd"
+      "bytes": 3815,
+      "sha256": "8ebc5a591706fc205a4af38c8444bd7ef5758828690f589837ead108e4d4a125"
     },
     "docs/sharing/index.html": {
       "bytes": 8898,
@@ -4313,6 +4325,30 @@
     "docs/sharing/index.html.gz": {
       "bytes": 2775,
       "sha256": "252665b50d02b8e7f1e3492f532431148fdef2fe886dd5aac2ff486867ef9bd1"
+    },
+    "engine/1625bdd8cb0ef6d3374cabe3a510c6a696e5175729a571b1b00de5ad602df4f6/app.js": {
+      "bytes": 364039,
+      "sha256": "136b52223b0b18626dc77817cdbe37ad3e394e98d02399720f7b5f723edd810b"
+    },
+    "engine/1625bdd8cb0ef6d3374cabe3a510c6a696e5175729a571b1b00de5ad602df4f6/app.js.br": {
+      "bytes": 85319,
+      "sha256": "9111bac65ba60c3c4f3ceb37b114caed498673c5e9700d08cd6828791588ed3f"
+    },
+    "engine/1625bdd8cb0ef6d3374cabe3a510c6a696e5175729a571b1b00de5ad602df4f6/app.js.gz": {
+      "bytes": 91496,
+      "sha256": "8e8a2e0866a08e65c669bc7fc0a887d9223d8f54a089bb124153624f212edcf4"
+    },
+    "engine/1625bdd8cb0ef6d3374cabe3a510c6a696e5175729a571b1b00de5ad602df4f6/app.wasm": {
+      "bytes": 11922032,
+      "sha256": "1a47c8274cc6c6fa87eb3e661b0530c0dbff261994639166e803fe09a2061ffa"
+    },
+    "engine/1625bdd8cb0ef6d3374cabe3a510c6a696e5175729a571b1b00de5ad602df4f6/app.wasm.br": {
+      "bytes": 3895012,
+      "sha256": "5516ba568bd8ce5e0f2dccacda5652e69fdafb7796de241dbe52bff2b1685d48"
+    },
+    "engine/1625bdd8cb0ef6d3374cabe3a510c6a696e5175729a571b1b00de5ad602df4f6/app.wasm.gz": {
+      "bytes": 4593123,
+      "sha256": "a38fb22cf191ac0f5338cc0ac3a464f3febd0449486efc9895d0c2f5744c7b15"
     },
     "engine/5b068b9149d54a326d0326a9e85b262e2a45f0f0fd9be7fc811d9b30b159ebad/app.js": {
       "bytes": 364027,
@@ -4337,30 +4373,6 @@
     "engine/5b068b9149d54a326d0326a9e85b262e2a45f0f0fd9be7fc811d9b30b159ebad/app.wasm.gz": {
       "bytes": 4243970,
       "sha256": "9674940fe4deced10474fda41bca9916ff33b2edab7c9f0672623112dc57270c"
-    },
-    "engine/d161193e92f06a125f4df4ae8013c65e3e6b4c31b962f28eff833c4b74f35a95/app.js": {
-      "bytes": 364027,
-      "sha256": "8c559724ce0d6562bdb3da4b59c449f08971f830ab6635a849f182733a2ff2b5"
-    },
-    "engine/d161193e92f06a125f4df4ae8013c65e3e6b4c31b962f28eff833c4b74f35a95/app.js.br": {
-      "bytes": 85312,
-      "sha256": "335da2b56419f96324647ea5dac979018f2ec9813d9b51fbf25fdfa6e29e4cc3"
-    },
-    "engine/d161193e92f06a125f4df4ae8013c65e3e6b4c31b962f28eff833c4b74f35a95/app.js.gz": {
-      "bytes": 91494,
-      "sha256": "4194ac1eb388c8baf337c7764ade7b2754842c31e7538c0757a6a93d3cffc070"
-    },
-    "engine/d161193e92f06a125f4df4ae8013c65e3e6b4c31b962f28eff833c4b74f35a95/app.wasm": {
-      "bytes": 10308352,
-      "sha256": "7c195a6191579c97636a90e8229391faf562c800d511e3a0420bd5b2389687f9"
-    },
-    "engine/d161193e92f06a125f4df4ae8013c65e3e6b4c31b962f28eff833c4b74f35a95/app.wasm.br": {
-      "bytes": 3440287,
-      "sha256": "f543b089b2de7f3eeccbcb08234846d65c9d91f4f5b53575859da5d378dcd0b7"
-    },
-    "engine/d161193e92f06a125f4df4ae8013c65e3e6b4c31b962f28eff833c4b74f35a95/app.wasm.gz": {
-      "bytes": 4012393,
-      "sha256": "84f3574593a0b6274e6a388c5729e273decce041506fbb39ac4b055696db60c7"
     },
     "engine/eb106b2be2cdfb222b41358b0ccee09d827c5a5ecac515181b02f222e726e4b4/app.js": {
       "bytes": 364027,
@@ -4411,16 +4423,16 @@
       "sha256": "fb7ee81ce32b447880884904fc5166ca03cd7109d6dc030ce05f6a44828069b8"
     },
     "examples/catalog.json": {
-      "bytes": 175733,
-      "sha256": "0bc8946bbe61ec4b90650740c2c2089f735b291626fcaa702fa66e102ac3ddf9"
+      "bytes": 184688,
+      "sha256": "640664db060458a9dccf23ac05ac27ad8efd54146c14299f546156c41a27dc34"
     },
     "examples/catalog.json.br": {
-      "bytes": 24966,
-      "sha256": "d43c7ed8ab8f835dbe4d1ec3d783268173798a103ab30eb382549bfa2e6500f4"
+      "bytes": 26700,
+      "sha256": "1d1100c1cde158b6d4e554922a6c4a2b9f01c058fd755ebf5b875f362b36937b"
     },
     "examples/catalog.json.gz": {
-      "bytes": 27078,
-      "sha256": "b983e44029d05fb816b287f79148e70643257fa20fb5b029305be49acbddc42f"
+      "bytes": 28845,
+      "sha256": "49db434d6b3d0050da8ad4e2e59610acdcfd8791f91f4db7970088bace548983"
     },
     "examples/checks.js": {
       "bytes": 15656,
@@ -4730,6 +4742,10 @@
       "bytes": 309877,
       "sha256": "2aa35fea7aa5d13eeef43beceb55262e792c2ee4a460a5f0831478b99dd6c254"
     },
+    "examples/data/lion-sawa-duet-v1.scene": {
+      "bytes": 555957,
+      "sha256": "67fdf87a052c5d5af6a4191e89d5277f7000c692ca1ab9ba04012407cb949fa2"
+    },
     "examples/data/modular-facade-v1-boulevard.scene": {
       "bytes": 68886,
       "sha256": "e14925cce6394a098ec5215f03b5a81a59e6fd6984ecd5ba783b68fd305bbb16"
@@ -4868,15 +4884,15 @@
     },
     "examples/runtime/index.html": {
       "bytes": 84015,
-      "sha256": "7f118b4774314199b5b6b4a6759792974a53ee81ce3fa19e1eabbcf3ed0c7a14"
+      "sha256": "9b73d99c5ff790230091b288ab1dd550889d591f2e400967db5c4ca53b5e7796"
     },
     "examples/runtime/index.html.br": {
-      "bytes": 25330,
-      "sha256": "a0920fdf8586f00c71bd82070275cd639f626364a52fa9e0ab98a3a4e9337e59"
+      "bytes": 25289,
+      "sha256": "99b74f4ad4ecaed1b597df88a17908427d1575926a120b7c2e51ffee7a6fb744"
     },
     "examples/runtime/index.html.gz": {
       "bytes": 26632,
-      "sha256": "901ec3936c5404bd29b6977c49ec420f0c4d8ed978e7cf8d5424b7e6328efcb9"
+      "sha256": "607ea774712620cbd7837ec4f2fa6cebe7172f0f5edfc3534720fed5d8d95e04"
     },
     "examples/view.css": {
       "bytes": 2690,
@@ -5056,15 +5072,15 @@
     },
     "index.html": {
       "bytes": 83849,
-      "sha256": "e11c246a96ae47732d8184b23a0e50e74c829289c1eda892cb8a9c8bb892a290"
+      "sha256": "7d8d8479bb542ce0f7930827a2b6ac486402f5ce06552d561096863023797202"
     },
     "index.html.br": {
-      "bytes": 25254,
-      "sha256": "a24f45a908f1bb271b6bdf7ed54daa5f5d2f853ae9a748f4f425e148ed778395"
+      "bytes": 25253,
+      "sha256": "dd9c8182a6f8cf30240cf6e3979f57f8c4a132606737ce500afe6d3497964425"
     },
     "index.html.gz": {
       "bytes": 26564,
-      "sha256": "f81faca461513b6a87f831dddb108df5311e96ca9e1f346928c4dd0781fa705f"
+      "sha256": "62c0ffe98f14316168184f01b056ea9444f5e808cc1e3abdb52636c042abd837"
     },
     "layout/current layout.layout": {
       "bytes": 0,
@@ -5323,136 +5339,148 @@
       "sha256": "6e6d3f2be0846a7714978117bd0690f72db42fdfed276c1e0dbf5e1fb508325d"
     },
     "showcase/all/index.html": {
-      "bytes": 101431,
-      "sha256": "1b34d5641ed9f565bec00dc7f2a9ac054d4f7d9b1e8f55f75e56cea425984de0"
+      "bytes": 104111,
+      "sha256": "f256dd33669f1cdeb5e579cf5c07dfbfca1b5a35af147354e69e4fc0820ba807"
     },
     "showcase/all/index.html.br": {
-      "bytes": 13424,
-      "sha256": "5e3becc65db94a6a13b14ebde087a473da04359fd02893d7c36d889bad0ae09e"
+      "bytes": 13865,
+      "sha256": "d88f576adbc73bc07789d10bb348e3da22258b6a8fd3eda709764322de3ee0fa"
     },
     "showcase/all/index.html.gz": {
-      "bytes": 14630,
-      "sha256": "68893338284e6a6b3c4637cea3850516b64ffa5ffc4f9fab39863d4ff10abeb5"
+      "bytes": 15091,
+      "sha256": "cc658b3f8ca81be17991d3834c423648473d893dc133d8e34a3b385d47af5436"
     },
     "showcase/catalog.json": {
-      "bytes": 171785,
-      "sha256": "e25d666265737f330e0ac0778c6d1fc47df4c3dfc64806e56f6c2ad4f923f6be"
+      "bytes": 180175,
+      "sha256": "9be517aa85a70f8928c69c312771fe0d313a6db4001bf089b679dd717fb33345"
     },
     "showcase/catalog.json.br": {
-      "bytes": 24201,
-      "sha256": "610481649f5d56d94ea611bcd3b12291b15707768f02964c7b959bdbd0ff33fc"
+      "bytes": 25774,
+      "sha256": "ad60900a8ae136c09235a53911eb3d3ee9ca63254906db4d055f336de664475b"
     },
     "showcase/catalog.json.gz": {
-      "bytes": 26322,
-      "sha256": "5c52da0eaf64d20b8eeef6096a3d837be8a070969902292691e5ee81b4c01db5"
+      "bytes": 27962,
+      "sha256": "d86684b3ad25e51632eae7c17f65b822d4b23734b0d35257c897f0db46b28da1"
     },
     "showcase/connected-buildings/index.html": {
-      "bytes": 20295,
-      "sha256": "0a80a2b33a751c5db047f6b3aa687fce82a61967667aab249d0b523d9c83b0ef"
+      "bytes": 20515,
+      "sha256": "3e19a6094800311a598f7505e4d0196896e9b54eaa0ec2de009d96147085841e"
     },
     "showcase/connected-buildings/index.html.br": {
-      "bytes": 4286,
-      "sha256": "f7b8d04847ccea645505b50fe3e7f984f5612466df412887a6ae18546be8008d"
+      "bytes": 4319,
+      "sha256": "0fc12a4e1c48ea95bac03bb119580c2bcebe18e62aaac9d754bcc4525cd260a9"
     },
     "showcase/connected-buildings/index.html.gz": {
-      "bytes": 4632,
-      "sha256": "7206151eaf68fc31f84ea3de91c65636a37598221b6635746299548a9babd72d"
+      "bytes": 4667,
+      "sha256": "b8da3861afb9b5dc5bc8c6e1d3913bb6fba973557c43b05e6204274628f047a8"
     },
     "showcase/cozy-houses/index.html": {
-      "bytes": 14048,
-      "sha256": "141ee527d8dbc265aef9b737f1edc868dfdf3c79f8033b73e01d146f26b90a8e"
+      "bytes": 14320,
+      "sha256": "0311969e74f34b64f8996eaf422af381363236d99111df7de8df4942e8a808d7"
     },
     "showcase/cozy-houses/index.html.br": {
-      "bytes": 3435,
-      "sha256": "7cbf7a9a9b440aa880c98e6483656be7912751c56848f9637b823ee3177ee945"
+      "bytes": 3492,
+      "sha256": "1c539d0a64d31bbed02fb0aa28d3a4c81db5556e0b4aee6f682adf03309fd949"
     },
     "showcase/cozy-houses/index.html.gz": {
-      "bytes": 3743,
-      "sha256": "d59aa0dae61e456305e0d0bc09c15adaf3c1ffcdd80f26019cad7b1fadfd8b5d"
+      "bytes": 3800,
+      "sha256": "ed52ea8a898fbd4b514914b7d9ed7800247e22bf13358ca2c31dd383734677f5"
     },
     "showcase/game-films/index.html": {
-      "bytes": 12926,
-      "sha256": "ed7bbbdf545b537ea77f239f9c3bbbacbffee53c0b414178aea5529f5329f45c"
+      "bytes": 13010,
+      "sha256": "6b955559c36e566944e1e860b4c3973f31135befff579317e769868d7a53f31a"
     },
     "showcase/game-films/index.html.br": {
-      "bytes": 3263,
-      "sha256": "362dbc90dc4bd7a79986474790da50775109dd42c8d3afe71ce515c18423c177"
+      "bytes": 3332,
+      "sha256": "b9cf403b375bfcac34fe88a19b0cfec1127a0b9c83088647aa53d211be623262"
     },
     "showcase/game-films/index.html.gz": {
-      "bytes": 3554,
-      "sha256": "0a13363d883e7c21b1cf1b6615eb33964912f213da0697830c23d33defb42fa6"
+      "bytes": 3626,
+      "sha256": "6637f317b597a0af2b36d3c61e646c9dd27b53c9085e100826486a26eff6b864"
     },
     "showcase/index.html": {
-      "bytes": 16397,
-      "sha256": "244a8841e947f8c3bbb120d8b23264e72c3f023327fa7754d2a3b4fe091fab7b"
+      "bytes": 17496,
+      "sha256": "e5d9c6d3583962c2b311b125109df19d776b7bf685e4a38b73e4ec166f4212c8"
     },
     "showcase/index.html.br": {
-      "bytes": 3794,
-      "sha256": "db3b9a20c68c04f0598fe820cff1ee5dc87f54fbd04ab3c23351559ee9a1c6c9"
+      "bytes": 4036,
+      "sha256": "befa84dc723b28efa59bcc761aab1429f92ffd7adb919683ac6e2b0c1e3d0890"
     },
     "showcase/index.html.gz": {
-      "bytes": 4107,
-      "sha256": "3a8ad53fcecfdff26f3c0f7e8f2fce8169ceda7733790888f92392a6560d5b36"
+      "bytes": 4352,
+      "sha256": "4c511263a8c7d274e2b5f640afc4354a552abd9d6ba48e44b11fb8b3ad8e85f8"
     },
     "showcase/infinite-worlds/index.html": {
-      "bytes": 11663,
-      "sha256": "33becca7ad2c4b0f015f727a8fc3576fa2e55cc5cb882680a047b0b1a95d95b5"
+      "bytes": 11959,
+      "sha256": "8c43fa0c43e856f8d66653c91f3bf6e425cc20239e3632da7d98209ce8456add"
     },
     "showcase/infinite-worlds/index.html.br": {
-      "bytes": 3069,
-      "sha256": "8ea54631f7a26d077a18cbd7a3cb6e2f71393b9eebf1cfa05ddae10bd5349afc"
+      "bytes": 3111,
+      "sha256": "d1bcc4f7c64dff0001f30b3c9cf98c796facc1d46fcc6f38f7aa561ada7085f0"
     },
     "showcase/infinite-worlds/index.html.gz": {
-      "bytes": 3332,
-      "sha256": "2ab731a409374600ce7c7eecec4a30228575ea50efa2adfa46f4ad0fb62f7c7b"
+      "bytes": 3375,
+      "sha256": "0bf21e4b52fa6799bdbb6268a12b870e4d4bf933dce59ce388955e7aae88461b"
     },
     "showcase/japanese-gardens/index.html": {
-      "bytes": 16853,
-      "sha256": "9b92f70700fa9adbe427b6d9525f1495e9a1e29dff27bec91420ac635064df40"
+      "bytes": 17305,
+      "sha256": "b433ec1782014afddba80ebb75d4ae22e646d9590f5f18589adf0d210a650948"
     },
     "showcase/japanese-gardens/index.html.br": {
-      "bytes": 3462,
-      "sha256": "628d2e63a434a8633ef86de3c657e56cdc0a6fae0101f0cf7e1af7474887add3"
+      "bytes": 3517,
+      "sha256": "7014c948fb6a152e625fbf10b487c2314ebb51cb82e10d9561b27a8906b293ec"
     },
     "showcase/japanese-gardens/index.html.gz": {
-      "bytes": 3764,
-      "sha256": "60324d50bece318b099fd4e5eaa941a0c5a89a0e36373d9a089923eb2cc9aede"
+      "bytes": 3829,
+      "sha256": "31218211acdf76155e4940894c1a7d58caf173c8a7491ccd9e3fd99f4f88a27e"
     },
     "showcase/procedural-workshop/index.html": {
-      "bytes": 17181,
-      "sha256": "02aa8a0566bd5571450085dc516192c971e4ec36dd2588b21875599b04dbfeeb"
+      "bytes": 17569,
+      "sha256": "93f6aba6c31360efe4dcd2bae9d5b068bf24b94dc868c18cd7e55865f9825916"
     },
     "showcase/procedural-workshop/index.html.br": {
-      "bytes": 3754,
-      "sha256": "30dae51f14f88bfa2954b8ba50f3c5cab0dca67d9caf859f7cab16040b32e5ab"
+      "bytes": 3824,
+      "sha256": "bca71a0d836af9f889375e2bbc701c71d90df8dab5bc6bbeaebbf7e300d19e4b"
     },
     "showcase/procedural-workshop/index.html.gz": {
-      "bytes": 4067,
-      "sha256": "ffcf1901c07d33f08fe7cc58b0c1791fcc908bf824bcaf5493f53c9bdceb02d5"
+      "bytes": 4136,
+      "sha256": "6715817a5bae54008dcf03f0985b1343cd04fc31803c5dae50a8cbe51582f6b7"
+    },
+    "showcase/singing-lions/index.html": {
+      "bytes": 10475,
+      "sha256": "f2fcd751de2a94381b553941e1a7bcd7de67a33eb03c1628343daf05419b8595"
+    },
+    "showcase/singing-lions/index.html.br": {
+      "bytes": 2912,
+      "sha256": "7e99e8198ac7c70c2fe4f310c6ff1adc2de104b67a1f1c7c781b6b4ecb879735"
+    },
+    "showcase/singing-lions/index.html.gz": {
+      "bytes": 3194,
+      "sha256": "c8807b4b75e568241c644bd93f57fe351653f872c7a0d734a58ae28c8cf5c1d5"
     },
     "showcase/smart-landscapes/index.html": {
-      "bytes": 24178,
-      "sha256": "f39edfefb745e9ee60afbea42107ffa71af6cdf9a14b5a5b4e5d1de3d82711c0"
+      "bytes": 24410,
+      "sha256": "8d84f3a655842bef928c39db555cae5ef9b7e6b80994de5ae66e1eb02a950366"
     },
     "showcase/smart-landscapes/index.html.br": {
-      "bytes": 4735,
-      "sha256": "b62265d928ef0397dc4e35e78677f6534cc7d9838d24b9b0f5167db08429aa51"
+      "bytes": 4780,
+      "sha256": "58251742094534fbbd25a8db6d25a9887fe9aa10e38ebec6c848ae436a9cdf86"
     },
     "showcase/smart-landscapes/index.html.gz": {
-      "bytes": 5109,
-      "sha256": "cb2f2a271f3a1125507988e4759b250eb7990cd2442e1c5c97443bfa2ab5b217"
+      "bytes": 5152,
+      "sha256": "edaf351f20ae93ab8bb2a4ed9005ef14632319e2b91dd8dfcaf5d847c1bc341b"
     },
     "showcase/the-pack/index.html": {
-      "bytes": 17230,
-      "sha256": "dea249a7d757569260591aa75a8898096c8229ac3b467106b769cdf6ba03d5ab"
+      "bytes": 17038,
+      "sha256": "782ced0233822984525e0c64b20dfe3454f6d38ae90854ed17d5933ae2b69b8e"
     },
     "showcase/the-pack/index.html.br": {
-      "bytes": 3552,
-      "sha256": "25b62780110edffd7ff1e29d2e316f91e4d365c679a7a409bab9dfcb032e8dd9"
+      "bytes": 3612,
+      "sha256": "29275fe8ba8e23a06385dffa564eb16cfb87b115fa8997847924b58fe9da88cb"
     },
     "showcase/the-pack/index.html.gz": {
-      "bytes": 3849,
-      "sha256": "a74abef751050cddcfde83251312213ec0ad06ab4dd5910abcb7f7eefc837409"
+      "bytes": 3903,
+      "sha256": "8ddb929fd4e4e7d75ab13a5263d985836966198551d7275a72ac3d49d8e9aa83"
     },
     "showcase/view.html": {
       "bytes": 1950,
@@ -5479,8 +5507,8 @@
       "sha256": "16fec6267e87c38fd7200a4757a41033760e24b8dc9d3f9174f3f88d969d243b"
     },
     "sitemap-app.xml": {
-      "bytes": 1990,
-      "sha256": "d6e28d13b0b185e36e91b1b8044952f9424754845a5dcb8746401c653be69a68"
+      "bytes": 1944,
+      "sha256": "b05d9be2662ac1fe0091fa0bff4efc7aa2fe12d4d3234ca610ecb4272d3fb5a6"
     },
     "sitemap.xml": {
       "bytes": 353,
@@ -5498,29 +5526,61 @@
       "bytes": 60158,
       "sha256": "cf1433a7eac780ae5a86c6ee83888a4f1714f9f73fa6a05e2c472fc527453313"
     },
+    "spinoul/gifs/bot.html": {
+      "bytes": 273,
+      "sha256": "87f11efa3d53eda3a39a7abb26b644c93353b91957359ccedd9ff1f9b9a8da3d"
+    },
     "spinoul/gifs/gifs.json": {
-      "bytes": 5223,
-      "sha256": "519a14cdd2b2a7102272d2a9ceed768a9156ef41bbad59eb44136118beba0167"
+      "bytes": 23960,
+      "sha256": "5ac65eaab19c9af37afa26a3bcaccb1f0bd9cd6bdab8d3c7ed60d73acf2247c0"
     },
     "spinoul/gifs/gifs.json.br": {
-      "bytes": 588,
-      "sha256": "807a4c2226c22cac23819fc66ba526e062d2999c5541e7cae448f2b1b4d0a5b1"
+      "bytes": 2121,
+      "sha256": "5ba43c3e85c2b5d465ead9818a51a304664490f99c131915ab998379b8958156"
     },
     "spinoul/gifs/gifs.json.gz": {
-      "bytes": 625,
-      "sha256": "514082b3bf07a17e7a0703048b4ea10060ffd4c07e48c6f71c55777cb282f1c5"
+      "bytes": 2269,
+      "sha256": "5b812012be93ce75bbc93523170f6f25728151b6fb557e7a4debd5e59a31d6e0"
     },
     "spinoul/gifs/index.html": {
-      "bytes": 15734,
-      "sha256": "8e5a8a8651a9ab624b97e0fd34b60dcb2faa9d8fdd2eb43b4340506a5fcca2ea"
+      "bytes": 39315,
+      "sha256": "b94bbb17b5546defdfb3e5359aa2aabaaef5c2b46474449aaeabda41da200abf"
     },
     "spinoul/gifs/index.html.br": {
-      "bytes": 2686,
-      "sha256": "05f0f3dfd3481940923fa72a186573b41c2808adb803ec878a57766b80a571ec"
+      "bytes": 4151,
+      "sha256": "28b55d90e1bf50dfed372c8f7cecbe0d1988036565c340e36f3a764429481d47"
     },
     "spinoul/gifs/index.html.gz": {
-      "bytes": 2999,
-      "sha256": "ae938b8cfc6aea50e428388709a852377697446b8de27792c2edd4f9e17f9367"
+      "bytes": 4592,
+      "sha256": "0b90cc0a9b27c3e9e282ca267dcc8722791617dce73e51af59dd58fbf62717ea"
+    },
+    "spinoul/gifs/panther/bye.gif": {
+      "bytes": 615863,
+      "sha256": "c3ae92bda266b23ab0f494800772275bbe3b8bd090986b68003cc057f625c312"
+    },
+    "spinoul/gifs/panther/curious.gif": {
+      "bytes": 1023364,
+      "sha256": "0521d3ddd0d9d635310b2ab2bf00528e156146f3b8d6950ecbfc6cf951a50731"
+    },
+    "spinoul/gifs/panther/dance.gif": {
+      "bytes": 598249,
+      "sha256": "f965e587596e7e5085aaf90687deb647d1bcd5748e8973c2d2edb0b1e2e2099e"
+    },
+    "spinoul/gifs/panther/hug.gif": {
+      "bytes": 2252165,
+      "sha256": "cf7f4eab99b5ac3b6a0e9d3f96cabd68e4b38615bb1e988887d02d4c121d6f1c"
+    },
+    "spinoul/gifs/panther/laugh.gif": {
+      "bytes": 581806,
+      "sha256": "1e533a899fe5a91c8411ca1c33566d409972bab727d45c07381b945a9d820d66"
+    },
+    "spinoul/gifs/panther/play.gif": {
+      "bytes": 885184,
+      "sha256": "920bde75263323b842575d78dc7eb6212a8726a099984710ec45674deff56dd7"
+    },
+    "spinoul/gifs/panther/sad.gif": {
+      "bytes": 1534439,
+      "sha256": "a12768279202a045bae55e39d2664c68a6b901926f7a4da5c2a698e31c7d093a"
     },
     "spinoul/gifs/panther/salute-rise.gif": {
       "bytes": 1886706,
@@ -5538,17 +5598,133 @@
       "bytes": 725271,
       "sha256": "aa3f7152f177831c05cf11d2d29151d5c6e51b55784a572f03f93c05e1ff28b9"
     },
-    "spinoul/gifs/random.txt": {
+    "spinoul/gifs/panther/sleep.gif": {
+      "bytes": 1891125,
+      "sha256": "ba5f6dc02d02e9692bdd1aeb6668b6379ab01b0a3fda8f3af958ba8fc6749598"
+    },
+    "spinoul/gifs/panther/surprised.gif": {
+      "bytes": 1334190,
+      "sha256": "6f3a45f0a8c8ca47edde8d58b1628e24172456274602d6ea5a5e2f8c193ae3ee"
+    },
+    "spinoul/gifs/random-ban.txt": {
+      "bytes": 199,
+      "sha256": "27fe63a85dd5c28cf153e06c75c0949d1137094afe96f9670caa13465e72c24d"
+    },
+    "spinoul/gifs/random-bye.txt": {
+      "bytes": 390,
+      "sha256": "bbb63d6206680799f98820e8dd685df3d42630658d41ea2035a2aae7a60ad267"
+    },
+    "spinoul/gifs/random-curious.txt": {
+      "bytes": 211,
+      "sha256": "6f1063f6b4af3d2eba1256f6539fd6ad8e839fafa6233ffff1769ae1f848a38e"
+    },
+    "spinoul/gifs/random-dm.txt": {
+      "bytes": 1051,
+      "sha256": "36fa54ec3cf61ca2a2eb7f161df0e2f6389861904d2ddd48a2d27143a7a8e715"
+    },
+    "spinoul/gifs/random-dm.txt.br": {
+      "bytes": 139,
+      "sha256": "efab0f3f46d3e97c91a0eee0573f4704d833133c0cd88337a8ca7c1365d99fbc"
+    },
+    "spinoul/gifs/random-dm.txt.gz": {
+      "bytes": 164,
+      "sha256": "1fbb8ea4dcd29d65b134a16bd13f962e8f6d56f226a9bcab542e01e5f2bca996"
+    },
+    "spinoul/gifs/random-farewell.txt": {
+      "bytes": 382,
+      "sha256": "ad6e90b2b52cfd713ab2e7034dc7ce971dba28a5a42d399104c7bb5a6b68758f"
+    },
+    "spinoul/gifs/random-hello.txt": {
       "bytes": 880,
       "sha256": "83697475519e9c29276d635f9b4443afdb2f2fd6704bd709a6ae6cab6e59e1b8"
     },
-    "spinoul/gifs/random.txt.br": {
+    "spinoul/gifs/random-hello.txt.br": {
       "bytes": 127,
       "sha256": "3fb4af9ede09383e9e8f6dd6a1c286db8f8f21fe7d4150845c4bd69425e144f7"
     },
-    "spinoul/gifs/random.txt.gz": {
+    "spinoul/gifs/random-hello.txt.gz": {
       "bytes": 146,
       "sha256": "a8d0c1128e0bcb54319ed50350795be51717d341f5f0fa8a3a7948bb4a586463"
+    },
+    "spinoul/gifs/random-joy.txt": {
+      "bytes": 398,
+      "sha256": "d2a0268e2c4053cdf3f60e32909199e2bc6b6876a99db3958a0dd6558312e944"
+    },
+    "spinoul/gifs/random-laugh.txt": {
+      "bytes": 203,
+      "sha256": "de75ada4e1d2b550fcc8a99fdfbd5288d49bdb73b086faa0425c2597f29a13d0"
+    },
+    "spinoul/gifs/random-love.txt": {
+      "bytes": 195,
+      "sha256": "3dd93dd1a971633911a8c23bd5467372baf4b228e2a1dbe6913cf75373ea1ddd"
+    },
+    "spinoul/gifs/random-play.txt": {
+      "bytes": 199,
+      "sha256": "27fe63a85dd5c28cf153e06c75c0949d1137094afe96f9670caa13465e72c24d"
+    },
+    "spinoul/gifs/random-sad.txt": {
+      "bytes": 195,
+      "sha256": "d29eea3730456e26cf9602f674115140828962742a67231d17528040e5756427"
+    },
+    "spinoul/gifs/random-sleep.txt": {
+      "bytes": 203,
+      "sha256": "3b0958655b9e4a78897c61a66fa1d02333cb0db58fd1f2d46efc2c4dcb95d22b"
+    },
+    "spinoul/gifs/random-surprise.txt": {
+      "bytes": 219,
+      "sha256": "dfb0a31fcef3ab3d5c253ecfb01cdb3411f9f7a19193ab48568f0a0137cb2207"
+    },
+    "spinoul/gifs/random-welcome.txt": {
+      "bytes": 1262,
+      "sha256": "b37697f7ab3f41d3ff1507c9c552566466e223808c6ea2cc2f448eee465b7a88"
+    },
+    "spinoul/gifs/random-welcome.txt.br": {
+      "bytes": 148,
+      "sha256": "3aeaa4d2fb85ae76317a0702a05b17666433f035bd9184052bde741deb1fcbf1"
+    },
+    "spinoul/gifs/random-welcome.txt.gz": {
+      "bytes": 177,
+      "sha256": "5b01516685d216c5ef8b2c5e10fa15f237b2e2e672beb2c204669c5d5dfa8ec9"
+    },
+    "spinoul/gifs/random.txt": {
+      "bytes": 2631,
+      "sha256": "54db444091ab83f06fed9d6dc62cd9a1e3b8ddb349ef5d713f1eee196059f788"
+    },
+    "spinoul/gifs/random.txt.br": {
+      "bytes": 244,
+      "sha256": "036d29787382d5eb98fa9ac6bbc92f4a98ed8c5886ab871d2653627562436766"
+    },
+    "spinoul/gifs/random.txt.gz": {
+      "bytes": 287,
+      "sha256": "a655a0f9862e532a91462c9134f5448cb16932264a3a2f640fcf212cff184b32"
+    },
+    "spinoul/gifs/rat/bye.gif": {
+      "bytes": 627442,
+      "sha256": "b5c8b7a99ae83cc51e8df3ca165d53766b36fd1b6a7cf09567ee17a710c8fbe0"
+    },
+    "spinoul/gifs/rat/curious.gif": {
+      "bytes": 1565293,
+      "sha256": "e5e9b6d6924dfc187c7d091aa235b8f2d48e13affea0d0de4f1665ae0979aeb1"
+    },
+    "spinoul/gifs/rat/dance.gif": {
+      "bytes": 718509,
+      "sha256": "959d1009c6b854cc189f4be6d02f2794cd0196fe711b8e221dbd428b37d2898f"
+    },
+    "spinoul/gifs/rat/hug.gif": {
+      "bytes": 2276915,
+      "sha256": "7d8c5b321e1b49a74f9ea6e477be47560365014213a48aa699a857d0450df16e"
+    },
+    "spinoul/gifs/rat/laugh.gif": {
+      "bytes": 687357,
+      "sha256": "2d6fb9f2917c51580c8096a1bec78c0eefcabebc4feb194584536af460510513"
+    },
+    "spinoul/gifs/rat/play.gif": {
+      "bytes": 882842,
+      "sha256": "ffa3874891448c20c68b08335a38ccaede564f040a2a756f81127bfd3a362153"
+    },
+    "spinoul/gifs/rat/sad.gif": {
+      "bytes": 3500731,
+      "sha256": "72872dc30b9623c23c21dd453e6a8a729900f1d072809ba92254138558f3af9b"
     },
     "spinoul/gifs/rat/salute-rise.gif": {
       "bytes": 1972186,
@@ -5563,8 +5739,264 @@
       "sha256": "157b631446d6279e804be16c07c7eddc076d4adf65a30ce1161ad7ef9c83f429"
     },
     "spinoul/gifs/rat/sit-salute.gif": {
-      "bytes": 903873,
-      "sha256": "ecb667c83376a06eb45ea4c357057ccf55247ba89880080ad2c07aab9f06f719"
+      "bytes": 883107,
+      "sha256": "4f9c8f587c5e642d50c37e80b1f00b6eac5a056bdadd570182bcb43959459063"
+    },
+    "spinoul/gifs/rat/sleep.gif": {
+      "bytes": 4729088,
+      "sha256": "f9bb0ed9ac868d649550efac9eee04a00adfbc46e008845d2b53d54754e7c4c5"
+    },
+    "spinoul/gifs/rat/surprised.gif": {
+      "bytes": 2059020,
+      "sha256": "bdbb421e2c1986c6376ef2fcb37aa5d4f9365b519c673b3bb7e18bddd7fd6f4c"
+    },
+    "spinoul/gifs/sets.html": {
+      "bytes": 55586,
+      "sha256": "bf6c8eedd37fc53a66c229818f98e7c31115f5306428f14e3125822c4c98ed9a"
+    },
+    "spinoul/gifs/sets.html.br": {
+      "bytes": 5661,
+      "sha256": "d296fa1c9f5609365b971b70eec9c8f3057bb535e124ad4ce0b13c0206722e46"
+    },
+    "spinoul/gifs/sets.html.gz": {
+      "bytes": 6217,
+      "sha256": "0ad0dbffc730b10a061b92f54616d9ed81132a890eb0b59376f70a735ccfef44"
+    },
+    "spinoul/gifs/thumbs/panther/bye.png": {
+      "bytes": 16830,
+      "sha256": "e5998ba6ddbe23c9af4e2d0d506c98dfe6d3e1c6e7dced7e39b45b91898202ed"
+    },
+    "spinoul/gifs/thumbs/panther/curious.png": {
+      "bytes": 14190,
+      "sha256": "d8ba4ecb1156fa9aae270542e22961ff89e3adf9f344d29b345545cdeb20a27a"
+    },
+    "spinoul/gifs/thumbs/panther/dance.png": {
+      "bytes": 15717,
+      "sha256": "2ffae5b5295c54fc40c947c74694d54e876973c05ffab1d929bde1d43b05a78c"
+    },
+    "spinoul/gifs/thumbs/panther/hug.png": {
+      "bytes": 14238,
+      "sha256": "85a43c4be04e298dabd1d9e9300b51d944dd1d126f697de13b0c9d4e147f4ead"
+    },
+    "spinoul/gifs/thumbs/panther/laugh.png": {
+      "bytes": 13038,
+      "sha256": "f462e1e454a77426faa5c7e13ca9de195dad6928210c2ae9fc6ca6ffb13457c1"
+    },
+    "spinoul/gifs/thumbs/panther/play.png": {
+      "bytes": 15412,
+      "sha256": "b300f737df35802746f27c28be0fb69643d113a88c34ae5336c0e02a26bd1f3a"
+    },
+    "spinoul/gifs/thumbs/panther/sad.png": {
+      "bytes": 17642,
+      "sha256": "1b26b0c730fa8d5113a3065d722d044b5d330890c5083db3f7d0728493a427a3"
+    },
+    "spinoul/gifs/thumbs/panther/salute-rise.png": {
+      "bytes": 12068,
+      "sha256": "df76d10bd2f921272d462180ad0ba867b6b4efb3ab543e0db5e2c4de05187bd5"
+    },
+    "spinoul/gifs/thumbs/panther/salute.png": {
+      "bytes": 16369,
+      "sha256": "97625351127a2e1ed283ae37b7137c50574aa81a8bdbc650ed0c0cd1b8960b0b"
+    },
+    "spinoul/gifs/thumbs/panther/sit-salute-raise.png": {
+      "bytes": 16105,
+      "sha256": "e0e598c7ce3489bf671f9670b4cb0585bd95935f997aabcd3e3f32975d2b7a39"
+    },
+    "spinoul/gifs/thumbs/panther/sit-salute.png": {
+      "bytes": 18455,
+      "sha256": "76dc3cfa6c44005eeb595f876e1f9973fa4c8b2ffd20dd437687e6e68494cd90"
+    },
+    "spinoul/gifs/thumbs/panther/sleep.png": {
+      "bytes": 21453,
+      "sha256": "0acd82c44f1b8b2ecc8d825ca3f3e67b009aa8cfcfa81e6b1325963aaa741bf6"
+    },
+    "spinoul/gifs/thumbs/panther/surprised.png": {
+      "bytes": 14624,
+      "sha256": "a9006ecb238a4b198c293a6074e747f029bced07c18d77b48c8392f922e1d03a"
+    },
+    "spinoul/gifs/thumbs/rat/bye.png": {
+      "bytes": 15988,
+      "sha256": "261dd8f669dc78aeba4ddbbc8c9bb4189b0155cec6221758d93a0cc3db11786c"
+    },
+    "spinoul/gifs/thumbs/rat/curious.png": {
+      "bytes": 18423,
+      "sha256": "8d0e1b723bafd8f9870542e87423303394eec85ab4be32a0861b1aa9f0af4e3f"
+    },
+    "spinoul/gifs/thumbs/rat/dance.png": {
+      "bytes": 18464,
+      "sha256": "94fa0d6a9d2b49effcd492e80998b54286815021cbe94fdcc08c0c1f474d014b"
+    },
+    "spinoul/gifs/thumbs/rat/hug.png": {
+      "bytes": 14119,
+      "sha256": "a555e8e8232391971d4c654e76b33025028aa467dcf611c400512eb1c4359380"
+    },
+    "spinoul/gifs/thumbs/rat/laugh.png": {
+      "bytes": 14483,
+      "sha256": "33f23042564efde8e182c283de94dac3daa957e90eb4e60e010ef05a5c142ab4"
+    },
+    "spinoul/gifs/thumbs/rat/play.png": {
+      "bytes": 14642,
+      "sha256": "8593a4e2ed9965de866b60d486722995a3069190699216789eca7ec2e09ad974"
+    },
+    "spinoul/gifs/thumbs/rat/sad.png": {
+      "bytes": 18772,
+      "sha256": "f4c86007a70b9997483ba27ab450de04f113c6478238fba47c430ffa76514b7c"
+    },
+    "spinoul/gifs/thumbs/rat/salute-rise.png": {
+      "bytes": 10895,
+      "sha256": "b7b385ebdb472d9c56e5e15f10128eaa911dc75df0e60b12a6e84456be8dfd73"
+    },
+    "spinoul/gifs/thumbs/rat/salute.png": {
+      "bytes": 16385,
+      "sha256": "e9ce902076163dbb8de10d2f568322d17ef63703306102e5c4fedbbeb8c8209d"
+    },
+    "spinoul/gifs/thumbs/rat/sit-salute-raise.png": {
+      "bytes": 18438,
+      "sha256": "74b626c85e9dc24948357d5ab012218ff07ad3a8d0fd2604292f779e07d50743"
+    },
+    "spinoul/gifs/thumbs/rat/sit-salute.png": {
+      "bytes": 20296,
+      "sha256": "d5b1190c212b5257f44cb7a53954313c3a2eaca00225462fd92bc8ba851ddeb7"
+    },
+    "spinoul/gifs/thumbs/rat/sleep.png": {
+      "bytes": 24992,
+      "sha256": "46df4cd466819f05c987647e99a1e350628bae9310af441773e5aab17544af51"
+    },
+    "spinoul/gifs/thumbs/rat/surprised.png": {
+      "bytes": 19756,
+      "sha256": "e5d2f827b7783a4beacfe5f8bc13df02faa0c334570bb03ebdf4b1fc96b86ec1"
+    },
+    "spinoul/gifs/thumbs/tiger/bye.png": {
+      "bytes": 16831,
+      "sha256": "aa7b2761d8a11d2e5d40412962d10d8d727ab879d609becfc7ca5c36d913c118"
+    },
+    "spinoul/gifs/thumbs/tiger/curious.png": {
+      "bytes": 17589,
+      "sha256": "76adba48045387fbb15d3e8f1500fb84a855edd67d2203c2a0763d5cfd88c59e"
+    },
+    "spinoul/gifs/thumbs/tiger/dance.png": {
+      "bytes": 19643,
+      "sha256": "53e1a3d3d4b71bda685fe565898d4303e1e4bd70c1459322d20d359c405b84e7"
+    },
+    "spinoul/gifs/thumbs/tiger/hug.png": {
+      "bytes": 16084,
+      "sha256": "55468e2f8565687ca9545fb194e2d1ccf82c3f620312535aa298a957b425d084"
+    },
+    "spinoul/gifs/thumbs/tiger/laugh.png": {
+      "bytes": 15440,
+      "sha256": "2ea0110d5cb45badf719185cb75ef8e30d141dfec7378bdfe8353c41edbc5756"
+    },
+    "spinoul/gifs/thumbs/tiger/play.png": {
+      "bytes": 16367,
+      "sha256": "5a5e8061401325475c23d7687405ea21b18a08d4e60358e1c85d1c950ef837cd"
+    },
+    "spinoul/gifs/thumbs/tiger/sad.png": {
+      "bytes": 19121,
+      "sha256": "6dc8b548427107fcba3d7ab3c8b885928b59b5a29091e28d91f169a3832c4a35"
+    },
+    "spinoul/gifs/thumbs/tiger/salute-rise.png": {
+      "bytes": 14078,
+      "sha256": "578865592bc318294d2eb023eac12089abd8f9973540929e5e34ea4810db797a"
+    },
+    "spinoul/gifs/thumbs/tiger/salute.png": {
+      "bytes": 16965,
+      "sha256": "51f1c0bfce40443dc80308baba6708557857444d5c6ca5fa1444df9c4a2b4370"
+    },
+    "spinoul/gifs/thumbs/tiger/sit-salute-raise.png": {
+      "bytes": 18278,
+      "sha256": "8b59deee70bfd10b737db8e04ed7f04b4109321922e4922fdae82a0169571b89"
+    },
+    "spinoul/gifs/thumbs/tiger/sit-salute.png": {
+      "bytes": 18258,
+      "sha256": "fe873f9325b99bff0b85b0a73feef1373a8c7db4b377471755c21f91ef09a271"
+    },
+    "spinoul/gifs/thumbs/tiger/sleep.png": {
+      "bytes": 23814,
+      "sha256": "bca2e4d60ef9be930e9919f62364a3dd952e3cadde335728674aa0a2e4a55ca9"
+    },
+    "spinoul/gifs/thumbs/tiger/surprised.png": {
+      "bytes": 18425,
+      "sha256": "c69c3609d118328a4b4e301a4a62f1397998edf8727f2dc097a1af918b560c74"
+    },
+    "spinoul/gifs/thumbs/wolf/bye.png": {
+      "bytes": 14105,
+      "sha256": "e292b00875e3060dc2a288781c16815a47e3c520bd36ef2aaa7758f5e6ae0a48"
+    },
+    "spinoul/gifs/thumbs/wolf/curious.png": {
+      "bytes": 13265,
+      "sha256": "80177f4087631b8a87fa01837b092b6393fd2baf2e88e1b09a850408057f9652"
+    },
+    "spinoul/gifs/thumbs/wolf/dance.png": {
+      "bytes": 16240,
+      "sha256": "93ec821959f5286c9b0c47c725f47b4a8585f7dfb3782f28fee11f4d544a38ef"
+    },
+    "spinoul/gifs/thumbs/wolf/hug.png": {
+      "bytes": 11933,
+      "sha256": "abf4beae3bef5bf1d07da84f7e9c9de3e416484144028bb8d4c32474931cab0a"
+    },
+    "spinoul/gifs/thumbs/wolf/laugh.png": {
+      "bytes": 11814,
+      "sha256": "e4065b77054c775598973dd2c46fbab94e7e103bd619c214781ff987709f1379"
+    },
+    "spinoul/gifs/thumbs/wolf/play.png": {
+      "bytes": 13732,
+      "sha256": "c2a72a2ef6d5d62c83750adc4fc43fce22c4c140a04ef2ab79c0b1527055ca93"
+    },
+    "spinoul/gifs/thumbs/wolf/sad.png": {
+      "bytes": 14794,
+      "sha256": "126807314d4da2adc39f213897c12979e728a0720eceb69ce1732a4e47eb7de6"
+    },
+    "spinoul/gifs/thumbs/wolf/salute-rise.png": {
+      "bytes": 10564,
+      "sha256": "560130918052d548098536ff28e3d68378d460f86b564f27fcb06c1b21bb0764"
+    },
+    "spinoul/gifs/thumbs/wolf/salute.png": {
+      "bytes": 14373,
+      "sha256": "5bc64ccc5c7f61caa3a384d50a9f1c2450560abb9a93cce46daa6e5d68124fd2"
+    },
+    "spinoul/gifs/thumbs/wolf/sit-salute-raise.png": {
+      "bytes": 12467,
+      "sha256": "33973f6ec62306c147302114cfa7428fc5f84d53c9d4670fccbf175455129d01"
+    },
+    "spinoul/gifs/thumbs/wolf/sit-salute.png": {
+      "bytes": 13666,
+      "sha256": "6116f614d50f0782c1048d2178bd8613999421e24b72900fd85fd6f96bf597d2"
+    },
+    "spinoul/gifs/thumbs/wolf/sleep.png": {
+      "bytes": 17446,
+      "sha256": "2dec3a9f9fb29103b9d3d6ad65d96f67cf75f235d32a0ae42b1f80e347c81c57"
+    },
+    "spinoul/gifs/thumbs/wolf/surprised.png": {
+      "bytes": 13381,
+      "sha256": "501abda78494f483195f3bcd572ba0064613692e6e495fbca5d9dc866b900bfa"
+    },
+    "spinoul/gifs/tiger/bye.gif": {
+      "bytes": 641659,
+      "sha256": "4cadd4afbaa708901acfa1d17c558b265f557816b0fe7cc03fa0da4b8618eddd"
+    },
+    "spinoul/gifs/tiger/curious.gif": {
+      "bytes": 1312973,
+      "sha256": "2a70fbf58f5cb25661bf55065e854cd11bc96d569e718e0d7de441859863e8e0"
+    },
+    "spinoul/gifs/tiger/dance.gif": {
+      "bytes": 730241,
+      "sha256": "55ccfaccf6694054dcd6676455a98194fba410306d23cec3096cbf0e1ec8488e"
+    },
+    "spinoul/gifs/tiger/hug.gif": {
+      "bytes": 2382431,
+      "sha256": "dfd2f2452da553136818bffc218e696fd8d118c18af5cb9799d5e2af347d02a6"
+    },
+    "spinoul/gifs/tiger/laugh.gif": {
+      "bytes": 654598,
+      "sha256": "29fc5dcd97eeeffea219a84643716b3b35bd935a81ff1895ff0d4aa038eaa463"
+    },
+    "spinoul/gifs/tiger/play.gif": {
+      "bytes": 922516,
+      "sha256": "22414f166a105d309e514360417ac90957ee59cfe24d2966e164e5a40e14956f"
+    },
+    "spinoul/gifs/tiger/sad.gif": {
+      "bytes": 1655372,
+      "sha256": "62d2f6907bd6e06f04f97171d253d95bc43f43282348df469d81f1699eb253f3"
     },
     "spinoul/gifs/tiger/salute-rise.gif": {
       "bytes": 2060236,
@@ -5582,6 +6014,42 @@
       "bytes": 744632,
       "sha256": "94143a6cfd6dc75db4a9cf69c1191d19fd0b1f0e98cc908a9d39bb493c575a1c"
     },
+    "spinoul/gifs/tiger/sleep.gif": {
+      "bytes": 2048393,
+      "sha256": "4a80850f0037aed45b326dbc54fbda746752883286b015159ea707b1845b3be8"
+    },
+    "spinoul/gifs/tiger/surprised.gif": {
+      "bytes": 1919728,
+      "sha256": "b1cc068e99abc766628f614643ab6a80112dd27b41f629a1f7ca089792e8f117"
+    },
+    "spinoul/gifs/wolf/bye.gif": {
+      "bytes": 504179,
+      "sha256": "e2f0bdffa6f5023e503a81eaf1df8f17ef9835aa35fb45bf71b2d8617d27843b"
+    },
+    "spinoul/gifs/wolf/curious.gif": {
+      "bytes": 923168,
+      "sha256": "b099b345efdcb770d46f8fdf92158e554cc8c7cd90dd5dc41a2c36f1ad37969d"
+    },
+    "spinoul/gifs/wolf/dance.gif": {
+      "bytes": 1015175,
+      "sha256": "678871a0c7698d404e1f85e28ec9fb775aeffe64ec505b3c50bd417ca4ba6ac5"
+    },
+    "spinoul/gifs/wolf/hug.gif": {
+      "bytes": 1790450,
+      "sha256": "9f49ef9c0140d35c5551909998eed9ff7e1afb7ac26f1f161ee010d07fb4317a"
+    },
+    "spinoul/gifs/wolf/laugh.gif": {
+      "bytes": 423287,
+      "sha256": "fc5d5706ff1035ed06320b41add7dba2c5d280818eca37d4fc29db80b314ca8e"
+    },
+    "spinoul/gifs/wolf/play.gif": {
+      "bytes": 758125,
+      "sha256": "88a26bbc047b634981bc2be0a9ceca10f31750bfcb0251af4e3788135ef7abf8"
+    },
+    "spinoul/gifs/wolf/sad.gif": {
+      "bytes": 2405258,
+      "sha256": "c596e271d3b387347eafcc0d5e284abac246f38fed83adb775ec215a14b297a0"
+    },
     "spinoul/gifs/wolf/salute-rise.gif": {
       "bytes": 1617880,
       "sha256": "8500b55a31b98edbab39bd9cbb98ce88fecd9ef2d76dcb94684f365bdfa25cdf"
@@ -5597,6 +6065,14 @@
     "spinoul/gifs/wolf/sit-salute.gif": {
       "bytes": 521716,
       "sha256": "1ce4fe80339b9ba2bcec9852205acce6659589c48c7b9f2b9f6e945363c94df8"
+    },
+    "spinoul/gifs/wolf/sleep.gif": {
+      "bytes": 2716585,
+      "sha256": "e92319a62bbf62bedb922161578a536c5532689f10e32e6968c2de8a10ff808a"
+    },
+    "spinoul/gifs/wolf/surprised.gif": {
+      "bytes": 1390133,
+      "sha256": "f0544ecaa9508a80c34247f12405c79f461604e24efb67a4038aade5045449a2"
     },
     "startup_profile.js": {
       "bytes": 7133,
@@ -5756,315 +6232,315 @@
     },
     "tutorial-view/index.html": {
       "bytes": 84015,
-      "sha256": "7f118b4774314199b5b6b4a6759792974a53ee81ce3fa19e1eabbcf3ed0c7a14"
+      "sha256": "9b73d99c5ff790230091b288ab1dd550889d591f2e400967db5c4ca53b5e7796"
     },
     "tutorial-view/index.html.br": {
-      "bytes": 25330,
-      "sha256": "a0920fdf8586f00c71bd82070275cd639f626364a52fa9e0ab98a3a4e9337e59"
+      "bytes": 25289,
+      "sha256": "99b74f4ad4ecaed1b597df88a17908427d1575926a120b7c2e51ffee7a6fb744"
     },
     "tutorial-view/index.html.gz": {
       "bytes": 26632,
-      "sha256": "901ec3936c5404bd29b6977c49ec420f0c4d8ed978e7cf8d5424b7e6328efcb9"
+      "sha256": "607ea774712620cbd7837ec4f2fa6cebe7172f0f5edfc3534720fed5d8d95e04"
     },
     "tutorials/autumn-lantern-cottage/index.html": {
-      "bytes": 21582,
-      "sha256": "5911633890426bea20e2cf9d5f3565bc014d9892cbfaea8495984306f89b52fe"
+      "bytes": 20133,
+      "sha256": "fc9ebe069c0f45c8164cc753a553adc8821123d618bf9bfe935ee6fa9b663c1e"
     },
     "tutorials/autumn-lantern-cottage/index.html.br": {
-      "bytes": 6685,
-      "sha256": "2849def6f31f305023a52c330c133c977818c4fce227522351011c4dcf9a6277"
+      "bytes": 6126,
+      "sha256": "9afbe6afec92e7c42d99e25377b25807d6e180daa689ac2179a10e1ca87fdedf"
     },
     "tutorials/autumn-lantern-cottage/index.html.gz": {
-      "bytes": 7135,
-      "sha256": "9b8b03ce1478a1d835b3989639984be7b0448e3335d76173aa3b2fcdfb04f5ad"
+      "bytes": 6533,
+      "sha256": "032ac9d69675b64df1fd885f8a456b169135015e9fe6aacf37f002014b905270"
     },
     "tutorials/block-explosion/index.html": {
-      "bytes": 16414,
-      "sha256": "1067eb68a6de835f4a02312e699fe5cc8a2a32382acb56a25c45fd7313532480"
+      "bytes": 16393,
+      "sha256": "8d56f1e4cca23cc77b0611fbd040bc43dcbdcf10e98c2582aecce9e8d8cb1b2a"
     },
     "tutorials/block-explosion/index.html.br": {
-      "bytes": 4898,
-      "sha256": "97b0fbbab71763dfc90d090a941ea469bc4dd64565e2d62dc4495dcb9a6d6314"
+      "bytes": 4892,
+      "sha256": "b47d06c98bc77faebfabce8fd2c48d37112b3b92364975ec4109bb5b0a26f82d"
     },
     "tutorials/block-explosion/index.html.gz": {
-      "bytes": 5286,
-      "sha256": "ec52a060599f103425c1c1b9d0dff39a6b13cb6585b1e6f33c0aa8730e9708b9"
+      "bytes": 5280,
+      "sha256": "5ad928a9b9c6a32a971147cd61bb6fc8b670d67a3d1e93afae23a91ccf8b79ca"
     },
     "tutorials/brick-wall/index.html": {
-      "bytes": 19803,
-      "sha256": "1845b0f54f309759c4868191aeed3788526426f297171877dbe2b20996ff1496"
+      "bytes": 19692,
+      "sha256": "7947098d0c978e0e79a3e7cecc0a106fd080494e6a23b9facd129b9d1a09c9f4"
     },
     "tutorials/brick-wall/index.html.br": {
-      "bytes": 6116,
-      "sha256": "28d58e68bfad6e3212171078776d27507f783f699814c00cf8ed60874cef4e7e"
+      "bytes": 6065,
+      "sha256": "1dea28ac713f41ec6483bf142af8c8622e05a2a0d2f5b21f0360c0d4eb959cd0"
     },
     "tutorials/brick-wall/index.html.gz": {
-      "bytes": 6534,
-      "sha256": "79e136fc42136f841f25bfda86827bc3529bf0e4dcf9ae7f82426b2d114dd704"
+      "bytes": 6485,
+      "sha256": "166e4a7005d2c38e1c46548870d8f14d0b0c1b159ce74555d3feb7f8d2a827a4"
     },
     "tutorials/camera-reveal/index.html": {
-      "bytes": 16266,
-      "sha256": "a32049aa7323091ad858ed9b7d4fcc0a5c83b849505e33c227630e0757caa40c"
+      "bytes": 16237,
+      "sha256": "d4b3134960958679e74850e0f5c8c86a17031c6b00d24a84e38b71a123e8f6c3"
     },
     "tutorials/camera-reveal/index.html.br": {
-      "bytes": 4826,
-      "sha256": "2f692598344ebc6e5c0f2d64a16c6c68eda2e6acf88065e7137e288fa1f41e65"
+      "bytes": 4820,
+      "sha256": "642e562e85b6f7fc856dae39413402a9b43279e4ad1a89b11bd245d6816b827c"
     },
     "tutorials/camera-reveal/index.html.gz": {
-      "bytes": 5220,
-      "sha256": "a52c3572c1596bac857f5409869af9dd8c89c32355da725093071de224e48102"
+      "bytes": 5205,
+      "sha256": "a59cec4c5cdcb326f738e71fe889fa5886bbb90c61b599b0eb6fcb14032343cb"
     },
     "tutorials/catalog.json": {
-      "bytes": 67658,
-      "sha256": "584cb04becd489cbc813c2cb13be99516f69224af3e2878bb80c98f005f2a89d"
+      "bytes": 62357,
+      "sha256": "803eaed9ba7ff7c1383045ec6554a1a1e0c7c6a22e3250c3c0734ee5bab503e2"
     },
     "tutorials/catalog.json.br": {
-      "bytes": 16429,
-      "sha256": "7b7dc53e0855a97574ff4602e3a91d0c6a1992a85c519c4bf1f267da6495f3af"
+      "bytes": 14283,
+      "sha256": "7d9c8a504473ff8887e7bd06a5af9ffec540a28cc18164478eb4533253fd6774"
     },
     "tutorials/catalog.json.gz": {
-      "bytes": 17024,
-      "sha256": "e75c10ed6064b63b49f941c8b1ac33779d16a8c9c5ac50135e70d649c7a69be7"
+      "bytes": 14834,
+      "sha256": "54fa9dd1a09beeb2e910c9c81ba217c9163e013cabf7338270268b2826ab0776"
     },
     "tutorials/colourful-tower/index.html": {
-      "bytes": 16262,
-      "sha256": "270ec4cca6c25840af87cf273b4a04afd0196ec29f0b7b0c0c04d1179612b890"
+      "bytes": 16251,
+      "sha256": "6ad9df5d6bf2dbed98cc35a821d40f43887bfe860ceda7a7b48ce978e833fcc6"
     },
     "tutorials/colourful-tower/index.html.br": {
-      "bytes": 4817,
-      "sha256": "a90cf209a739a778236675a1c82cb573e7c80118dd55edd106bda0b0a7bbebf2"
+      "bytes": 4809,
+      "sha256": "d766619fafbdfb749fcf3f58f66b2c7d7f3aa84cbc268f1d7055ccd4aa6784b1"
     },
     "tutorials/colourful-tower/index.html.gz": {
-      "bytes": 5219,
-      "sha256": "8bb61452c820d00ebe671ef2f656a7ce0a3113e1e9bfc8b8512fd158017cfff8"
+      "bytes": 5211,
+      "sha256": "242be38b4557ec1695d2cee3d3db20d98c7e17bf85265fcd6c7f4a4c42785b05"
     },
     "tutorials/command-input/index.html": {
-      "bytes": 16412,
-      "sha256": "2d3905387880cb910f9b092c3c691a9e81cbe91b53f523e3c8ee942b9d8bbf88"
+      "bytes": 16395,
+      "sha256": "3bd1e315dbb6ccf6b55b510a1c7e657623078428e733e1910122ec2b829c1eef"
     },
     "tutorials/command-input/index.html.br": {
-      "bytes": 4862,
-      "sha256": "1978e46b1b1873bbfa401e6e054f8c00dafe9c6c15f3fec4facf32acc111a76e"
+      "bytes": 4863,
+      "sha256": "556a6072597a9058d97330c1a94b7af4842e18e223e5edcebb0da589390345ee"
     },
     "tutorials/command-input/index.html.gz": {
-      "bytes": 5246,
-      "sha256": "4ec4bd82e6e0ce6c8ac3025679f2324a37319fc3dd7192c1333589e61f186993"
+      "bytes": 5247,
+      "sha256": "4bea99679b7d585e91ca58b6dda35f3e9dfa5287ca3f0265724af415f1bab027"
     },
     "tutorials/domino-chain/index.html": {
-      "bytes": 16485,
-      "sha256": "b85a53a29fe1f4826b0cb8ed57bd6412dbc0d97ee470d43bf5666960fdf9601b"
+      "bytes": 16395,
+      "sha256": "7d2f11a45b095a5cea21c13e903ce5934e1d1bea0b6177fd92ddb6ccd26724e6"
     },
     "tutorials/domino-chain/index.html.br": {
-      "bytes": 4915,
-      "sha256": "6d004b00a2de17ea071a65a889d2e1222ccf4380c35483ae9b3ffcb14ce1539f"
+      "bytes": 4873,
+      "sha256": "d590fb33734aaa03dacc588f29a73972397a2112257e318cab483aa48a71eb2c"
     },
     "tutorials/domino-chain/index.html.gz": {
-      "bytes": 5303,
-      "sha256": "8bd6e470cc86bfd561ac97ba9c612816c3238e39adbfa3db6b465e44bfa131d2"
+      "bytes": 5260,
+      "sha256": "c3542b03e79cbbccad4cd776cfe9e5b155671e2a9353efcae8d0cb7795043686"
     },
     "tutorials/ending-signature/index.html": {
-      "bytes": 16549,
-      "sha256": "760e9a223fa3c65b2b9df0b21316aaf59e7fa8959245d96781bf155aef657782"
+      "bytes": 16491,
+      "sha256": "f1caf20f9357ac7b1efeef67d7f2759a7342c57b78b7e7b4077ed122d31163ed"
     },
     "tutorials/ending-signature/index.html.br": {
-      "bytes": 4907,
-      "sha256": "4df98b7686f777f32f3287530b9de4837e33fc1b8f9a9e2ee030725311532144"
+      "bytes": 4879,
+      "sha256": "5527f754d6243150ce611c9d8f9bb97f676a768a934ddb9a4083b10bb5ee83a4"
     },
     "tutorials/ending-signature/index.html.gz": {
-      "bytes": 5305,
-      "sha256": "98fcd11248d1041aaa064ef78406565e8e89e20495a271672ad7f606d0a37b8e"
+      "bytes": 5282,
+      "sha256": "6f4594defaf6755e36593ee35a4918479a177029db62d413ec80d6d38bfad4ef"
     },
     "tutorials/entry-temple-gallery/index.html": {
-      "bytes": 18208,
-      "sha256": "4e538fece3c59892ca9f1c4813f3748c3fc9dae5090c7dd2d3cf041c13fb2089"
+      "bytes": 17915,
+      "sha256": "b803002ce797ad540ca8e5211fb5503393f2cc260cc46667feffe86b4cf635ac"
     },
     "tutorials/entry-temple-gallery/index.html.br": {
-      "bytes": 5544,
-      "sha256": "4b0ade50571a12bed594ac283c802897d45117fd9452f5ae73dad438a6d056f1"
+      "bytes": 5424,
+      "sha256": "548cec2f070c37cf60c33fcbfa7ae6b92a4a34224225f482250b909b4b7b92a7"
     },
     "tutorials/entry-temple-gallery/index.html.gz": {
-      "bytes": 5953,
-      "sha256": "e2ccde459b345241df6244f7eedc67e30574f7774827fb2e9e6de7a805ac66e3"
+      "bytes": 5829,
+      "sha256": "1ee3a703b2e7e757d1c736becf75a3b93cdec6bf486ff08d500580bd1c6fdc36"
     },
     "tutorials/falling-blocks/index.html": {
-      "bytes": 16428,
-      "sha256": "94c891ffe88a391289f37d2ede3d8a456770135dde908f1dabdd3af5db456969"
+      "bytes": 16359,
+      "sha256": "7effd503236aae8ad71c12c095b9beee347c94f3e670d4a469151fa8e7037e67"
     },
     "tutorials/falling-blocks/index.html.br": {
-      "bytes": 4883,
-      "sha256": "15630a8219f39d9820ffdd147b66e655c37cbb0bdbb68227516e372fc02bd45e"
+      "bytes": 4852,
+      "sha256": "6cc17027718902359f50d5816c25fe4b7133c98487dba7ce71fe05b85db4252d"
     },
     "tutorials/falling-blocks/index.html.gz": {
-      "bytes": 5262,
-      "sha256": "3800e7e047d106efda7bb6b32eccc20fbf41cf2f7b7b18ee9adbc51eb84472f1"
+      "bytes": 5234,
+      "sha256": "c5fb39051a6055f3dcfb02cd8955e179a2550ed5356cf33a46f00c5c4f66ecb8"
     },
     "tutorials/forest-rain/index.html": {
-      "bytes": 16433,
-      "sha256": "8c457b41a8df4168852bc14b8cb08523f7bd04d74f175445d0f8ecd58884c1e3"
+      "bytes": 16440,
+      "sha256": "cf50020f8b8898ab236038328d88428f34c2edd862a6b9ebb8deedd408ca695c"
     },
     "tutorials/forest-rain/index.html.br": {
-      "bytes": 4869,
-      "sha256": "7d2dfc9786d95246a93f8fd55eb1f70ac4f47dc91c170d6d37755ae2e0ffe06e"
+      "bytes": 4885,
+      "sha256": "e4b30063799dbc7b5cb644aa25a3e4246ac983ddf8baeaf718d0ff32943ea619"
     },
     "tutorials/forest-rain/index.html.gz": {
-      "bytes": 5256,
-      "sha256": "4f50be08d0d9e93725321ef068767db0b79c8504e272e36a27af738fdbadc1bb"
+      "bytes": 5271,
+      "sha256": "711b2bb0dec8ad67c75aa2e70262b9b791df990321981babf7438b815f3f59c2"
     },
     "tutorials/handle-temple-garden/index.html": {
-      "bytes": 18365,
-      "sha256": "9c4f7d07a4cd5b355b33871c512b5dcbe93563dc081c6b466a67c112d7412837"
+      "bytes": 18322,
+      "sha256": "815bc551716c13628fa2a3253a41c23bfc14f1d3baa74220351a8050599188ea"
     },
     "tutorials/handle-temple-garden/index.html.br": {
-      "bytes": 5612,
-      "sha256": "fa10e984c787f2722f4a3da6c9d87b82f9f0e2cb764092ba590cc1f962f31785"
+      "bytes": 5600,
+      "sha256": "fb2dac18dc36c0c4ac77757a0ccfa23ac8894acca2c800d0a26db1a4430cd36a"
     },
     "tutorials/handle-temple-garden/index.html.gz": {
-      "bytes": 6029,
-      "sha256": "8ced450de30335249ce48b341db42fb46a8caf79266355a5552923906b21911f"
+      "bytes": 6008,
+      "sha256": "37d55e6e957771352870817f8adc50455ef1e0eb866c0b764ffd2218a6459c31"
     },
     "tutorials/infinite-flight/index.html": {
-      "bytes": 18177,
-      "sha256": "e7dc5c0b8dd4a4c4b3a2741df25f5c8f68ee3814ed691693654b4974df6a93c0"
+      "bytes": 18108,
+      "sha256": "850cc9f7cd6ee704fe22363ee11793ba2c05498d092585586ecdfa4812846b29"
     },
     "tutorials/infinite-flight/index.html.br": {
-      "bytes": 5529,
-      "sha256": "04981e8588b1874e68988828bdd92a23bd3e638573c8c8cc29d8205c749c7f31"
+      "bytes": 5482,
+      "sha256": "bd6868e8acd29d11ca6e7dddd88aabd6fb21b79b07d56a47dda3a90ba005f246"
     },
     "tutorials/infinite-flight/index.html.gz": {
-      "bytes": 5940,
-      "sha256": "b6ae1edfa697290369c42afc4dd3a5fb0fc563198b1dacffb5a91aaddbd37aa9"
+      "bytes": 5894,
+      "sha256": "afa70fac05b1c511c62d99c16be7369a8e406c7a3ddc4da619f7b5b2a0e99a75"
     },
     "tutorials/joined-temple-hall/index.html": {
-      "bytes": 17985,
-      "sha256": "d45e85a285019ba8b9ab732dbefd57d9a5e3836ad543dc4f29a7246c0c9e749e"
+      "bytes": 17854,
+      "sha256": "9b017efea61f3a21d85eb56802894c62d702090705f4efd6b2f71c3965f003df"
     },
     "tutorials/joined-temple-hall/index.html.br": {
-      "bytes": 5489,
-      "sha256": "27ab659246f62f66372ad801eefcd7152e86a0c9efced37265cace610bcf3242"
+      "bytes": 5438,
+      "sha256": "27fed9d998f5d07ee434df90349578bf8aff28298ecd419f25bd3dc15c664cf0"
     },
     "tutorials/joined-temple-hall/index.html.gz": {
-      "bytes": 5872,
-      "sha256": "08f3079a1392e27706e2f45e3447cc0ba1246f2fc57a1f5da418e021013aa4c6"
+      "bytes": 5835,
+      "sha256": "97001bae57c41f8cfe9761c5207918f36e132bf76114fef75d2900e6aaac6989"
     },
     "tutorials/linked-temple-gallery/index.html": {
-      "bytes": 18448,
-      "sha256": "e679c3da9983b42c0aab264cf0c86424b9ec5cda60b5fd342ccc6db3ca3170c8"
+      "bytes": 18305,
+      "sha256": "d8b2a587405a5ff187151981a9080a8bbf18601a57fccaca78a45c44ca823710"
     },
     "tutorials/linked-temple-gallery/index.html.br": {
-      "bytes": 5629,
-      "sha256": "805e14be2d6fadb311c899279db4aac087f3d55f429ae4339b6eba57aba63e40"
+      "bytes": 5561,
+      "sha256": "7fed7cc1b1f90a4ec17ffd87b40279018e0f545dcdf9a20cfc1a395c8e8e1df3"
     },
     "tutorials/linked-temple-gallery/index.html.gz": {
-      "bytes": 6031,
-      "sha256": "e531260dd90ec3db6142ff2506ef5eadeea215fd2ad1e8cc881958d338c2df2f"
+      "bytes": 5959,
+      "sha256": "410261a760cd1de9e7669f41012a1d5fa69dc3dea2a40ae5e3e5de471820b447"
     },
     "tutorials/orbiting-letters/index.html": {
-      "bytes": 16299,
-      "sha256": "9089357a5199b7897d1d06478c198463af3fdb2fc3d5ba6b649fbe444364fdaa"
+      "bytes": 16278,
+      "sha256": "d5b4c409425e0ae4678d6813e00864d4282a547d3b35ceccc7d4e946af743ea8"
     },
     "tutorials/orbiting-letters/index.html.br": {
-      "bytes": 4840,
-      "sha256": "2c91756e2d9c5bc481a8b250d259fb12f9fc17bca07d331e4b975e6873048296"
+      "bytes": 4835,
+      "sha256": "af9665828f784dd24e1897dafc188c56d84d58243e20d1a0a29b8686531e83f3"
     },
     "tutorials/orbiting-letters/index.html.gz": {
-      "bytes": 5233,
-      "sha256": "63b8dae4005e5cc5537aec4767dabfbd74cc41af0fc94abb8adea6cc289b57ba"
+      "bytes": 5226,
+      "sha256": "60e45e292048f39600a1dbc31f6c35cea1896d1164b26b88520e550637f0cb8a"
     },
     "tutorials/record-mp4/index.html": {
-      "bytes": 16467,
-      "sha256": "cdb23d33d8a2989bb7c2d05da74a0536f423a7446f4dad9bb770b3a265fe3750"
+      "bytes": 16367,
+      "sha256": "c5b4c6656a1430cffd3fe7b627ec143287f7eb1b4911fd3882dc497bb71094d7"
     },
     "tutorials/record-mp4/index.html.br": {
-      "bytes": 4925,
-      "sha256": "682ce8f52253e15aec604ea4b6c26ce7014d2341e93bac23f8f7ee3a40b8c7c7"
+      "bytes": 4874,
+      "sha256": "5e40a26a4344f6bf8d88f798486ef797e2ba39b3b278290d44eee2139562d27b"
     },
     "tutorials/record-mp4/index.html.gz": {
-      "bytes": 5305,
-      "sha256": "0eddbbec83942ace5743e498ee2b520da34579e8ea3412e223d20f7544703ef7"
+      "bytes": 5264,
+      "sha256": "a64f4a63690b9916b8bf7777cfb4f4f8f1fc2df4bb8c20dfa4f50e3173d103e7"
     },
     "tutorials/sdf-shapes-fills/index.html": {
-      "bytes": 18008,
-      "sha256": "4cd5f64f3ac4acb8299846ab4f3207d35ac401604b6f3b788389b637e975f4a2"
+      "bytes": 17436,
+      "sha256": "004b5d6271de16f32a69d6ea0940f8503a58c317862675fbb91fc6d89127a957"
     },
     "tutorials/sdf-shapes-fills/index.html.br": {
-      "bytes": 5583,
-      "sha256": "9aa89d626ac48ffbcc519061d2749a4cdd02348edc165e871252e3c92c450937"
+      "bytes": 5301,
+      "sha256": "ecca1a2969ea448556521027b7e81701ef00f7fad2829271fcd30d51e3a8b099"
     },
     "tutorials/sdf-shapes-fills/index.html.gz": {
-      "bytes": 5953,
-      "sha256": "952916efd2afbbf377a8b7637bb5e0d8b8bb8d55b7bb4c4dd05b4e95ee05ce4b"
+      "bytes": 5675,
+      "sha256": "9407fc09a9dfa4767d1f93cadc108c58f1c3a9f2050809d7acd0f8dede68bc95"
     },
     "tutorials/sdf-shapes-first/index.html": {
-      "bytes": 17976,
-      "sha256": "e2752f3983338cc4c6740a7db87fa562030b72ff802f18f9da42b0e266dfd49e"
+      "bytes": 17423,
+      "sha256": "f596fbb0d777aec40c9cbc91f5c3a9d56b0e467d57a6e291133b327b03eab4f1"
     },
     "tutorials/sdf-shapes-first/index.html.br": {
-      "bytes": 5573,
-      "sha256": "2481865464d339778f7514c807f46cda04bf2ef436f7412ccc3d3ab15082c2ba"
+      "bytes": 5302,
+      "sha256": "367a5d449b36fbafedf4bda5a961f3caf6797a81cb56344932ad5011e0d891ed"
     },
     "tutorials/sdf-shapes-first/index.html.gz": {
-      "bytes": 5964,
-      "sha256": "9186d3a69b8055cb06011a25054ce6c77acb6109283c207be93e370af9f7f193"
+      "bytes": 5697,
+      "sha256": "085b89faadf6bdcbc76fce9038d1f7d5e116e2d1860e9e320e780ed3d0bc95c2"
     },
     "tutorials/sdf-shapes-live/index.html": {
-      "bytes": 17847,
-      "sha256": "2920961a093f39bbfffdaeb4540baef4e8fe961ffd22f368f2cce8124fa85356"
+      "bytes": 17308,
+      "sha256": "a74db37113f3a668a2da2386fa5cf96031134d54a848cb0b6bb318aeacac503d"
     },
     "tutorials/sdf-shapes-live/index.html.br": {
-      "bytes": 5445,
-      "sha256": "60260ff60c12ebc365e9ff7dc99db6a251ae79158cb6f4e70844aab224792e66"
+      "bytes": 5264,
+      "sha256": "9a6414edb51b1e500494bda50cc33ccca8ca601a97f12e620fc8780d277ec2a4"
     },
     "tutorials/sdf-shapes-live/index.html.gz": {
-      "bytes": 5859,
-      "sha256": "a6f76164bca1da0279e0f4683b80daf739e088e4f51a6f832afd3326d80b364d"
+      "bytes": 5657,
+      "sha256": "c772a728832eae04ecd33bda5535754422f5ef7fb4850c60f85fd9b5282d604e"
     },
     "tutorials/sdf-shapes-styles/index.html": {
-      "bytes": 17843,
-      "sha256": "24dfcab4bf755d6ebb1a1de1e7bc98b844d76e22deff537e7f6eae5e1bfe023d"
+      "bytes": 17406,
+      "sha256": "257e0a2ff36a8ad5fff29cc45bf23a156735c1bd9e0e8afc4ae367fa5dd59519"
     },
     "tutorials/sdf-shapes-styles/index.html.br": {
-      "bytes": 5498,
-      "sha256": "046246ae36d77fb8974e7239f368a534d1c549d11c7531b294f7793e02d4034f"
+      "bytes": 5267,
+      "sha256": "3bc781979dbb1a7e7689e96b44ed9607a591eb35f9f971142ca2d8f943393d7b"
     },
     "tutorials/sdf-shapes-styles/index.html.gz": {
-      "bytes": 5885,
-      "sha256": "0fcd88a4b7ebd8440cdbcdd2f1beda8047168080c5f61b51b764b21697880379"
+      "bytes": 5647,
+      "sha256": "79dafdc7343738ba9c8f633ad4036bdffab2a48312ae73831b3f1df4746cc185"
     },
     "tutorials/sdf-shapes-world/index.html": {
-      "bytes": 17966,
-      "sha256": "60b3a10514b5762500afff8ff4951fc6166606cdefdef21083f44f5ccad216a9"
+      "bytes": 17362,
+      "sha256": "c4f42079cb041e7f15574be27759f1ef9aa675f5a426536d2c88c53443365640"
     },
     "tutorials/sdf-shapes-world/index.html.br": {
-      "bytes": 5558,
-      "sha256": "98035baa0d4839837306280ee15a7bd25381bb8125d2496db08fd4acaca1e266"
+      "bytes": 5231,
+      "sha256": "0e63653ca45d679d9c73e3decea2cd0f31d70139e26c09630237c47577a1593f"
     },
     "tutorials/sdf-shapes-world/index.html.gz": {
-      "bytes": 5952,
-      "sha256": "bba814c934cfc6a8895f3bad8754bc366bd5ce2b81270db6f063d3a782112103"
+      "bytes": 5631,
+      "sha256": "b89db43ff28fe6bad4334d522c324fcf41d12bfb96c10bc771c1cc8a409bb484"
     },
     "tutorials/terrain-aware-pavilion/index.html": {
-      "bytes": 18199,
-      "sha256": "68e711cb8760d071d106f89be584c31d6de8df8dea271d9cb948c1cd44ee609c"
+      "bytes": 17899,
+      "sha256": "b21eefb17ab9382a62cc360bc2ee0b1d8f700ba39ec8cc672cdb2b8f2b684fce"
     },
     "tutorials/terrain-aware-pavilion/index.html.br": {
-      "bytes": 5536,
-      "sha256": "0143753c6f48e5447f6b5927f208f2f8aee1ac116c1636b0f738dc5da9dc21be"
+      "bytes": 5394,
+      "sha256": "4dc84c87cd3f639718e03b8adf6b5aaf95646049a7c25b7b329f9dd01fdddba2"
     },
     "tutorials/terrain-aware-pavilion/index.html.gz": {
-      "bytes": 5941,
-      "sha256": "740615bb2a7fabd5eb11a13c8e0f1a428b7fb123d24c7392c11c53e73278f33e"
+      "bytes": 5792,
+      "sha256": "7e87eb0f15385be335d61daf5710de01e8ec018d94eb548d83abbae5a26da611"
     },
     "tutorials/three-shapes/index.html": {
-      "bytes": 16318,
-      "sha256": "53ca26ed672ce05aa880351d9bc8346625ad065454541874fffce6fc76fccb4d"
+      "bytes": 16272,
+      "sha256": "ac5178eebc5c8e307b4b07919baec940c688ff0713a06e8732d900bf263fc667"
     },
     "tutorials/three-shapes/index.html.br": {
-      "bytes": 4844,
-      "sha256": "9dae50a141b2338949c7ef3429d88c23e87515322a770f7008e7bdeb2fc40704"
+      "bytes": 4829,
+      "sha256": "79f4dc8353a0910ea9087415537f89712fc7464904a38c62354cd276818e558a"
     },
     "tutorials/three-shapes/index.html.gz": {
-      "bytes": 5233,
-      "sha256": "97fbf2db4705965b2559ad6962683669d8171709a3ef1354388e53c2bbfaaa31"
+      "bytes": 5216,
+      "sha256": "80b24873a31fac76dce6bc4337aa7743f282abae3ab37d9a85610cfc8b11a42a"
     },
     "version.js": {
       "bytes": 9777,
@@ -6080,7 +6556,7 @@
     },
     "version.txt": {
       "bytes": 6,
-      "sha256": "072a1ba20df4610d9ac32079c21527ff4516c7e86f98a4f785f29a58ff4d375e"
+      "sha256": "948922aaaa248caf8751349448de96d4ff36d1e98748dd0f4eb5ae95f32e29a8"
     },
     "webgpu_bindgroup_guard.js": {
       "bytes": 1576,
@@ -6120,11 +6596,11 @@
     }
   },
   "removedFiles": [
-    "engine/ae0382a9b608a6195427ee93fd48c529ed2bb68c86261799f1d9aeeef4973907/app.js",
-    "engine/ae0382a9b608a6195427ee93fd48c529ed2bb68c86261799f1d9aeeef4973907/app.js.br",
-    "engine/ae0382a9b608a6195427ee93fd48c529ed2bb68c86261799f1d9aeeef4973907/app.js.gz",
-    "engine/ae0382a9b608a6195427ee93fd48c529ed2bb68c86261799f1d9aeeef4973907/app.wasm",
-    "engine/ae0382a9b608a6195427ee93fd48c529ed2bb68c86261799f1d9aeeef4973907/app.wasm.br",
-    "engine/ae0382a9b608a6195427ee93fd48c529ed2bb68c86261799f1d9aeeef4973907/app.wasm.gz"
+    "engine/d161193e92f06a125f4df4ae8013c65e3e6b4c31b962f28eff833c4b74f35a95/app.js",
+    "engine/d161193e92f06a125f4df4ae8013c65e3e6b4c31b962f28eff833c4b74f35a95/app.js.br",
+    "engine/d161193e92f06a125f4df4ae8013c65e3e6b4c31b962f28eff833c4b74f35a95/app.js.gz",
+    "engine/d161193e92f06a125f4df4ae8013c65e3e6b4c31b962f28eff833c4b74f35a95/app.wasm",
+    "engine/d161193e92f06a125f4df4ae8013c65e3e6b4c31b962f28eff833c4b74f35a95/app.wasm.br",
+    "engine/d161193e92f06a125f4df4ae8013c65e3e6b4c31b962f28eff833c4b74f35a95/app.wasm.gz"
   ]
 }
