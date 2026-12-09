@@ -530,6 +530,27 @@
         "Editable"
       ],
       "version": 1
+    },
+    {
+      "id": "lion-sawa-duet",
+      "atelier": "lion-sawa-duet-20261209-portrait",
+      "title": "Sawa Sawa: the lion cubs' duet",
+      "category": "The Singing Lions",
+      "environment": "Jungle stream",
+      "summary": "One take, 9:16. Two lion cubs sing Sawa Sawa together in a jungle stream: they leap in with a big splash, he circles his paws to say \"come along\", then turns and runs off and she follows him on a curve, eyes on him. Their voices, faces and every step are the engine's own. The long version is coming soon.",
+      "prompt": "Make two lion cubs sing a duet in Polynite through MCP. Open the linked scene: the lion and the lioness are living bodies the engine walks, leaps and splashes through the water itself, and they sing with their own synthetic voices, their mouths and faces following the words. The song, its notes and its dance steps are the scene's: scene.cinematic {command:'films'} lists the films, and {command:'record', format:'portrait'} records this one.",
+      "tags": [
+        "Creatures",
+        "Lions",
+        "Singing",
+        "Duet",
+        "Water",
+        "One take",
+        "MCP",
+        "Editable"
+      ],
+      "version": 1,
+      "layout": "portrait"
     }
   ],
   "spotlight": {
@@ -556,6 +577,18 @@
         "wolf-full-moon-wide",
         "wolf-pack-glade",
         "wolf-pack-glade-wide"
+      ]
+    },
+    {
+      "id": "singing-lions",
+      "title": "The Singing Lions",
+      "seo_title": "Procedural singing lion cubs in a real-time 3D stream",
+      "kicker": "Lion cubs that sing and play",
+      "layout": "portrait",
+      "pitch": "Two lion cubs sing Sawa Sawa in a jungle stream, in one take: their own synthetic voices, faces that follow the words, and bodies the engine moves itself through the water. The short duet is here; the long version is coming soon.",
+      "seo_description": "Two procedural lion cubs sing a duet in a jungle stream, filmed in one take: synthetic voices, faces and bodies driven by the engine. Open the scene.",
+      "primary": [
+        "lion-sawa-duet"
       ]
     },
     {

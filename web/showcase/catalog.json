@@ -3729,6 +3729,40 @@
       "url": "https://explore.polynite.io/showcase/#wolf-pack-glade-wide",
       "open": "https://polynite.io/showcase/view?id=wolf-pack-glade-wide",
       "scene": "https://polynite.io/showcase/data/wolf-pack-glade-wide-v1.scene"
+    },
+    {
+      "id": "lion-sawa-duet",
+      "atelier": "lion-sawa-duet-20261209-portrait",
+      "title": "Sawa Sawa: the lion cubs' duet",
+      "category": "The Singing Lions",
+      "environment": "Jungle stream",
+      "summary": "One take, 9:16. Two lion cubs sing Sawa Sawa together in a jungle stream: they leap in with a big splash, he circles his paws to say \"come along\", then turns and runs off and she follows him on a curve, eyes on him. Their voices, faces and every step are the engine's own. The long version is coming soon.",
+      "prompt": "Make two lion cubs sing a duet in Polynite through MCP. Open the linked scene: the lion and the lioness are living bodies the engine walks, leaps and splashes through the water itself, and they sing with their own synthetic voices, their mouths and faces following the words. The song, its notes and its dance steps are the scene's: scene.cinematic {command:'films'} lists the films, and {command:'record', format:'portrait'} records this one.",
+      "tags": [
+        "Creatures",
+        "Lions",
+        "Singing",
+        "Duet",
+        "Water",
+        "One take",
+        "MCP",
+        "Editable"
+      ],
+      "version": 1,
+      "layout": "portrait",
+      "kind": "showcase",
+      "capabilities": [],
+      "compatibility": {
+        "browser": "not_verified"
+      },
+      "scene_sha256": "67fdf87a052c5d5af6a4191e89d5277f7000c692ca1ab9ba04012407cb949fa2",
+      "media": {
+        "video": "https://polynite.io/atelier/media/lion-sawa-duet-20261209-portrait.mp4",
+        "poster": "https://polynite.io/atelier/media/lion-sawa-duet-20261209-portrait.jpg"
+      },
+      "url": "https://explore.polynite.io/showcase/#lion-sawa-duet",
+      "open": "https://polynite.io/showcase/view?id=lion-sawa-duet",
+      "scene": "https://polynite.io/showcase/data/lion-sawa-duet-v1.scene"
     }
   ]
 }
