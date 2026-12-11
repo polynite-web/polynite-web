@@ -3721,6 +3721,39 @@
       "url": "https://explore.polynite.io/showcase/#lion-sawa-duet",
       "open": "https://polynite.io/showcase/view?id=lion-sawa-duet",
       "scene": "https://polynite.io/showcase/data/lion-sawa-duet-v1.scene"
+    },
+    {
+      "id": "spinoul-touch-loop",
+      "atelier": "spinoul-touch-loop-20261210-portrait",
+      "title": "Spinouls: one touch after another",
+      "category": "The Spinouls",
+      "environment": "Desktop companion",
+      "summary": "One loop, 9:16. A hand pets, spins and swaps five Spinouls in turn: the black panther's neck, the tiger's chin, the pink panther's back before it sits and gives its paw, the wolf's nose, the rat's hind paw - then it all comes back to the start. Every reaction, face and step is the engine's own.",
+      "prompt": "Make a Spinoul react to a hand in Polynite through MCP. Open the linked scene: the five Spinouls are living bodies the engine moves itself, and they answer touch with their own faces, sits and paws. A ghost hand plays the touches: scene.interaction {command:'ghost', script:'go neck; stroke neck .45; face bliss .3; spin 60; swap tiger'} - its steps are go, stroke, take paw, pull, let, click, spin, swap, pose, face and wait. Change the order, the creatures or the faces and film it with tools/pet_film.py.\n\nReference: https://explore.polynite.io/showcase/#spinoul-touch-loop",
+      "tags": [
+        "Creatures",
+        "Spinouls",
+        "Desktop companion",
+        "Touch",
+        "Loop",
+        "MCP",
+        "Editable"
+      ],
+      "version": 1,
+      "layout": "portrait",
+      "kind": "showcase",
+      "capabilities": [],
+      "compatibility": {
+        "browser": "not_verified"
+      },
+      "scene_sha256": "ca6111a401ce142d3ea28d0f3ee8d72cf435fc919897b840445bf734aebb4eb2",
+      "media": {
+        "video": "https://polynite.io/atelier/media/spinoul-touch-loop-20261210-portrait.mp4",
+        "poster": "https://polynite.io/atelier/media/spinoul-touch-loop-20261210-portrait.jpg"
+      },
+      "url": "https://explore.polynite.io/showcase/#spinoul-touch-loop",
+      "open": "https://polynite.io/showcase/view?id=spinoul-touch-loop",
+      "scene": "https://polynite.io/showcase/data/spinoul-touch-loop-v1.scene"
     }
   ]
 }

@@ -811,6 +811,31 @@
       "video": "media/lion-sawa-duet-20261209-portrait.mp4",
       "poster": "media/lion-sawa-duet-20261209-portrait.jpg",
       "scene": "media/lion-sawa-duet-20261209.scene"
+    },
+    {
+      "id": "spinoul-touch-loop-20261210-portrait",
+      "title": "Spinouls : la main qui caresse, la boucle (9:16)",
+      "summary": [
+        "Une main fantôme caresse, fait tourner et échange cinq Spinouls tour à tour : la panthère noire (le cou), le tigre (le menton), la panthère rose (le dos, puis elle s'assoit et donne la patte), le loup (le nez) et le rat (la patte arrière tirée), puis tout revient au début. Une boucle parfaite.",
+        "Master 4K 60 i/s, son à -23 LUFS, publié en 1080p60. De quoi le reconstruire : wnex Project/spinouls/film/touch_loop_2026-12-10."
+      ],
+      "note": "Affiche extraite du master 4K à 12,5 s (la panthère rose caressée).",
+      "collection": "creatures",
+      "captured_at": "2026-12-10T22:40:00-05:00",
+      "published_at": "",
+      "revision": "moteur b94a2b70c",
+      "reference": false,
+      "framing": "native",
+      "scene_name": "spinouls",
+      "format": "portrait",
+      "width": 1080,
+      "height": 1920,
+      "duration": 38.27,
+      "bytes": 18188003,
+      "sha256": "a6b102e6c3174f4d3965dd1e501d82d1d7bf6c41839c3ba68d8c26592a932aeb",
+      "video": "media/spinoul-touch-loop-20261210-portrait.mp4",
+      "poster": "media/spinoul-touch-loop-20261210-portrait.jpg",
+      "scene": "media/spinoul-touch-loop-20261210.scene"
     }
   ]
 }
