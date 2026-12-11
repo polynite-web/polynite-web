@@ -551,6 +551,26 @@
       ],
       "version": 1,
       "layout": "portrait"
+    },
+    {
+      "id": "spinoul-touch-loop",
+      "atelier": "spinoul-touch-loop-20261210-portrait",
+      "title": "Spinouls: one touch after another",
+      "category": "The Spinouls",
+      "environment": "Desktop companion",
+      "summary": "One loop, 9:16. A hand pets, spins and swaps five Spinouls in turn: the black panther's neck, the tiger's chin, the pink panther's back before it sits and gives its paw, the wolf's nose, the rat's hind paw - then it all comes back to the start. Every reaction, face and step is the engine's own.",
+      "prompt": "Make a Spinoul react to a hand in Polynite through MCP. Open the linked scene: the five Spinouls are living bodies the engine moves itself, and they answer touch with their own faces, sits and paws. A ghost hand plays the touches: scene.interaction {command:'ghost', script:'go neck; stroke neck .45; face bliss .3; spin 60; swap tiger'} - its steps are go, stroke, take paw, pull, let, click, spin, swap, pose, face and wait. Change the order, the creatures or the faces and film it with tools/pet_film.py.",
+      "tags": [
+        "Creatures",
+        "Spinouls",
+        "Desktop companion",
+        "Touch",
+        "Loop",
+        "MCP",
+        "Editable"
+      ],
+      "version": 1,
+      "layout": "portrait"
     }
   ],
   "spotlight": {
@@ -589,6 +609,18 @@
       "seo_description": "Two procedural lion cubs sing a duet in a jungle stream, filmed in one take: synthetic voices, faces and bodies driven by the engine. Open the scene.",
       "primary": [
         "lion-sawa-duet"
+      ]
+    },
+    {
+      "id": "spinouls",
+      "title": "The Spinouls",
+      "seo_title": "Procedural 3D creatures that react to touch in real time",
+      "kicker": "Creatures that answer a touch",
+      "layout": "portrait",
+      "pitch": "Five Spinouls - a black panther, a tiger, a pink panther, a wolf and a rat - petted, spun and swapped by one hand in a perfect loop. Their faces, sits and paws answer each touch; the engine moves their bodies itself.",
+      "seo_description": "Five procedural Spinouls petted, spun and swapped by one hand in a perfect loop: faces, sits and paws that answer each touch in real-time 3D. Open the scene.",
+      "primary": [
+        "spinoul-touch-loop"
       ]
     },
     {
