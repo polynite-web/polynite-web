@@ -9,3 +9,5 @@
 @media(max-width:980px){.show-grid.portrait:not(.duo){grid-template-columns:repeat(2,minmax(0,1fr))}.coll-band{grid-template-columns:1fr;gap:18px}}
 @media(max-width:720px){.show-feature,.show-grid.wide,.show-grid.duo{grid-template-columns:1fr}.show-grid.duo .show-card{grid-template-columns:1fr}.show-feature{gap:18px}.show-body{padding:18px}.show-feature h2{font-size:30px}.coll-band h2{font-size:28px}}
 @media(prefers-reduced-motion:reduce){.coll-images img{transition:none}}
+/* A 9:16 film is never taller than the screen: a collection with one portrait film filled its column (the user, 2026-12-11: "ca n'entre meme pas dans l'ecran") */
+.coll-band.portrait .coll-images img,.show-card.portrait video,.feature-films:not(.wide) video{max-width:calc(76vh * 9 / 16);max-width:calc(76svh * 9 / 16);margin-inline:auto}
