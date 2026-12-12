@@ -65,6 +65,20 @@ function payload(source){
   return fs.statSync(inside(source,name)).size<=MAX_FILE;
  });
 }
+// GAMES ON /dev/ ONLY: demo/games stays out of every snapshot (payload above), except the games named here, which /dev/
+// alone carries so they can be tried on a phone (2026-12-11: Glyph Spells). Its catalog lists only them, with their scene
+// and picture; /rel/ and the public site carry no game.
+const DEV_GAMES=['glyph_spells'];
+function devGames(source,dir){
+ const file=path.join(source,'demo','games','games.json');if(!DEV_GAMES.length||!fs.existsSync(file))return [];
+ const games=(JSON.parse(fs.readFileSync(file,'utf8')).games||[]).filter(g=>DEV_GAMES.includes(g.id));
+ for(const g of games)for(const key of ['scene','thumb'])if(g[key]){
+  if(!/^demo\/games\/[^]+$/.test(g[key]))throw Error('A game file outside demo/games: '+g[key]);
+  copy(source,dir,g[key]);
+ }
+ write(dir,'demo/games/games.json',JSON.stringify({games},null,1)+'\n');
+ return games.map(g=>g.id);
+}
 function configure(dir,tier,version,publicPage=false,engineBase=''){
  write(dir,'tier.txt',tier+'\n');write(dir,'version.txt',version+'\n');
  for(const name of ['index.html','app.html','tutorial-view/index.html','examples/runtime/index.html']){
@@ -236,6 +250,7 @@ function prepare(root){
   const name=tier==='dev'?'dev':'rel',temp=path.join(work,name+'-'+process.pid);fs.mkdirSync(temp,{recursive:true});
   pending.push({name,source:temp});
    for(const file of files(snapshot))copy(snapshot,temp,file);
+   if(tier==='dev')progress('Games on /dev/ only: '+(devGames(source,temp).join(', ')||'none')+'.');
    const models=path.join(source,'models');   /* the shared models, served from the public root */
    const index=fs.existsSync(models)?fs.readdirSync(models,{withFileTypes:true}).filter(e=>e.isFile()&&/\.(?:glb|gltf)$/i.test(e.name)&&fs.statSync(path.join(models,e.name)).size<=MAX_FILE).map(e=>e.name+' '+fs.statSync(path.join(models,e.name)).size).sort().join('\n'):'';
    write(temp,'models/index.txt',index+(index?'\n':''));

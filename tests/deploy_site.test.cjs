@@ -12,6 +12,9 @@ write('dev/app.js','var wasmImports={};function getWasmImports(){var imports={a:
 const html='<html><head><meta name="robots" content="index, follow"></head><body><script src="backend.js"></script></body></html>';
 write('dev/index.html',html);write('dev/app.html',html);write('dev/version.txt','v0010\n');write('dev/tier.txt','dev\n');write('dev/backend.js','window.backend="webgpu";');
 write('dev/models/a model.glb','model');write('dev/models/index.txt','stale.glb 5\n');write('dev/app_before_jolt.wasm','old');write('dev/demo/new.json','{"scene":1}\r\n');
+// games stay local, except the ones /dev/ carries to be tried (DEV_GAMES): its catalog lists only them
+write('dev/demo/games/games.json',JSON.stringify({games:[{id:'glyph_spells',title:'Glyph',scene:'demo/games/glyph/spells.scene',thumb:'demo/games/glyph/thumb.jpg',dev:true},{id:'other',scene:'demo/games/other/other.scene'}]}));
+write('dev/demo/games/glyph/spells.scene','{"glyph":1}');write('dev/demo/games/glyph/thumb.jpg','jpg');write('dev/demo/games/other/other.scene','{"other":1}');
 write('site.webmanifest',JSON.stringify({id:'/',start_url:'/',scope:'/',icons:[{src:'/assets/icon.png'}]}));write('assets/icon.png','icon');
 write('examples/runtime/index.html','<html><head><base href="/"><script id="pn-build-version">window.__pnBuildVersion="v0001";</script></head><body>isolated viewer</body></html>');
 write('web/version.txt','v0267\n');write('web/app.js','old public js');write('web/app.wasm','old public wasm');write('web/robots.txt','public robots');write('web/custom.txt','keep');
@@ -22,6 +25,9 @@ fs.renameSync=function(source,target){const result=rename(source,target);if(targ
 try{prepare(root);}finally{fs.renameSync=rename;}
 assert(changedDuringPrepare);
 const dev=verify(path.join(root,'web/dev')),rel=verify(path.join(root,'web/rel'));
+assert.deepEqual(JSON.parse(fs.readFileSync(path.join(root,'web/dev/demo/games/games.json'),'utf8')).games.map(g=>g.id),['glyph_spells']);
+assert.ok(dev.files['demo/games/glyph/spells.scene']&&dev.files['demo/games/glyph/thumb.jpg']&&!dev.files['demo/games/other/other.scene']);
+assert.ok(!Object.keys(rel.files).some(name=>name.startsWith('demo/games/')));
 assert.ok(fs.readFileSync(path.join(root,'web/dev/examples/runtime/index.html'),'utf8').includes('<base href="/dev/">'));
 assert.ok(fs.readFileSync(path.join(root,'web/rel/examples/runtime/index.html'),'utf8').includes('<base href="/rel/">'));
 assert.ok(fs.readFileSync(path.join(root,'web/rel/examples/runtime/index.html'),'utf8').includes('window.__pnEngineBase='+JSON.stringify(rel.engineBase)));
