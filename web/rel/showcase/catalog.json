@@ -3619,21 +3619,21 @@
         "MCP",
         "Editable"
       ],
-      "version": 2,
+      "version": 3,
       "layout": "portrait",
       "kind": "showcase",
       "capabilities": [],
       "compatibility": {
         "browser": "not_verified"
       },
-      "scene_sha256": "f9ff01346bd8df9f60fcf2c68240eeed9c7d95517d31241d15a5b7700cfb6adc",
+      "scene_sha256": "a502eb01d0465bbc27c50b3ba1a75bd50b4f6b5496872991be583a9378294f1e",
       "media": {
         "video": "https://polynite.io/atelier/media/wolf-full-moon-20261123b-portrait.mp4",
         "poster": "https://polynite.io/atelier/media/wolf-full-moon-20261123b-portrait.jpg"
       },
       "url": "https://explore.polynite.io/showcase/#wolf-full-moon",
       "open": "https://polynite.io/showcase/view?id=wolf-full-moon",
-      "scene": "https://polynite.io/showcase/data/wolf-full-moon-v2.scene"
+      "scene": "https://polynite.io/showcase/data/wolf-full-moon-v3.scene"
     },
     {
       "id": "wolf-full-moon-wide",
@@ -3652,20 +3652,20 @@
         "MCP",
         "Editable"
       ],
-      "version": 2,
+      "version": 3,
       "kind": "showcase",
       "capabilities": [],
       "compatibility": {
         "browser": "not_verified"
       },
-      "scene_sha256": "f9ff01346bd8df9f60fcf2c68240eeed9c7d95517d31241d15a5b7700cfb6adc",
+      "scene_sha256": "a502eb01d0465bbc27c50b3ba1a75bd50b4f6b5496872991be583a9378294f1e",
       "media": {
         "video": "https://polynite.io/atelier/media/wolf-full-moon-20261123b-landscape.mp4",
         "poster": "https://polynite.io/atelier/media/wolf-full-moon-20261123b-landscape.jpg"
       },
       "url": "https://explore.polynite.io/showcase/#wolf-full-moon-wide",
       "open": "https://polynite.io/showcase/view?id=wolf-full-moon-wide",
-      "scene": "https://polynite.io/showcase/data/wolf-full-moon-wide-v2.scene"
+      "scene": "https://polynite.io/showcase/data/wolf-full-moon-wide-v3.scene"
     },
     {
       "id": "wolf-pack-glade",
@@ -3683,21 +3683,21 @@
         "MCP",
         "Editable"
       ],
-      "version": 1,
+      "version": 2,
       "layout": "portrait",
       "kind": "showcase",
       "capabilities": [],
       "compatibility": {
         "browser": "not_verified"
       },
-      "scene_sha256": "d070d9c20e2917ffb02294dfa3391ab18236309062e189cb5fb7df37a4f44a73",
+      "scene_sha256": "3ca4ad99cdbe22f8a3be1532d8fcc3f7ed9eeabb4a56e04ab2011dd3c2a3850a",
       "media": {
         "video": "https://polynite.io/atelier/media/wolf-pack-glade-20261122-portrait.mp4",
         "poster": "https://polynite.io/atelier/media/wolf-pack-glade-20261122-portrait.jpg"
       },
       "url": "https://explore.polynite.io/showcase/#wolf-pack-glade",
       "open": "https://polynite.io/showcase/view?id=wolf-pack-glade",
-      "scene": "https://polynite.io/showcase/data/wolf-pack-glade-v1.scene"
+      "scene": "https://polynite.io/showcase/data/wolf-pack-glade-v2.scene"
     },
     {
       "id": "wolf-pack-glade-wide",
@@ -3715,20 +3715,20 @@
         "MCP",
         "Editable"
       ],
-      "version": 1,
+      "version": 2,
       "kind": "showcase",
       "capabilities": [],
       "compatibility": {
         "browser": "not_verified"
       },
-      "scene_sha256": "d070d9c20e2917ffb02294dfa3391ab18236309062e189cb5fb7df37a4f44a73",
+      "scene_sha256": "3ca4ad99cdbe22f8a3be1532d8fcc3f7ed9eeabb4a56e04ab2011dd3c2a3850a",
       "media": {
         "video": "https://polynite.io/atelier/media/wolf-pack-glade-20261122-landscape.mp4",
         "poster": "https://polynite.io/atelier/media/wolf-pack-glade-20261122-landscape.jpg"
       },
       "url": "https://explore.polynite.io/showcase/#wolf-pack-glade-wide",
       "open": "https://polynite.io/showcase/view?id=wolf-pack-glade-wide",
-      "scene": "https://polynite.io/showcase/data/wolf-pack-glade-wide-v1.scene"
+      "scene": "https://polynite.io/showcase/data/wolf-pack-glade-wide-v2.scene"
     },
     {
       "id": "lion-sawa-duet",
