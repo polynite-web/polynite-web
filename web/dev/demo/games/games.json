@@ -1,0 +1,14 @@
+{
+ "games": [
+  {
+   "id": "glyph_spells",
+   "title": "Glyph Spells",
+   "summary": "A mage in a ring, five waves of wisps. Cast a spell by drawing its sign anywhere on the view: a triangle for FIRE, a lightning bolt for STORM, a spiral for FROST, a circle for WARD. MY SPELL: draw your own sign three times and it becomes the NOVA.",
+   "controls": "Draw with a finger or the left mouse button, anywhere but the bottom band. MY SPELL: its box at the bottom right, or T. Restart: tap, or R.",
+   "by": "A Polynite game - the engine reads the signs; every spell and rule is scene data, made through MCP.",
+   "scene": "demo/games/glyph/spells.scene",
+   "thumb": "demo/games/glyph/thumb.jpg",
+   "dev": true
+  }
+ ]
+}
