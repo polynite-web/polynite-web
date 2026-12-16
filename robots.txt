@@ -5,3 +5,4 @@ Disallow: /dev/
 
 Sitemap: https://polynite.io/sitemap.xml
 Sitemap: https://explore.polynite.io/sitemap.xml
+Sitemap: https://spinoul.polynite.io/sitemap.xml
