@@ -570,6 +570,7 @@
       "environment": "Desktop companion",
       "summary": "One loop, 9:16. A hand pets, spins and swaps five Spinouls in turn: the black panther's neck, the tiger's chin, the pink panther's back before it sits and gives its paw, the wolf's nose, the rat's hind paw - then it all comes back to the start. Every reaction, face and step is the engine's own.",
       "still": true,
+      "view": {"target": [0.92, 0.42, -0.08], "dist": 1.35, "yaw": 60, "pitch": 5},
       "prompt_note": "This scene holds the five Spinouls at rest: look around them from any angle. The film itself does not replay here, because the hand that pets them belongs to the desktop version. Making your own creatures in Polynite is not open yet. You can meet the Spinouls at spinoul.polynite.io.",
       "tags": [
         "Creatures",
