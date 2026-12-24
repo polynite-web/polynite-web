@@ -3567,7 +3567,9 @@
       "category": "The Pack",
       "environment": "Glade under the full moon",
       "summary": "One take, 9:16. The pack climbs the hill at night; the grass bends under every paw and keeps a faint trail of glowing pollen. The she-wolf turns to you and speaks, then the whole pack sings to the full moon. Her words are yours to change in the Wolf world plugin.",
-      "prompt": "Make a wolf pack sing in Polynite through MCP. Open the linked scene: its creatures are living bodies the engine walks and gallops itself, and the grass bends under their paws and keeps a faint glowing trail (scene.interaction {command:'set', grass_trail:0.45, grass_glow:0.3}). Add the Wolf world plugin: scene.controls {command:'plugin_add', plugin:'wolf_world'}; its Words tab changes what the she-wolf says, or scene.ui {command:'click', target:'plugin_command', id:'wolf_world', name:'phrase', value:'Your own words!'}. Then scene.cinematic {command:'record', format:'portrait'} records the film.\n\nReference: https://explore.polynite.io/showcase/#wolf-full-moon",
+      "prompt_title": "Make a place like this",
+      "prompt": "Create a moonlit glade in Polynite: a gentle hill of tall grass, dark trees around it, a large full moon, thin ground mist and a few faint points of glowing pollen drifting in the air. Build the place only, with no animals or characters. Keep the light cool and the hilltop clear against the moon. Finish with one continuous camera move that climbs the hill through the grass and settles on the moon, framed for vertical 9:16.",
+      "prompt_note": "The creatures come ready-made: open the scene to watch and play it in your browser. Making your own creatures in Polynite is not open yet.",
       "tags": [
         "Creatures",
         "Wolves",
@@ -3577,21 +3579,21 @@
         "MCP",
         "Editable"
       ],
-      "version": 3,
+      "version": 2,
       "layout": "portrait",
       "kind": "showcase",
       "capabilities": [],
       "compatibility": {
         "browser": "not_verified"
       },
-      "scene_sha256": "a502eb01d0465bbc27c50b3ba1a75bd50b4f6b5496872991be583a9378294f1e",
+      "scene_sha256": "f9ff01346bd8df9f60fcf2c68240eeed9c7d95517d31241d15a5b7700cfb6adc",
       "media": {
         "video": "https://polynite.io/atelier/media/wolf-full-moon-20261123b-portrait.mp4",
         "poster": "https://polynite.io/atelier/media/wolf-full-moon-20261123b-portrait.jpg"
       },
       "url": "https://explore.polynite.io/showcase/#wolf-full-moon",
       "open": "https://polynite.io/showcase/view?id=wolf-full-moon",
-      "scene": "https://polynite.io/showcase/data/wolf-full-moon-v3.scene"
+      "scene": "https://polynite.io/showcase/data/wolf-full-moon-v2.scene"
     },
     {
       "id": "wolf-full-moon-wide",
@@ -3600,7 +3602,9 @@
       "category": "The Pack",
       "environment": "Glade under the full moon",
       "summary": "The same one take in 16:9: the climb through the glowing grass, the she-wolf's words and the pack's song to the full moon, with more of the night glade around them.",
-      "prompt": "Make a wolf pack sing in Polynite through MCP. Open the linked scene: its creatures are living bodies the engine walks and gallops itself, and the grass bends under their paws and keeps a faint glowing trail (scene.interaction {command:'set', grass_trail:0.45, grass_glow:0.3}). Add the Wolf world plugin: scene.controls {command:'plugin_add', plugin:'wolf_world'}; its Words tab changes what the she-wolf says, or scene.ui {command:'click', target:'plugin_command', id:'wolf_world', name:'phrase', value:'Your own words!'}. Then scene.cinematic {command:'record', format:'landscape'} records the film.\n\nReference: https://explore.polynite.io/showcase/#wolf-full-moon-wide",
+      "prompt_title": "Make a place like this",
+      "prompt": "Create a moonlit glade in Polynite: a gentle hill of tall grass, dark trees around it, a large full moon, thin ground mist and a few faint points of glowing pollen drifting in the air. Build the place only, with no animals or characters. Keep the light cool and the hilltop clear against the moon. Finish with one continuous camera move that climbs the hill through the grass and settles on the moon, framed for landscape 16:9.",
+      "prompt_note": "The creatures come ready-made: open the scene to watch and play it in your browser. Making your own creatures in Polynite is not open yet.",
       "tags": [
         "Creatures",
         "Wolves",
@@ -3610,20 +3614,20 @@
         "MCP",
         "Editable"
       ],
-      "version": 3,
+      "version": 2,
       "kind": "showcase",
       "capabilities": [],
       "compatibility": {
         "browser": "not_verified"
       },
-      "scene_sha256": "a502eb01d0465bbc27c50b3ba1a75bd50b4f6b5496872991be583a9378294f1e",
+      "scene_sha256": "f9ff01346bd8df9f60fcf2c68240eeed9c7d95517d31241d15a5b7700cfb6adc",
       "media": {
         "video": "https://polynite.io/atelier/media/wolf-full-moon-20261123b-landscape.mp4",
         "poster": "https://polynite.io/atelier/media/wolf-full-moon-20261123b-landscape.jpg"
       },
       "url": "https://explore.polynite.io/showcase/#wolf-full-moon-wide",
       "open": "https://polynite.io/showcase/view?id=wolf-full-moon-wide",
-      "scene": "https://polynite.io/showcase/data/wolf-full-moon-wide-v3.scene"
+      "scene": "https://polynite.io/showcase/data/wolf-full-moon-wide-v2.scene"
     },
     {
       "id": "wolf-pack-glade",
@@ -3632,7 +3636,9 @@
       "category": "The Pack",
       "environment": "Glade at moonrise",
       "summary": "One take, 9:16. Five wolves race through a sunlit glade; one clears the fallen log, and at the top of the hill the two pups, late as always, tumble in behind them. Then the pack howls at the moon. Every paw is the engine's own gait, not an animation.",
-      "prompt": "Make a wolf pack run in Polynite through MCP. Open the linked scene: its creatures are living bodies the engine walks, gallops and leaps itself. Restyle their forest with the Wolf world plugin: scene.controls {command:'plugin_add', plugin:'wolf_world'}, then {command:'plugin_set', path:'wolf.style', value:1} for the glade (0 the night forest, 2 low-poly leaves). Each camera is one of the scene's films: scene.cinematic {command:'films'} lists them, {command:'film_play', name:\"Adults, the pups' surprise\"} plays this one, and {command:'record', format:'portrait'} records it.\n\nReference: https://explore.polynite.io/showcase/#wolf-pack-glade",
+      "prompt_title": "Make a place like this",
+      "prompt": "Create a sunlit forest glade in Polynite: a grassy slope between trees, a fallen log across the way, a few flowers and rocks, and warm low light coming through the leaves. Build the place only, with no animals or characters. Finish with one continuous camera move that runs low over the grass, passes the log and climbs to the top of the slope, framed for vertical 9:16.",
+      "prompt_note": "The creatures come ready-made: open the scene to watch and play it in your browser. Making your own creatures in Polynite is not open yet.",
       "tags": [
         "Creatures",
         "Wolves",
@@ -3641,21 +3647,21 @@
         "MCP",
         "Editable"
       ],
-      "version": 2,
+      "version": 1,
       "layout": "portrait",
       "kind": "showcase",
       "capabilities": [],
       "compatibility": {
         "browser": "not_verified"
       },
-      "scene_sha256": "3ca4ad99cdbe22f8a3be1532d8fcc3f7ed9eeabb4a56e04ab2011dd3c2a3850a",
+      "scene_sha256": "d070d9c20e2917ffb02294dfa3391ab18236309062e189cb5fb7df37a4f44a73",
       "media": {
         "video": "https://polynite.io/atelier/media/wolf-pack-glade-20261122-portrait.mp4",
         "poster": "https://polynite.io/atelier/media/wolf-pack-glade-20261122-portrait.jpg"
       },
       "url": "https://explore.polynite.io/showcase/#wolf-pack-glade",
       "open": "https://polynite.io/showcase/view?id=wolf-pack-glade",
-      "scene": "https://polynite.io/showcase/data/wolf-pack-glade-v2.scene"
+      "scene": "https://polynite.io/showcase/data/wolf-pack-glade-v1.scene"
     },
     {
       "id": "wolf-pack-glade-wide",
@@ -3664,7 +3670,9 @@
       "category": "The Pack",
       "environment": "Glade at moonrise",
       "summary": "The same one take in 16:9: the adults' run, the leap over the log, the pups' late arrival on the hill and the howl at the moon, with more of the glade around them.",
-      "prompt": "Make a wolf pack run in Polynite through MCP. Open the linked scene: its creatures are living bodies the engine walks, gallops and leaps itself. Restyle their forest with the Wolf world plugin: scene.controls {command:'plugin_add', plugin:'wolf_world'}, then {command:'plugin_set', path:'wolf.style', value:1} for the glade (0 the night forest, 2 low-poly leaves). Each camera is one of the scene's films: scene.cinematic {command:'films'} lists them, {command:'film_play', name:\"Adults, the pups' surprise\"} plays this one, and {command:'record', format:'landscape'} records it.\n\nReference: https://explore.polynite.io/showcase/#wolf-pack-glade-wide",
+      "prompt_title": "Make a place like this",
+      "prompt": "Create a sunlit forest glade in Polynite: a grassy slope between trees, a fallen log across the way, a few flowers and rocks, and warm low light coming through the leaves. Build the place only, with no animals or characters. Finish with one continuous camera move that runs low over the grass, passes the log and climbs to the top of the slope, framed for landscape 16:9.",
+      "prompt_note": "The creatures come ready-made: open the scene to watch and play it in your browser. Making your own creatures in Polynite is not open yet.",
       "tags": [
         "Creatures",
         "Wolves",
@@ -3673,20 +3681,20 @@
         "MCP",
         "Editable"
       ],
-      "version": 2,
+      "version": 1,
       "kind": "showcase",
       "capabilities": [],
       "compatibility": {
         "browser": "not_verified"
       },
-      "scene_sha256": "3ca4ad99cdbe22f8a3be1532d8fcc3f7ed9eeabb4a56e04ab2011dd3c2a3850a",
+      "scene_sha256": "d070d9c20e2917ffb02294dfa3391ab18236309062e189cb5fb7df37a4f44a73",
       "media": {
         "video": "https://polynite.io/atelier/media/wolf-pack-glade-20261122-landscape.mp4",
         "poster": "https://polynite.io/atelier/media/wolf-pack-glade-20261122-landscape.jpg"
       },
       "url": "https://explore.polynite.io/showcase/#wolf-pack-glade-wide",
       "open": "https://polynite.io/showcase/view?id=wolf-pack-glade-wide",
-      "scene": "https://polynite.io/showcase/data/wolf-pack-glade-wide-v2.scene"
+      "scene": "https://polynite.io/showcase/data/wolf-pack-glade-wide-v1.scene"
     },
     {
       "id": "lion-sawa-duet",
@@ -3695,7 +3703,9 @@
       "category": "The Singing Lions",
       "environment": "Jungle stream",
       "summary": "One take, 9:16. Two lion cubs sing Sawa Sawa together in a jungle stream: they leap in with a big splash, he circles his paws to say \"come along\", then turns and runs off and she follows him on a curve, eyes on him. Their voices, faces and every step are the engine's own. The long version is coming soon.",
-      "prompt": "Make two lion cubs sing a duet in Polynite through MCP. Open the linked scene: the lion and the lioness are living bodies the engine walks, leaps and splashes through the water itself, and they sing with their own synthetic voices, their mouths and faces following the words. The song, its notes and its dance steps are the scene's: scene.cinematic {command:'films'} lists the films, and {command:'record', format:'portrait'} records this one.\n\nReference: https://explore.polynite.io/showcase/#lion-sawa-duet",
+      "prompt_title": "Make a place like this",
+      "prompt": "Create a jungle stream in Polynite: shallow clear water between mossy stones, broad leaves and ferns on both banks, soft sunlight falling through the canopy and a light mist over the water. Build the place only, with no animals or characters. Add a cheerful light melody played by synthesised instruments, and one slow continuous camera move along the stream, framed for vertical 9:16.",
+      "prompt_note": "The creatures come ready-made: open the scene to watch and play it in your browser. Making your own creatures in Polynite is not open yet.",
       "tags": [
         "Creatures",
         "Lions",
@@ -3729,7 +3739,8 @@
       "category": "The Spinouls",
       "environment": "Desktop companion",
       "summary": "One loop, 9:16. A hand pets, spins and swaps five Spinouls in turn: the black panther's neck, the tiger's chin, the pink panther's back before it sits and gives its paw, the wolf's nose, the rat's hind paw - then it all comes back to the start. Every reaction, face and step is the engine's own.",
-      "prompt": "Make a Spinoul react to a hand in Polynite through MCP. Open the linked scene: the five Spinouls are living bodies the engine moves itself, and they answer touch with their own faces, sits and paws. A ghost hand plays the touches: scene.interaction {command:'ghost', script:'go neck; stroke neck .45; face bliss .3; spin 60; swap tiger'} - its steps are go, stroke, take paw, pull, let, click, spin, swap, pose, face and wait. Change the order, the creatures or the faces and film it with tools/pet_film.py.\n\nReference: https://explore.polynite.io/showcase/#spinoul-touch-loop",
+      "still": true,
+      "prompt_note": "This scene holds the five Spinouls at rest: look around them from any angle. The film itself does not replay here, because the hand that pets them belongs to the desktop version. Making your own creatures in Polynite is not open yet. You can meet the Spinouls at spinoul.polynite.io.",
       "tags": [
         "Creatures",
         "Spinouls",
@@ -3752,6 +3763,7 @@
         "poster": "https://polynite.io/atelier/media/spinoul-touch-loop-20261210-portrait.jpg"
       },
       "url": "https://explore.polynite.io/showcase/#spinoul-touch-loop",
+      "prompt": "",
       "open": "https://polynite.io/showcase/view?id=spinoul-touch-loop",
       "scene": "https://polynite.io/showcase/data/spinoul-touch-loop-v1.scene"
     }
