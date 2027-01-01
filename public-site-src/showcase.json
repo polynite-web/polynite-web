@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "featured": "floating-islands",
+  "featured": "the-last-page",
   "items": [
     {
       "id": "star-veyland",
@@ -570,7 +570,14 @@
       "environment": "Desktop companion",
       "summary": "One loop, 9:16. A hand pets, spins and swaps five Spinouls in turn: the black panther's neck, the tiger's chin, the pink panther's back before it sits and gives its paw, the wolf's nose, the rat's hind paw - then it all comes back to the start. Every reaction, face and step is the engine's own.",
       "still": true,
-      "view": {"tgt_x": 0.92, "tgt_y": 0.42, "tgt_z": -0.08, "cam_dist": 0.519, "cam_yaw": 1.0472, "cam_pitch": 0.0873},
+      "view": {
+        "tgt_x": 0.92,
+        "tgt_y": 0.42,
+        "tgt_z": -0.08,
+        "cam_dist": 0.519,
+        "cam_yaw": 1.0472,
+        "cam_pitch": 0.0873
+      },
       "prompt_note": "This scene holds the five Spinouls at rest: look around them from any angle. The film itself does not replay here, because the hand that pets them belongs to the desktop version. Making your own creatures in Polynite is not open yet. You can meet the Spinouls at spinoul.polynite.io.",
       "tags": [
         "Creatures",
@@ -583,11 +590,121 @@
       ],
       "version": 1,
       "layout": "portrait"
+    },
+    {
+      "id": "the-last-page",
+      "atelier": "the-last-page-20261211-landscape",
+      "title": "The Last Page: an anime film drawn entirely in vectors",
+      "category": "Vector drawing",
+      "environment": "Forgotten library",
+      "summary": "A small fox wakes a forgotten library: one ink bird becomes a flock, then a giant of paper. There is no image and no video file inside: 92 vector drawings - brush strokes, shaded fills, painted clouds, hundreds of birds - drawn live by the engine, and all of it editable.",
+      "prompt": "Draw a short animated 2D scene in Polynite with vector drawings only: no 3D objects, no images. Read the shape help first (scene.shape, command help), then upsert one shape per part.\n\n- Write the character as SVG paths: flat fills with named colors, a darker fill for the shadow side, and an outline whose ink list makes the stroke thick in the middle and thin at the ends.\n- Group the head, ears and eyes. Give each group a pivot and keys so the head turns, the ears follow and the eyes blink. Set step to 2 for a hand-drawn rhythm.\n- Draw one cloud and one bird once, then repeat them with stamps to fill a sky. Add paper grain to the fills.\n- Let the last line draw itself with a trace from 0 to 1.\n\nPut everything in a 10-second film, look at several frames and correct the drawing before you finish.",
+      "tags": [
+        "Vector drawing",
+        "2D animation",
+        "Anime",
+        "Ink",
+        "Fox",
+        "MCP",
+        "Editable"
+      ],
+      "version": 1
+    },
+    {
+      "id": "the-last-page-portrait",
+      "atelier": "the-last-page-20261211-portrait",
+      "title": "The Last Page (9:16)",
+      "category": "Vector drawing",
+      "environment": "Forgotten library",
+      "summary": "The same film framed for a phone. Vector drawings have no fixed resolution, so the same strokes stay sharp in 9:16, in 16:9 and in 4K.",
+      "prompt": "Draw a portrait 9:16 animated character in Polynite with vector drawings only. Read the shape help first (scene.shape, command help). Write an animal's face as SVG paths with named fill colors, a shadow fill and a tapered ink outline. Put the eyes, ears and mouth in their own groups with a pivot and keys: it looks left, blinks, then smiles. Set step to 2 for a hand-drawn rhythm and add paper grain to the fills. Keep the face large and centred, make it a 6-second film and check several frames.",
+      "tags": [
+        "Vector drawing",
+        "2D animation",
+        "Anime",
+        "Ink",
+        "Fox",
+        "MCP",
+        "Editable"
+      ],
+      "version": 1,
+      "layout": "portrait"
+    },
+    {
+      "id": "vector-waveform",
+      "atelier": "vector-waveform-20261030",
+      "title": "A waveform whose words light up",
+      "category": "Vector drawing",
+      "environment": "Motion graphics",
+      "summary": "Sixty values drawn as mirrored bars, a playhead that crosses them and words that light up as it passes. One prompt, a few lines of data, every stroke a vector.",
+      "prompt": "Show a short spoken line as an edited waveform in Polynite, with vector drawings only. Read the shape help first (scene.shape, command help).\n\n- Put 60 envelope values in the shape's data and draw them twice as bars, once with a negative height for the mirror.\n- Draw the same bars in white, revealed by $v0, with a playhead line and its time in seconds.\n- Add a CUT marker. Write the words in grey and light each one when the playhead reaches it, with a short note.\n\nMake it an 11-second film on a dark background.",
+      "tags": [
+        "Vector drawing",
+        "Motion graphics",
+        "Chart",
+        "Sound",
+        "MCP",
+        "Editable"
+      ],
+      "version": 1
+    },
+    {
+      "id": "vector-agent-tools",
+      "atelier": "vector-agent-tools-20261030",
+      "title": "An agent and its tools, as a motion graphic",
+      "category": "Vector drawing",
+      "environment": "Motion graphics",
+      "summary": "Curved links carry pulses from an agent to four tools, a file is read dot by dot, then its dots fly into named groups. Every dot is a copy of one drawn circle that works out its own place.",
+      "prompt": "Explain how an AI agent reads a file, as a motion graphic in Polynite made with vector drawings only. Read the shape help first (scene.shape, command help).\n\n- Draw an AI box and four tool boxes with small icons, joined by curved links with two pulses moving along each link.\n- Draw the file as a 14 x 9 grid of dots from one repeated circle. Light each dot as a cursor passes and grow a progress bar.\n- Then move the dots into four named groups.\n\nMake it a 15-second film on a dark background and check the last frame.",
+      "tags": [
+        "Vector drawing",
+        "Motion graphics",
+        "Diagram",
+        "MCP",
+        "Editable"
+      ],
+      "version": 1
+    },
+    {
+      "id": "vector-line-chart",
+      "atelier": "vector-line-chart-20261030",
+      "title": "A line chart that draws itself",
+      "category": "Vector drawing",
+      "environment": "Motion graphics",
+      "summary": "Twelve sample values become a line that draws left to right, with a ring on its head and the current value above it. Change the numbers and the drawing follows.",
+      "prompt": "Make an 8-second film of a line chart in Polynite on a dark background, with vector drawings only. Use these sample values: 12, 18, 15, 24, 29, 27, 35, 41, 38, 47, 52, 60. Draw the line left to right over 4.5 seconds with a ring on its head and the current value above it. Add month initials, dashed grid lines at 20K, 40K and 60K, and the title MONTHLY REVENUE.",
+      "tags": [
+        "Vector drawing",
+        "Motion graphics",
+        "Chart",
+        "Starter",
+        "MCP",
+        "Editable"
+      ],
+      "version": 1
+    },
+    {
+      "id": "vector-flow-diagram",
+      "atelier": "vector-flow-diagram-20261030",
+      "title": "A flow diagram with moving pulses",
+      "category": "Vector drawing",
+      "environment": "Motion graphics",
+      "summary": "Four boxes trace in turn, joined by arrows along which small pulses travel. A clear way to explain a process inside a 3D scene or on its own.",
+      "prompt": "Make an 8-second flow diagram in Polynite with vector drawings only: four rounded boxes PROMPT, AGENT, MCP and SCENE, each traced in turn with a tick, joined by arrows with small orange pulses travelling along them, and the caption 'Each request is a command the engine checks'. Use a dark background.",
+      "tags": [
+        "Vector drawing",
+        "Motion graphics",
+        "Diagram",
+        "Starter",
+        "MCP",
+        "Editable"
+      ],
+      "version": 1
     }
   ],
   "spotlight": {
-    "title": "Floating Islands",
-    "text": "One sentence, a whole world: rock rises out of the mist at different heights, stairs form, grass and trees grow, vines come down and rope bridges join the islands. Every stage is one MCP call you can open and change."
+    "title": "New: vector drawing",
+    "text": "Polynite can now draw. The Last Page is a one-minute anime film with no image and no video file inside: 92 vector drawings, inked, colored and animated live by the engine. Open it, change a line, or ask your assistant to draw your own."
   },
   "seo": {
     "title": "Showcase: procedural 3D worlds built with AI",
@@ -596,6 +713,23 @@
     "all_description": "Search every Polynite Showcase creation by name, collection and atmosphere: procedural worlds, houses, gardens and AI-built 3D scenes, ready to open."
   },
   "collections": [
+    {
+      "id": "vector-drawing",
+      "title": "Vector drawing",
+      "seo_title": "AI vector drawing and 2D animation in real time",
+      "kicker": "New in Polynite",
+      "layout": "wide",
+      "pitch": "Polynite now has its own vector drawing system. Ask for a character, a chart or a diagram: your assistant writes the curves, and the engine inks, colors and animates them live, sharp at any size. The Last Page, a one-minute anime film, is made of nothing else.",
+      "seo_description": "Polynite's vector drawing system: characters, charts and diagrams written by AI, then inked, colored and animated live. Watch a film made only of vectors.",
+      "primary": [
+        "the-last-page",
+        "the-last-page-portrait",
+        "vector-waveform",
+        "vector-agent-tools",
+        "vector-line-chart",
+        "vector-flow-diagram"
+      ]
+    },
     {
       "id": "the-pack",
       "title": "The Pack",
